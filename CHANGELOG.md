@@ -12,6 +12,7 @@
 - Added the `audit-finding-remediation` skill.
 - Added the `user-access-review` skill.
 - Added the `policy-writing-review` skill.
+- Added the `grc-review-guide` skill and the `start-review` command, which choose the right review and carry findings between reviews.
 
 ### Changed
 
@@ -21,7 +22,7 @@
 - Sample outputs now follow each skill's output format.
 - Examples now use one fictional ticket format.
 - Skills that recommend a decision or rating now define how to choose it, including when to Hold and when to Reject.
-- All 16 skills were run against their test cases, and the results are recorded in `tests/`.
+- All 17 skills were run against their test cases, and the results are recorded in `tests/`.
 - Validation now covers references, sample format, test coverage, catalog entries, and links.
 
 ### Fixed

@@ -1,0 +1,36 @@
+# GRC Review Guide Checklist
+
+## Route
+
+- [ ] Every item that the user provided is matched to a review or explained.
+- [ ] The first review produces facts that later reviews need.
+- [ ] Each review in the path has a trigger from the material.
+- [ ] Reviews that the user asked for but that do not apply are listed as Not Needed, with the reason.
+- [ ] Fixed external deadlines run in parallel.
+
+## Findings
+
+- [ ] Every open finding appears, with its source, system, owner, due date, and status.
+- [ ] No rating was lowered without a new fact.
+- [ ] No finding was closed without validated evidence.
+- [ ] Failures that compound are recorded one by one and sent for a combined rating.
+- [ ] A user-reported outage has its own monitoring finding.
+
+## Consistency
+
+- [ ] Exception end dates were compared with the dates of the activity they cover.
+- [ ] Due dates were compared with today's date.
+- [ ] System names match across records, or the difference is raised as a question.
+- [ ] Claims such as "closed" and "approved" agree with the records.
+
+## Block
+
+- [ ] Open High and Critical residual risks were checked for every system in a new connection.
+- [ ] Any risk acceptance is written, authorized, current, and covers the new connection.
+- [ ] The output says what lifts the block.
+
+## Handoff
+
+- [ ] The note stands on its own for someone who has not seen this conversation.
+- [ ] Observations made while routing are marked as preliminary.
+- [ ] Nothing presents this guide's work as the result of a named review.

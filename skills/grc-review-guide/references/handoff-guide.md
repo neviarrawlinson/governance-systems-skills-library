@@ -1,0 +1,53 @@
+# Handoff Guide
+
+## Findings Record
+
+| Field | Rule |
+|---|---|
+| Ref | The ID in the system of record. Use F1, F2, and so on only until one exists. |
+| Finding | One sentence that states the condition, not the fix. |
+| Source | The review or ticket that found it. Use "Observed in intake" for a routing observation. |
+| System | The exact system name. This field drives the new connection block. |
+| Residual Risk | The rating as recorded, or "Not rated". |
+| Owner | A named person or role, or "Not provided". |
+| Due | The date as recorded. Add "overdue" and the number of days if it has passed. |
+| Status | Open, In Progress, Ready for Validation, Risk Accepted, or Closed. |
+| Goes To | The next skill that must consider it. |
+
+Keep related records linked: incident to change, risk to incident, exception to risk, and evidence to control.
+
+## Decision Translation
+
+Skills use different words for a decision. Use this table to decide what happens next.
+
+| Effect | Decisions that have it |
+|---|---|
+| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval |
+| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes |
+| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine |
+| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close |
+| Send to someone with authority | Escalate |
+
+A condition is a finding. Carry it forward with an owner and a due date.
+
+If a skill returns both a status and a decision, follow the decision. For example, Not Ready with Reject means stop and redesign.
+
+## What Each Result Does Not Prove
+
+- Evidence that is ready to send does not prove that the control works.
+- A framework mapping does not prove that a control operates.
+- A complete RCA does not prove that its corrective actions are done.
+- A CAB approval does not prove that the change was validated.
+- A vendor approval does not cover AI-specific terms.
+- An approved exception does not close the finding or risk behind it.
+
+## Handoff Note Pattern
+
+```text
+From: [review completed, or intake]. To: [next skill].
+References: [IDs of linked records].
+Established: [facts that a record supports].
+Open: [reference, finding, residual risk, owner, due date].
+Block: [state, and what lifts it].
+Question to answer: [the decision the next review must reach].
+```

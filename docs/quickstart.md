@@ -33,11 +33,14 @@ control-testing-workpaper/
 audit-finding-remediation/
 user-access-review/
 policy-writing-review/
+grc-review-guide/
 ```
 
 Each skill folder contains a `SKILL.md` file and supporting examples or references.
 
 ## 3. Choose a skill to test
+
+If you are not sure which skill fits, start with `grc-review-guide`.
 
 Start with one of the core workflow skills:
 

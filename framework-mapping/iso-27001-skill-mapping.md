@@ -22,6 +22,7 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `audit-finding-remediation` | Nonconformity and corrective action | Take a finding from first draft to closure supported by evidence. |
 | `user-access-review` | Access rights, privileged access, segregation of duties | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | Information security policies, documented information | Write policies that people can follow and auditors can test. |
+| `grc-review-guide` | Risk treatment follow-up, continual improvement | Choose the right review, and keep open findings visible from one review to the next. |
 
 ## Workflow-Based Mapping
 

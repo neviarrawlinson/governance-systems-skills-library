@@ -10,6 +10,7 @@ Commands provide quick entry points for common Governance Systems Engineering wo
 
 | Command File | Workflow |
 |---|---|
+| `commands/start-review.md` | Choose the right review and carry open findings into it. |
 | `commands/review-change.md` | Review a change request for governance completeness and CAB readiness. |
 | `commands/prepare-cab-summary.md` | Prepare a CAB-ready summary or agenda note. |
 | `commands/review-rca.md` | Review an RCA for governance quality and corrective action readiness. |

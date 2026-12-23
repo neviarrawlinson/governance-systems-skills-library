@@ -4,7 +4,7 @@
 
 Status: Ready with Conditions  
 Overall Risk: Medium  
-Recommended Decision: Conditionally Approve pending DPA and integration review
+Recommended Decision: Conditionally Approve
 
 ### Key Findings
 
@@ -23,3 +23,16 @@ Recommended Decision: Conditionally Approve pending DPA and integration review
 ### Governance Notes
 
 Vendor may proceed through conditional review but should not be approved for production integration until DPA, API scope, and current security evidence are reviewed.
+
+### Required Follow-Up Actions
+
+1. Complete the DPA through Legal and Privacy.
+2. Limit API access to the Salesforce fields that are needed.
+3. Obtain a current SOC 2 Type II report or a bridge letter, and review its exceptions.
+4. Name a business owner for the vendor.
+
+### Questions for the Requester
+
+- Which Salesforce objects and fields will the vendor receive?
+- Does the integration need write access?
+- When is the product launch, and can reporting start with website data only?

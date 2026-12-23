@@ -8,7 +8,7 @@ Control Objective:
 Production changes must be reviewed, approved, tested, implemented, validated, and monitored according to the change management process.
 
 Sample:  
-Ticket ID: CM-2026-041  
+Ticket ID: CHG-2041  
 System: Reporting Service  
 Environment: Production  
 Deployment Date: May 6, 2026  
@@ -136,7 +136,7 @@ A cover note should be prepared before submission.
 
 **Audit Evidence Cover Note**
 
-The evidence package for CM-2026-041 has been reviewed for control evidence quality. The package includes the change ticket, manager approval, deployment note, Slack discussion, validation note, rollback statement, and application log screenshot. However, several evidence gaps were identified during governance review.
+The evidence package for CHG-2041 has been reviewed for control evidence quality. The package includes the change ticket, manager approval, deployment note, Slack discussion, validation note, rollback statement, and application log screenshot. However, several evidence gaps were identified during governance review.
 
 Security review is listed as pending and must be confirmed to determine whether the approval occurred before deployment. Pre-deployment testing evidence is not currently attached. Validation evidence is limited to “confirmed working” and does not include validator name, timestamp, specific checks, success criteria, or result. The rollback plan is not detailed enough to demonstrate an executable backout plan. Monitoring evidence is not clearly tied to the deployment window.
 

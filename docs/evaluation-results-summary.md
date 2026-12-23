@@ -13,6 +13,12 @@ Initial test coverage includes:
 - Third-party risk review
 - AI governance intake review
 - Executive GRC summary
+- CAB readiness check
+- RCA governance analysis
+- Audit evidence request
+- Risk register builder
+- Policy exception review
+- Governance metrics summary
 
 ## Next Evaluation Steps
 

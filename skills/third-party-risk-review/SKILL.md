@@ -87,3 +87,7 @@ Ask only the questions needed to resolve material gaps.
 - Do not invent approvals, evidence, owners, dates, or risk acceptance.
 - Where information is missing, state what is missing and why it matters.
 - Keep final notes usable in Jira, Confluence, audit workpapers, or leadership summaries.
+
+## Reference Files
+
+Before finalizing the output, read `references/checklist.md` and confirm that each item is addressed or listed as a gap.

@@ -1,5 +1,27 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Added a skill template and the Skill Authoring Standard.
+- Added test cases for the 6 skills that had none. All 11 skills now have one.
+- Added a risk rating guide and an executive summary checklist.
+
+### Changed
+
+- `SKILL.md` files now tell Claude to read their reference files.
+- All skills now instruct Claude not to invent facts.
+- `governance-metrics-summary` now returns metrics, trends, and exceptions instead of an approval decision.
+- Sample outputs now follow each skill's output format.
+- Examples now use one fictional ticket format.
+- Validation now covers references, sample format, test coverage, catalog entries, and links.
+
+### Fixed
+
+- Fixed broken README links, and moved the audit evidence tested output to its documented location.
+- Removed placeholder README files from skill packages.
+
 ## v0.4.0 - Advanced governance skills expansion
 
 ### Added

@@ -92,3 +92,15 @@ Write a concise summary that can be used in a CAB agenda or readout.
 ### Final Recommendation
 
 Provide the next action for governance, the requester, or the CAB chair.
+
+## Operating Guidance
+
+- Be practical, direct, and decision-oriented.
+- Separate governance blockers from minor documentation improvements.
+- Do not invent approvals, evidence, owners, dates, or risk acceptance.
+- Where information is missing, write "Not provided", state what is missing, and explain why it matters.
+- Label recommended owners and dates as recommendations, not facts.
+
+## Reference Files
+
+Before finalizing the output, read `references/cab-decision-rules.md` and confirm that each item is addressed or listed as a gap.

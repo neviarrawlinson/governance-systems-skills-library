@@ -124,3 +124,7 @@ Governance review completed. Ready for CAB / Not ready for CAB pending the items
 ### Recommended Next Action
 
 Provide one clear next action for the requester, approver, or governance owner.
+
+## Reference Files
+
+Before finalizing the output, read `references/change-review-checklist.md` and confirm that each item is addressed or listed as a gap.

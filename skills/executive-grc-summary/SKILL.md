@@ -75,3 +75,15 @@ Thank you,
 ## Tone Requirements
 
 Use a professional, confident, and governance-focused tone. Be concise, clear, and leadership-friendly.
+
+## Operating Guidance
+
+- Be practical, direct, and decision-oriented.
+- Separate governance blockers from minor documentation improvements.
+- Do not invent approvals, evidence, owners, dates, or risk acceptance.
+- Where information is missing, write "Not provided", state what is missing, and explain why it matters.
+- Label recommended owners and dates as recommendations, not facts.
+
+## Reference Files
+
+Before finalizing the output, read `references/checklist.md` and confirm that each item is addressed or listed as a gap.

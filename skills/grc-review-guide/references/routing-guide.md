@@ -38,7 +38,7 @@
 
 ## Default Sequence
 
-Use this order when several reviews apply and the material does not suggest another. Enter at the first one that has a trigger, and skip the rest.
+Use this order when several reviews apply and the material does not suggest another. Enter at the first one that has a trigger, and skip those that have none. The routing rules in `SKILL.md` and the common paths below take priority over this order. For example, a leadership summary comes after the other reviews in the same request.
 
 | Order | Skill | Trigger | Passes On |
 |---:|---|---|---|

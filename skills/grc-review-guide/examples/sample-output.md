@@ -11,10 +11,10 @@ New Connection Block: Cannot Determine. The new test failure has no residual ris
 
 | Order | Skill | Why It Applies | Needs First | Status |
 |---|---|---|---|---|
-| 1 | `control-testing-workpaper` | CTL-031 was tested in AUD-207. | None | Done |
-| 2 | `audit-finding-remediation` | A failed control needs a finding, a cause, and an action plan. | AUD-207 | Start Now |
-| 3 | `risk-register-builder` | RISK-064 covers the same exposure, and no record shows that its rating reflects the failed test. Update it, and do not create a second risk. | Finding and cause | Waiting |
-| 4 | `third-party-risk-review` | A new vendor would connect to the Claims Portal. | Updated RISK-064 rating, and a vendor intake form | Waiting |
+| - | `control-testing-workpaper` | CTL-031 was tested in AUD-207. | None | Done |
+| 1 | `audit-finding-remediation` | A failed control needs a finding, a cause, and an action plan. | AUD-207 | Start Now |
+| 2 | `risk-register-builder` | RISK-064 covers the same exposure, and no record shows that its rating reflects the failed test. Update it, and do not create a second risk. | Finding and cause | Waiting |
+| 3 | `third-party-risk-review` | A new vendor would connect to the Claims Portal. | Updated RISK-064 rating, and a vendor intake form | Waiting |
 | - | `policy-exception-review` | An exception permits a future departure from policy. It cannot remove past exceptions from a test. | None | Not Needed |
 
 ### Findings Carried Forward
@@ -28,7 +28,7 @@ New Connection Block: Cannot Determine. The new test failure has no residual ris
 
 - **The test result stands.** An exception approved now would not change AUD-207.
 - **RISK-064 may be understated.** It is rated Medium, and the control that should reduce it has now failed. The rating stays as recorded until `risk-register-builder` reassesses it.
-- **The vendor connection cannot be approved yet.** A Medium or lower updated rating lifts the block. The vendor review must then be completed.
+- **The vendor connection cannot be approved yet.** A Medium or lower updated rating lifts the block. The vendor review must then be completed. Whether the connection adds to the weakness is not known, because the type of connection was not provided.
 
 ### Handoff Note
 

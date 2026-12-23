@@ -6,12 +6,12 @@
 |---|---|
 | Ref | The ID in the system of record. Use F1, F2, and so on only until one exists. |
 | Finding | One sentence that states the condition, not the fix. |
-| Source | The review or ticket that found it. Use "Observed in intake" for a routing observation. |
+| Source | The review or ticket that found it. Use "Observed in intake" with the ticket ID for a routing observation. |
 | System | The exact system name. This field drives the new connection block. |
-| Residual Risk | The rating as recorded, or "Not rated". |
+| Residual Risk | The rating as recorded, or "Not rated". Show both ratings if one was lowered without a supported fact. |
 | Owner | A named person or role, or "Not provided". |
 | Due | The date as recorded. Add "overdue" and the number of days if it has passed. |
-| Status | Open, In Progress, Ready for Validation, Risk Accepted, or Closed. |
+| Status | Open, In Progress, Ready for Validation, Risk Accepted, or Closed. Use "Recorded as Closed, carried as Open" when the closure has no validated evidence. |
 | Goes To | The next skill that must consider it. |
 
 Keep related records linked: incident to change, risk to incident, exception to risk, and evidence to control.

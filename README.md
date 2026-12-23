@@ -283,6 +283,7 @@ Included test cases:
 - [User Access Review Test Case](tests/test-case-user-access-review.md)
 - [Policy Writing and Review Test Case](tests/test-case-policy-writing-review.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
+- [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 
 The evaluation framework is designed to test whether skill outputs:
 

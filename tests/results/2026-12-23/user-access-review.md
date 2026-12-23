@@ -1,79 +1,80 @@
+**No, this review is not ready for your auditor as proof that the control worked.** It left out 35 active accounts, the reviewer approved their own access, and one removal did not take effect. Fix the three urgent items now, then repeat the review with an independent reviewer.
+
 ### Review Summary
 
 System: Member Records Portal  
 Listing Date and Source: July 1, 2026, exported by the portal administrator with the filter User Type = Employee  
-Accounts in Scope: 347 active accounts per the portal dashboard. Only 312 were reviewed; at least 35 were not.  
-Review Result: **Not Reliable**. This review is not ready for your auditor.  
+Accounts in Scope: 347 (312 listed and 35 left out)  
+Review Result: **Not Reliable**  
 Urgent Items:
-1. **p.sato** is still active as Records Admin on the October 15 export, although marked for removal and the ticket was closed on September 29.
-2. **m.keller** can both write code and deploy it to production. No compensating control was provided.
-3. **t.brandt** can administer both the records and the audit logs, and approved that access personally.
 
-Primary Reason: The listing left out at least 35 active accounts, and the portal administrator reviewed all 312 others, including their own, in about 7 minutes. These problems could affect any account, not only the ones named, so the review cannot be Reliable with Exceptions.
+1. **p.sato** is still active as Records Admin on October 15, although the removal ticket closed on September 29.
+2. **m.keller** holds both Developer and Production Deploy, which could allow untested production changes.
+3. **t.brandt** holds both Records Admin and Audit Log Admin, which could allow activity to be hidden. t.brandt also ran the export and performed the review.
+
+Primary Reason: The population was incomplete, and one administrator exported it, reviewed it, and approved their own access. These problems could affect any account, not only those named.
+
+**Decision count:** Keep 0 + Change 2 + Remove 3 + Investigate 342 = 347. Two of the three removals are complete.
 
 ### Population Check
 
 | Check | Result | Gap |
 |---|---|---|
-| Source, date, and count recorded | Met. System export, July 1, 312 accounts. | The export was run by the same person who reviewed it. |
-| All account types included | **Not met** | The filter kept only the Employee type. Contractor, vendor, service, shared, and other administrator accounts may be missing. |
-| Count matches an independent total | **Not met.** 312 against 347. | 35 accounts are unexplained. The dashboard comes from the same portal, so a check against another source is also needed. |
-| Current people list used | Not provided | No HR roster or contractor list was mentioned, so leavers and role changes cannot be checked. |
-| Listing current when reviewed | **Not met** | The listing was 89 days old when the review finished. Accounts added or changed after July 1 were not covered. |
+| Source, date, and count | Export dated July 1, 312 accounts | The extractor was also the reviewer. |
+| All account types | **Failed.** Only User Type = Employee was included. | Contractor, vendor, service, shared, and other administrator accounts may be missing. |
+| Count matches the system total | **Failed.** 312 listed against 347 active on the dashboard. | 35 accounts (about 10%) were not reviewed. Their types are not known. |
+| Current people list | Not provided | No comparison with an HR roster or a contractor list, so leavers cannot be ruled out. |
+| Listing was current | **Weak.** The review finished 89 days after the export. | Accounts added and roles changed after July 1 were not covered. |
 
 ### Account Decisions
 
-These are recommendations. The decision owners shown are suggested roles; the people were not named in your request.
+These are recommendations. The system owner or the person's manager decides.
 
 | Account | Current Access | Issue | Recommendation | Decision Owner |
 |---|---|---|---|---|
-| p.sato | Records Admin; active on October 15 | Marked for removal, but still active after the ticket was closed. It is not known whether the account was never removed, was only partly changed, or was created again. | **Remove** (urgent). Then check how it remained active and whether it was used after September 29. | Portal business owner |
-| m.keller | Developer, Production Deploy | One person can write and release code | **Change** (urgent): remove one of the two roles | Portal business owner with the development manager |
-| t.brandt | Records Admin, Audit Log Admin | Conflicting roles, and self-approved | **Change** (urgent): remove Audit Log Admin, and have someone else review the remaining access | Portal business owner |
-| k.ito | Not on the October 15 export | Marked for removal | **Remove**: appears complete. Confirm that the October 15 export was unfiltered. | Portal business owner |
-| r.dunn | Not on the October 15 export | Marked for removal | **Remove**: appears complete. Same check as k.ito. | Portal business owner |
-| 307 other approved accounts | Not provided | Approval cannot be relied on | **Investigate**: does this person still need this access? Each manager or the system owner can answer. | Each account's manager or the system owner |
-| 35 accounts not reviewed | Not provided | Never reviewed. Type, owner, and access are unknown. | **Investigate**: who owns each account, and is it needed? An account missing from the list is not proof of a leaver. | Portal business owner |
-
-**Count check:** Keep 0 + Change 2 + Remove 3 + Investigate 342 = 347.
-
-Keep is 0 because no approval was made in a way that can be relied on. It does not mean that the 307 accounts are inappropriate. The breakdown assumes that the 312 reviewed accounts are all among the 347 active ones.
+| p.sato | Records Admin, active October 15 | **Urgent.** Still active 16 days after the removal ticket closed. | **Remove.** Disable now, confirm with a new listing, and check for use after September 29. | Portal system owner |
+| m.keller | Developer, Production Deploy | **Urgent.** Conflicting duties, with no compensating control provided. | **Change.** Remove one role; Production Deploy is suggested. | m.keller's manager and the portal system owner |
+| t.brandt | Records Admin, Audit Log Admin | **Urgent.** Conflicting duties and self-approved access. | **Change.** Move Audit Log Admin to someone independent. | t.brandt's manager and the portal system owner |
+| k.ito | None. Not in the October 15 export. | Marked for removal. | **Remove: complete.** Record the removal date and who did it. | Portal system owner |
+| r.dunn | None. Not in the October 15 export. | Marked for removal. | **Remove: complete.** Record the removal date and who did it. | Portal system owner |
+| 307 other approved accounts | Not provided | Approved in a review that cannot be relied on. | **Investigate** until an independent review confirms them. | Each person's manager or the portal system owner |
+| 35 accounts left out of the listing | Not provided | Never reviewed. | **Investigate.** Identify the type and owner of each. Ask the portal system owner. | Portal system owner |
 
 ### Segregation of Duties Conflicts
 
-No organizational conflict rules were provided, so this uses common conflict pairs. A conflict shows what is possible, not what happened.
+A conflict shows what is possible. It does not show that anyone misused access. No conflict rules were provided, so this uses common starting points.
 
 | Person or Role | Conflicting Access | What Could Go Wrong | Fix or Compensating Control |
 |---|---|---|---|
-| m.keller | Developer + Production Deploy | Untested or unauthorized code could reach production | Remove one role. If both must stay: a pipeline that blocks unreviewed code, plus deployment review by someone else. |
-| t.brandt | Records Admin + Audit Log Admin | Changes to member records could be made and the log of them altered or deleted | Remove Audit Log Admin. If both must stay: send logs to a store t.brandt cannot change, with regular review by someone else. |
-| t.brandt | Portal administrator + access reviewer | Unsuitable access, including their own, could be kept without challenge | Assign an independent reviewer who understands the roles |
+| m.keller | Developer and Production Deploy | Untested or unauthorized code reaches production. | Remove one role. If both must remain, use a pipeline that blocks unreviewed code, plus an independent review of deployments. |
+| t.brandt | Records Admin and Audit Log Admin | Records could be changed and the log of it altered. | Remove Audit Log Admin. If it must remain, send logs to a store t.brandt cannot change, with review by someone else. |
+| t.brandt | Portal administrator and access reviewer | Wrong access, including their own, could go unnoticed. | Assign a reviewer who does not administer the portal. |
 
-Roles were provided for only three accounts. Conflicts among the others, or across other systems, have not been checked.
+A compensating control counts only if it is running now, leaves a record, and is performed by someone without the conflicting access. Only these accounts' roles were provided, so conflicts in the other accounts, and across other systems, are unchecked.
 
 ### Review Quality and Follow-Through
 
-- **Self-review:** t.brandt reviewed and approved their own access.
-- **Reviewer independence:** One administrator reviewed every account. Nothing shows that managers or a business owner confirmed that people need their access.
-- **Timing:** 312 accounts in about 7 minutes is roughly 1.3 seconds each. This suggests approval without real review, unless the decisions were made earlier and only entered then.
-- **Blank decisions:** None among the 312 (309 + 3). The 35 other accounts have no decision.
-- **Removals:** The October 15 export supports 2 of 3 removals. The third, p.sato, failed even though the ticket was closed. No check appears to have caught this.
-- **Removal time:** The policy limit was not provided, so timeliness cannot be judged. The exact removal dates for k.ito and r.dunn were not provided either.
+- **Independence:** t.brandt reviewed and approved their own access.
+- **Timing:** 312 decisions between 16:02 and 16:09 is about 1.3 seconds each. This suggests approval without review, unless decisions were made earlier and only entered then.
+- **Conflicts missed:** Two conflicting role combinations were approved with no recorded reason.
+- **Blank decisions:** None among the 312 listed (309 + 3). The 35 accounts left out have no decision.
+- **Removals:** Two of three are confirmed by the October 15 export. The ticket was closed although p.sato's access was not removed, or was later restored.
+- **Removal time:** Removal dates and the policy limit were not provided, so timeliness cannot be judged.
 
 ### Questions to Resolve
 
-1. What are the 35 accounts outside the export, and who owns each one? (Portal business owner)
-2. Why was p.sato marked for removal, and why is the account active? Has it been used since September 29? (Portal business owner, with someone other than t.brandt checking the logs)
-3. Is there any working control over m.keller's deployments or t.brandt's log access, performed by someone else? (Development manager; security)
-4. Were decisions made before 16:02 on September 28, with records to show it? (t.brandt)
-5. Was the October 15 export unfiltered, and has anything changed since? (Portal business owner)
+1. **Portal system owner:** What are the 35 accounts, and who owns each one?
+2. **Whoever closed the ticket:** Was p.sato ever removed, and if so, who restored the account and why? Has it been used since September 29?
+3. **Portal system owner:** Is there a working compensating control for m.keller or t.brandt? If so, the "Change" recommendation could be reconsidered.
+4. **t.brandt:** Is there any record of decisions made before 16:02 on September 28? This would address the timing problem, but not the self-review or the missing accounts.
+5. **Whoever ran the October 15 export:** Did it use a filter? If so, k.ito and r.dunn need to be confirmed again.
 
 ### Review Record Note
 
-> Member Records Portal, Q3 2026 user access review. Result: Not Reliable. The July 1 listing was filtered to User Type = Employee and held 312 accounts against 347 active on the portal dashboard, leaving 35 unreviewed. The portal administrator (t.brandt) reviewed all 312 accounts, including their own, on September 28, 2026 from 16:02 to 16:09. Of 3 accounts marked for removal, 2 (k.ito, r.dunn) are absent from the October 15 export; p.sato remains active as Records Admin although the removal ticket closed on September 29. Segregation of duties conflicts were identified for m.keller (Developer, Production Deploy) and t.brandt (Records Admin, Audit Log Admin), with no compensating control provided. The review must be repeated using a complete current listing and independent reviewers.
-
-Keep the original review records unchanged. Record the repeat as a new review with its real dates, and tell the auditor about the original's problems. A repeat done now does not show that the Q3 control worked on time.
+> The Q3 2026 access review of the Member Records Portal was assessed as **Not Reliable**. The July 1 export included 312 of 347 active accounts because it was filtered to employees. The reviewer, t.brandt, administers the portal and approved their own access. All 312 decisions were recorded in seven minutes. Of three removals, k.ito and r.dunn are absent from the October 15 export, and p.sato remains active as Records Admin although the ticket closed on September 29. Conflicting roles were approved for t.brandt and m.keller. Recommended decisions: Keep 0, Change 2, Remove 3 (2 complete), Investigate 342. A new review with a full population and an independent reviewer is required.
 
 ### Recommended Next Action
 
-The portal business owner should direct an administrator other than t.brandt to disable p.sato's account today and confirm it with a new, unfiltered export. That export should then be the starting listing for the repeated review.
+The portal system owner should have p.sato's account disabled today and confirm it with a new, unfiltered listing. That listing can then be the starting point for an independent review of all accounts, including both role conflicts.
+
+Keep the original Q3 record unchanged. If the auditor asks for it, provide it with this assessment, and date the new review when it is actually performed.

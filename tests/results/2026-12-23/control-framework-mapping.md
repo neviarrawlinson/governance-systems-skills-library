@@ -1,85 +1,87 @@
+**No. The crosswalk does not support the statement you made to the customer.** None of the nine requirements it cites is fully covered for the Order Portal and Warehouse API. Six are partly covered and three have only supporting activity. Correct the customer statement.
+
 ### Mapping Summary
 
-Frameworks and Editions: NIST CSF 2.0; ISO/IEC 27001:2022 Annex A
-Scope: Order Portal and Warehouse API
-Mapping Status: **Not Ready**
-Primary Reason: No, the "full coverage" statement is not right. None of the four controls supports a Full rating as written. Every mapped requirement has something missing, two reference numbers are wrong for the stated editions, and three controls do not clearly cover both systems. Do not share or rely on this crosswalk until it is fixed.
+Frameworks and Editions: NIST CSF 2.0; ISO/IEC 27001:2022 Annex A  
+Scope: Order Portal and Warehouse API, limited to the requirements cited in the crosswalk (as corrected below)  
+Mapping Status: **Not Ready**  
+Primary Reason: All four "Full" ratings are overstated. Two controls cover only the Order Portal, restore testing has not started, and CTL-104 does not say who acts or whose access is reviewed.
 
 ### Control Mapping
 
-CTL-102, CTL-103, and CTL-104 each join two activities, so they are split into "a" and "b" here.
+CTL-102, CTL-103, and CTL-104 each join two controls, so they are split here.
 
 | Control | Requirement | Rating | Why | What Is Not Covered |
 |---|---|---|---|---|
-| CTL-101 yearly log review | NIST DE.CM-01 (monitoring networks) | Supporting (was Full) | Firewall logs are looked at, but a yearly look-back is not monitoring that finds adverse events in useful time. | Ongoing monitoring; alerting; Warehouse API. A frequent, defined review of firewall logs would raise this to Partial. |
-| CTL-101 | NIST DE.CM-09 (monitoring computing hardware, software, and their data) | Supporting (was Full) | Application logs are looked at, but the same timing problem applies. | Ongoing monitoring; hosts and runtime environment; Warehouse API. More frequent review would raise this to Partial. |
-| CTL-101 | ISO A.8.16 (monitoring activities) | Supporting (was Full) | The requirement concerns watching for unusual behavior and acting on it. A yearly review does neither promptly. | Ongoing monitoring; what counts as unusual; follow-up on findings; Warehouse API. |
-| CTL-102a access granted after manager approval | NIST PR.AA-05 (replaces PR.AC-4) | Partial (was Full) | Approval before access is part of managing permissions, and both systems are covered. | Defined access rules, least privilege, segregation of duties, periodic review. |
-| CTL-102a | ISO A.5.18 (replaces A.6.1) | Partial (was Full) | Covers granting access rights on both systems. | Changing access when someone moves role; periodic review; removal, which is in CTL-102b. |
-| CTL-102b access removed within one business day of an HR leaver notice | NIST PR.AA-05 (replaces PR.AC-4) | Partial (was Full) | Covers removing permissions for leavers on both systems. | Role movers; anyone HR does not report on, possibly contractors, vendors, and service accounts; late HR notices. |
-| CTL-102b | ISO A.5.18 (replaces A.6.1) | Partial (was Full) | Covers removing access rights for leavers. | Same as the row above. |
-| CTL-103a nightly backups | NIST PR.DS-11 (backups created, protected, maintained, tested) | Partial (was Full) | Backups of the Order Portal database are created nightly. | Restore testing; protection of the backups; Order Portal data outside the database; Warehouse API. No owner is named. |
-| CTL-103a | ISO A.8.13 (information backup) | Partial (was Full) | Same as above. | Same as above, plus an agreed backup policy that this control follows. |
-| CTL-103b restore testing from Q3 next year | NIST PR.DS-11 and ISO A.8.13, testing part | Gap (was Full) | This is planned work. A plan is not coverage. | All restore testing until the control starts. |
-| CTL-104a vendor assessment before onboarding | NIST GV.SC-07 (supplier risk assessed and monitored through the relationship) | Partial (was Full) | Covers assessment before the relationship starts. | Recording and responding to risks; monitoring and reassessment after onboarding. No assessor is named. |
-| CTL-104a | ISO A.5.19 (information security in supplier relationships) | Partial (was Full) | An entry assessment is one part of managing supplier risk. | Managing the risk for the rest of the relationship; a defined process and criteria. |
-| CTL-104b access reviewed quarterly | NIST PR.AA-05 | Supporting (was Full) | The control does not say whose access, on which systems, or who reviews. It could mean vendor access only. | Reviewer, systems, population, removal of access found to be wrong. Naming both systems, all users, and a reviewer would raise this to Partial. |
-| CTL-104b | ISO A.5.18 | Supporting (was Full) | Same as above. | Same as above. |
+| CTL-101 Yearly log review | DE.CM-01 (network monitoring) | Supporting | The requirement is for ongoing monitoring. A yearly look at firewall logs cannot find events in time to act. | Ongoing monitoring; all Warehouse API network activity |
+| CTL-101 | DE.CM-09 (monitoring of computing hardware, software, and their data) | Supporting | Same timing problem, applied to application logs. | Ongoing monitoring; the Warehouse API; hosts and runtime environments |
+| CTL-101 | A.8.16 (monitoring activities) | Supporting | A yearly review does not amount to monitoring for unusual behavior and evaluating it. | Ongoing monitoring, alert evaluation, and the Warehouse API |
+| CTL-102a Granting access | PR.AA-05 (access permissions) | Partial | Manager approval in a ticket covers granting, for both systems. | Review of access, changes when people move roles, least privilege, and segregation of duties |
+| CTL-102a | A.5.18 (access rights) | Partial | Covers the granting part for both systems. | Review and modification of access |
+| CTL-102b Removing access | PR.AA-05 | Partial | Covers removal for leavers, for both systems. | Role changes; leavers HR does not report, possibly including contractors; delay between the last day and the HR notice |
+| CTL-102b | A.5.18 | Partial | Covers the removal part for leavers reported by HR. | Same as above; no removal record is stated |
+| CTL-103a Nightly backup | PR.DS-11 (backups created, protected, maintained, and tested) | Partial | Covers creating backups of one database. | Warehouse API; Order Portal data outside the database; protection of backups; testing |
+| CTL-103a | A.8.13 (information backup) | Partial | Covers creating backups of one database. | Same as above |
+| CTL-103b Restore testing | PR.DS-11 and A.8.13, testing part | Gap | It is planned for Q3 next year. A planned control is not coverage. | All restore testing |
+| CTL-104a Vendor assessment | GV.SC-07 (supplier risk through the relationship) | Partial | Covers assessment before onboarding. | Recording, ranking, and responding to risks; monitoring after onboarding; the assessor is not named |
+| CTL-104a | A.5.19 (security in supplier relationships) | Partial | Covers one step in managing supplier risk. | Managing the risk while the supplier is in use; the assessor is not named |
+| CTL-104b Quarterly access review | PR.AA-05 | Supporting | The control does not say whose access, on which systems, or who reviews. No part of the requirement can be called met on this wording. | Reviewer, systems, population, and follow-up of removals |
+| CTL-104b | A.5.18 | Supporting | Same reason. | Same as above |
 
 **Combined coverage**
 
-- **PR.AA-05 and A.5.18:** CTL-102a contributes granting, CTL-102b contributes leaver removal, and CTL-104b may contribute periodic review. Even if CTL-104b is clarified, the combination stays Partial, because role changes are not covered, nor, for PR.AA-05, are least privilege and segregation of duties.
-- **Single points of dependence:** DE.CM-01, DE.CM-09, and A.8.16 all depend on CTL-101. PR.DS-11 and A.8.13 depend only on CTL-103. GV.SC-07 and A.5.19 depend only on CTL-104a. One failure in any of these leaves its requirements with no support.
+- **PR.AA-05 and A.5.18: Partial.** CTL-102a contributes granting and CTL-102b contributes leaver removal. If CTL-104b proves to cover all users of both systems, it would rise to Partial and add the review step. Role changes would still be uncovered, as would least privilege for PR.AA-05.
+- **PR.DS-11 and A.8.13: Partial.** CTL-103a contributes backup creation for one database. CTL-103b contributes nothing yet.
+- **DE.CM-01, DE.CM-09, and A.8.16: Supporting only.** They all depend on CTL-101, so nothing else covers them if it fails.
+- **GV.SC-07 and A.5.19: Partial.** Both depend on CTL-104a alone.
 
 ### Coverage Gaps
 
-All owners below are recommendations, not facts from your crosswalk.
+Owners are recommendations.
 
 | Requirement | Gap | Recommended Control or Change | Suggested Owner |
 |---|---|---|---|
-| DE.CM-01, DE.CM-09, A.8.16 | No ongoing monitoring of either system. Warehouse API has no monitoring control at all. | Set up automated alerting for both systems, with a named person who reviews and follows up alerts at a set frequency. | Security operations |
-| PR.DS-11, A.8.13: restore testing | Not operating. Planned for Q3 next year. | Record it as a gap with a planned start date and an owner. Consider one restore test before then. | Infrastructure |
-| PR.DS-11, A.8.13: Warehouse API | No backup control is provided. | Add Warehouse API data to the backup control, or record why it holds nothing that needs backup. | Infrastructure |
-| PR.DS-11, A.8.13: backup protection | Nothing says how backups are protected from loss, change, or unauthorized access. | State the protection used and who checks for failed backups. | Infrastructure |
-| PR.AA-05, A.5.18: periodic review | No review is clearly tied to these two systems. | Create a separate quarterly user access review that names both systems. | Order Portal and Warehouse API owners |
-| PR.AA-05, A.5.18: role movers | Access is not adjusted when someone changes role. | Add a mover step triggered by an HR role change notice. | IT with HR |
-| PR.AA-05: least privilege and segregation of duties | No control addresses either one. | Define roles and conflicting access for both systems, and check requests against them. | System owners with security |
-| GV.SC-07, A.5.19: after onboarding | Vendor risk is not reassessed or monitored. | Add risk-based reassessment and issue tracking for current vendors. | Vendor risk or procurement |
+| DE.CM-01, DE.CM-09, A.8.16 | No ongoing monitoring of either system. The Warehouse API has no monitoring control at all. | Add automated alerting on both systems, with alerts reviewed within a set time and recorded. | Security team |
+| PR.DS-11, A.8.13 (Warehouse API) | No backup control was provided. | Back up Warehouse API data and configuration, or record why no backup is needed, such as if it stores no data. | Warehouse API owner |
+| PR.DS-11, A.8.13 (testing and protection) | Restore testing has not started. Backup protection is not described. | Bring the first restore test forward if possible. State how backups are protected and how failed jobs are followed up. | IT operations |
+| PR.AA-05, A.5.18 (role changes) | No control removes old access when someone changes role. | Add a role-change trigger from HR with a time limit. | IT and HR |
+| PR.AA-05 (least privilege and segregation of duties) | Manager approval does not show that access was limited to need or checked for conflicts. | Define roles for each system, and check for conflicting access at approval. | System owners |
+| PR.AA-05, A.5.18 (review) | The scope of the quarterly review is unknown. | Confirm or extend it to all accounts on both systems, with removals tracked. | System owners |
+| PR.AA-05, A.5.18 (leavers) | Removal relies on an HR notice with no deadline, and may miss contractors. | Set a deadline for the notice and add a contractor source. | HR |
+| GV.SC-07, A.5.19 | Nothing after onboarding. | Add periodic reassessment based on vendor risk, with issues tracked. | Vendor risk or procurement |
 
 ### Reference Corrections
 
-| Control | Reference Given | Problem | Replacement |
+| Control | Current Reference | Problem | Replacement |
 |---|---|---|---|
 | CTL-102 | PR.AC-4 | This is a NIST CSF 1.1 number. It does not exist in CSF 2.0. | PR.AA-05 |
-| CTL-102 | ISO A.6.1 (Access Control) | In the 2022 edition, A.6.1 is screening. The number and title do not match. | A.5.18, which fits granting and removing access. A.5.15 is the closer match for the title "access control", but CTL-102 does not set access rules, so it is not mapped there. |
+| CTL-102 | ISO A.6.1 (Access Control) | In the 2022 edition, A.6.1 is screening. The number and title do not match. | A.5.18, which is what the control addresses. A.5.15 is the access control topic, but it concerns access rules, which this control does not set. |
 
-The other references appear in the 2022 and 2.0 numbering. None is marked Unverified.
-
-If you did mean to claim A.6.1, screening, it is a Gap: no control here addresses it.
+The other seven references exist in the stated editions.
 
 ### Control Wording Fixes
 
-- **CTL-101:** "[Role] reviews security alerts and logs from the Order Portal and Warehouse API firewalls and applications [frequency suited to ongoing monitoring], investigates items that meet [criteria], and records the result in [system]."
-- **CTL-103a:** "[Role] ensures that backups of the Order Portal database [and Warehouse API data store, if any] run nightly, are protected by [method], and that failures are followed up and recorded in [system]."
-- **CTL-103b (planned, not yet operating):** "From [date], [role] restores a backup of [systems] every [frequency], confirms the data is complete, and records the result in [system]."
-- **CTL-104a:** "[Role] assesses each vendor's security risk against [criteria] before onboarding and records the result and approval in [system]."
-- **CTL-104b:** "Each quarter, [role] reviews all [user / vendor] access to [systems], has access that is not needed removed within [days], and records the decisions in [system]."
+These rewrites keep today's activity and do not raise any rating. Fill the brackets with facts.
 
-CTL-102 can be mapped as written. Record its two activities separately as CTL-102a and CTL-102b.
+- **CTL-101:** The security team reviews Order Portal firewall and application logs once a year and records the review and any follow-up in [record].
+- **CTL-102a:** IT grants access to the Order Portal and Warehouse API only after [the user's manager] approves the request in a ticket.
+- **CTL-102b:** IT removes a leaver's access to the Order Portal and Warehouse API within one business day of the HR leaver notice, and records the removal in [record].
+- **CTL-103a:** [Role or system] backs up the Order Portal database every night. [Role] follows up failed jobs, and the results are recorded in [record].
+- **CTL-103b (planned, not in operation):** From [date in Q3 next year], [role] will restore [systems] from backup every [frequency] and record the result in [record].
+- **CTL-104a:** [Role] assesses the security risk of each vendor before onboarding and records the result in [record].
+- **CTL-104b:** [Role] reviews [all user / vendor] access to [systems] every quarter, and records decisions and completed removals in [record].
 
 ### Items to Confirm
 
-- Whether "access is reviewed quarterly" in CTL-104 means all users or vendors only, and on which systems.
-- Whether the Warehouse API stores data that needs its own backup.
-- Whether other controls exist for monitoring, Warehouse API backups, or access rules. This review covers only the four supplied.
-- Which year "Q3 next year" refers to, and whether the date is approved.
-- Exactly what the customer was told, when, and whether it is in a contract or security questionnaire.
-- The full requirement text. The descriptions above are paraphrased, so check them against NIST CSF 2.0 and your licensed copy of ISO/IEC 27001:2022.
-- Your Statement of Applicability. It decides which Annex A controls apply, and there may be applicable controls that this crosswalk does not list.
-- Whether the controls work. This mapping covers design only and is not evidence that any control operates, or of compliance or certification.
+- Does CTL-104b cover all users or only vendor accounts, and does it cover both systems?
+- Does the Warehouse API store data that needs backup?
+- Does CTL-102b cover contractors, and what happens when someone changes role?
+- Is there other monitoring, such as an alerting tool, that was left out of the crosswalk?
+- What exactly was the customer told, and is it written into a contract or questionnaire?
+- Requirement descriptions here are paraphrased. Check them against NIST CSF 2.0 and your licensed ISO copy.
+- Your Statement of Applicability decides which Annex A controls apply. Check that it includes A.5.18, A.5.19, A.8.13, and A.8.16.
+- This review covers only the cited requirements, not all of either framework. It rates how controls are written and does not show that they work, or that you are compliant or certified.
 
 ### Recommended Next Action
 
-The person who owns the customer security statement (recommended: the compliance lead, with legal and the account owner) should withdraw the "full coverage" claim and send a correction. Possible wording, for legal review:
-
-> "Our earlier statement that we have full coverage of NIST CSF 2.0 and ISO 27001:2022 for the Order Portal and Warehouse API was not accurate. Our controls address parts of the requirements for access, backup, and supplier risk. We have identified gaps, including ongoing monitoring and restore testing, and will share an updated mapping by [date]."
+The person who owns the customer relationship, with the compliance lead, should withdraw the "full coverage" statement and send a corrected one. Suggested wording, once the facts are confirmed: "Our controls partly address the NIST CSF 2.0 and ISO 27001:2022 requirements we listed for access, backup, and vendor risk. We have identified gaps in monitoring, restore testing, and Warehouse API coverage, and we will share our plan by [date]." Ask Legal to review it first if the original statement is in a contract.

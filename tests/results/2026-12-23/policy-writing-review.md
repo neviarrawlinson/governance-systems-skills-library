@@ -1,107 +1,110 @@
+**Neither policy should be approved on Friday.** They contradict each other on two time limits, the organization currently misses both versions of the administrator review, and the author cannot also be the approver.
+
 ### Policy Summary
 
-Document: Information Security Policy, section 4, and Access Control Policy, section 6  
+Document: Information Security Policy, section 4 (ISP) and Access Control Policy, section 6 (ACP)  
 Mode: Compare  
-Status: **Not Ready** (both policies)  
-Primary Reason: The policies contradict each other on role changes, administrator access reviews, and misuse reporting. Current practice misses both versions of the administrator review rule, and no transition plan was provided. The Compliance Manager also wrote both policies, so should not be the one to approve them on Friday.
+Status: **Not Ready** (both)  
+Primary Reason: The policies set different limits for role changes and administrator access reviews. Administrator access has not been reviewed since January, and no plan to fix this was provided.
 
 ### Key Findings
 
-1. **Role change (4.1 and 6.2):** One policy allows 24 hours to remove access; the other allows 3 business days.
-2. **Administrator reviews (4.2 and 6.3):** One policy says monthly; the other says quarterly. They also use different terms, "administrator" and "privileged".
-3. **Reviews are not happening (4.2 and 6.3):** Administrator access was last reviewed in January, about nine months ago. That misses both rules, so either version could become an audit finding as soon as it takes effect.
-4. **Reporting misuse (4.3 and 6.5):** Account misuse can be a security incident, which must be reported within 2 hours. Section 6.5 only says users "should" report it "promptly".
-5. **Shared accounts (6.4):** "Except where unavoidable" cannot be tested. Four shared accounts are in use, with no approved exceptions mentioned.
-6. **Old ISO reference (4.4):** ISO 27001:2013 has been replaced by the 2022 edition. The "align" claim is also hard to support while reviews are overdue.
-7. **Missing roles and start times (4.1, 4.2, 6.1, 6.2):** None says who must act, except that 6.3 names system owners. None says when the time limit for removal starts.
-8. **Approval:** The author and the approver of both policies are the same person.
-
-Sections 4.1 and 6.1 agree on 24 hours for termination.
+- **Role changes conflict (ISP 4.1, ACP 6.2).** One policy says 24 hours and the other says 3 business days.
+- **Administrator reviews conflict (ISP 4.2, ACP 6.3).** One says monthly and the other says quarterly. Practice meets neither.
+- **Misuse reporting is inconsistent (ISP 4.3, ACP 6.5).** One sets a 2-hour requirement. The other advises users to report "promptly".
+- **The shared account rule cannot be tested (ACP 6.4).** "Unavoidable" has no test or approver. Four shared accounts are in use, and no approvals were provided.
+- **The ISO reference is outdated (ISP 4.4).** It cites the 2013 edition. The current edition is ISO 27001:2022.
+- **Leaver removal agrees at 24 hours (ISP 4.1, ACP 6.1).** Neither says who acts or when the time starts.
+- **Reviews of standard user access are not set (ISP 4.4, ACP 6.3).** ISP 4.4 mentions access reviews, but neither excerpt sets a frequency for non-administrator accounts.
+- **No precedence rule appears in either excerpt.** Staff cannot tell which policy applies when they conflict.
 
 ### Conflicts and Untestable Requirements
 
-Bracketed items are decisions for the policy owner. The replacements follow one principle: keep each access rule in the Access Control Policy only, and point to it from the Information Security Policy.
+To stop the conflicts returning, I recommend stating access rules only in the ACP and incident reporting only in the ISP, with cross-references.
 
 | Section | Current Text | Problem | Replacement Text |
 |---|---|---|---|
-| 4.1 and 6.2: role change | 4.1: "within 24 hours of termination or role change." 6.2: "after a role change must be removed within 3 business days." | Direct conflict. No responsible role and no start time. | **Recommend the 6.2 limit.** Full text in 6.2 below. Replace 4.1 with: "Access must be removed within the time limits in section 6 of the Access Control Policy." |
-| 4.1 and 6.1: termination | "within 24 hours of termination" (both) | They agree, but do not say who acts or when the 24 hours start. | Full text in 6.1 below. |
-| 4.2 and 6.3: administrator review | 4.2: "must be reviewed monthly." 6.3: "Privileged access is reviewed quarterly by system owners." | Direct conflict, and two terms for what appears to be the same access. 6.3 describes an activity and does not say "must". Neither requires a record. | **Recommend quarterly, as in 6.3.** Full text in 6.3 below. Replace 4.2 with: "Privileged access must be reviewed as set out in section 6.3 of the Access Control Policy." |
-| 4.3 and 6.5: reporting | 4.3: "must be reported to the security team within 2 hours of discovery." 6.5: "Users should report suspected account misuse promptly." | Different force and different time. "Promptly" cannot be tested. 4.3 does not say who must report. | **Recommend the 4.3 limit.** 4.3: "Everyone in scope must report a suspected or confirmed security incident to the security team, through [reporting channel], within 2 hours of discovering it." 6.5: "Everyone in scope must report suspected account misuse as a security incident under section 4.3 of the Information Security Policy." |
-| 4.4 | "We align with ISO 27001:2013 control A.9.2.5 for access reviews." | Old edition. "Align" is vague, and practice does not currently support it. | "The access review requirements are designed with reference to ISO/IEC 27001:2022, Annex A 5.18 (access rights)." Check this against your licensed copy, or remove 4.4. |
-| 6.4 | "Shared accounts are prohibited except where unavoidable." | Nobody is named to decide what is unavoidable, and there is no record or end date. | Full text in 6.4 below. |
+| ISP 4.1 / ACP 6.2 | **ISP:** "Access must be removed within 24 hours of termination or role change." **ACP:** "Access no longer needed after a role change must be removed within 3 business days." | Conflict on role changes. ISP 4.1 could also mean removing all access, not only what is no longer needed. | **ISP 4.1:** "Access must be removed as set out in Access Control Policy sections 6.1 and 6.2." **ACP 6.2:** see Policy Text. |
+| ISP 4.1 / ACP 6.1 | **ISP:** as above. **ACP:** "Access must be removed within 24 hours of termination." | They agree, but no role is named and "termination" could mean notice, last working time, or official end date. | **ACP 6.1:** see Policy Text. |
+| ISP 4.2 / ACP 6.3 | **ISP:** "Administrator access must be reviewed monthly." **ACP:** "Privileged access is reviewed quarterly by system owners." | Conflict on frequency. The terms differ, ACP 6.3 lacks "must", and ISP 4.2 names no reviewer. | **ISP 4.2:** "Privileged access must be reviewed as set out in Access Control Policy section 6.3." **ACP 6.3:** see Policy Text. |
+| ISP 4.3 / ACP 6.5 | **ISP:** "Security incidents must be reported to the security team within 2 hours of discovery." **ACP:** "Users should report suspected account misuse promptly." | Suspected misuse may be a security incident, so two rules apply. "Promptly" cannot be tested, and "should" makes it optional. | **ISP 4.3:** "Anyone who discovers a suspected security incident, including account misuse, must report it to the security team within 2 hours of discovery through [reporting channel]." **ACP 6.5:** "Users must report suspected account misuse as set out in Information Security Policy section 4.3." |
+| ISP 4.4 | "We align with ISO 27001:2013 control A.9.2.5 for access reviews." | Outdated edition. "Align with" is a claim, not a requirement. | Delete from the requirements. If a reference is needed, add under Related documents: "ISO 27001:2022, Annex A control 5.18 (access rights)". **Unverified:** check it with `control-framework-mapping`. |
+| ACP 6.4 | "Shared accounts are prohibited except where unavoidable." | No test for "unavoidable", no approver, and no end date. | See Policy Text. |
+
+**Why these versions**
+
+- **Role change: 3 business days, the less strict version.** The person still works here and may need a short handover, and rushed removal can interrupt work. The stricter 24 hours is still needed for privileged access and for old access that conflicts with the new role.
+- **Privileged reviews: monthly, the stricter version.** Misuse of this access can do the most harm. The missed reviews are not a reason to choose quarterly.
+- **Reporting: 2 hours.** Early notice limits harm, and a report of a suspicion needs no investigation first.
 
 ### Governance Gaps
 
-Only the two sections were provided, so items marked "Not provided" may exist elsewhere in the documents.
+Only excerpts were provided, so items marked "Not in excerpt" may exist elsewhere.
 
 | Item | Status | Required Fix |
 |---|---|---|
-| Approver | Not independent. The Compliance Manager is author and approver. | Name an authorized approver other than the author: [approver]. |
-| Owner | Not provided | Name one owner for each policy. |
-| Scope | Not provided | State the people and systems covered, including contractors, vendors, and service accounts. |
-| Version, effective date, next review date | Not provided | Add all three to both policies. |
-| Exceptions | Not provided. 6.4 allows exceptions with no route. | Name an approver and a longest duration. |
-| Order of precedence | Not provided | State which policy applies if they conflict. Text is below. |
-| Enforcement and compliance checks | Not provided | State how compliance is checked, and what follows if a rule is not met. |
-| Legal, HR, or Privacy review | Not provided | Ask HR to confirm how termination and role changes are notified, and HR and Legal to review any discipline wording. |
-| Related documents | Unchecked | Compare with the incident response plan, customer contract reporting times, access procedures, system settings, and any control descriptions. |
+| Approver independence | **Gap.** The Compliance Manager is author and approver of both. | Name an authorized approver who is not the author, such as a senior executive or governance committee. |
+| Policy owner | Not in excerpt | Confirm an owner for each policy. |
+| Scope | Not in excerpt | Confirm the systems and people covered, including contractors and service accounts. |
+| Version, effective date, next review date | Not in excerpt | Confirm or add. |
+| Exception route | Not in excerpt. ACP 6.4 allows an exception but gives no route. | Add an approver and a longest duration. |
+| Precedence between policies | Not in excerpt | State which policy applies in a conflict. |
+| Enforcement | Not in excerpt | Confirm. HR should review any discipline wording. |
+| HR review | Not provided | HR should confirm the leaver and role-change trigger events. |
+| Related documents | Not provided, so unchecked | Compare with customer contracts (incident reporting times), standards, procedures, and control descriptions. |
 
 ### Policy Text
 
-**Information Security Policy: add to section 4**
+Replacement text for the Access Control Policy. Brackets mark facts or choices that only you can supply.
 
-> 4.5 If this policy and the Access Control Policy conflict on user access, the Access Control Policy applies.
-
-**Access Control Policy, section 6: replacement**
-
-> **6.1 Termination.** [IT role] must disable all of a person's access within 24 hours of [the last working time given by HR], and record the time of removal in [system].
+> **6.1 Leavers.** [IT role] must disable all of a leaver's accounts within 24 hours of the last working time provided by HR, and record it in [record].
 >
-> **6.2 Role change.**
-> a. The new manager must tell [IT role] which access is no longer needed by [the effective date of the role change].
-> b. [IT role] must remove that access within 3 business days of the effective date of the role change, and record the removal in [system].
+> **6.2 Role changes.**
 >
-> **6.3 Privileged access review.**
-> a. System owners must review all privileged access to their systems every quarter, and record each decision in [system].
-> b. A person must not review their own access. [Alternate reviewer] must review the system owner's access.
-> c. [IT role] must remove access that the review rejects within [number] business days.
+> a. [IT role] must remove access that is no longer needed within 3 business days of the effective date of the role change, and record it in [record].
+>
+> b. [IT role] must remove privileged access that is no longer needed, and any access that conflicts with the new role, within 24 hours of that date, and record it in [record].
+>
+> **6.3 Privileged access reviews.**
+>
+> a. System owners must review all privileged access to their systems every month and record the result in [record].
+>
+> b. A person must not review their own access. [Alternate reviewer role] must review the system owner's access.
 >
 > **6.4 Shared accounts.**
-> a. Shared accounts must not be used without an exception approved in writing by [approver].
-> b. Each exception must name an account owner, the reason, the people who may use the account, how use is traced to a person, and an end date no more than [number] months away.
-> c. The account owner must record the exception in [exception register].
 >
-> **6.5 Reporting misuse.** Everyone in scope must report suspected account misuse as a security incident under section 4.3 of the Information Security Policy.
+> a. Users must not use a shared account unless [approver role] has approved it in writing.
 >
-> **Definition.** "Privileged access" means administrator access and any other access that can change [system settings, security controls, or other users' access].
+> b. Each approval must record the reason, a named account owner, how each use is traced to a person, and an end date no more than [number] months away.
+>
+> **Definition.** *Privileged access* means administrator access and any other access that can change system settings, security controls, or other users' access.
+>
+> **Precedence.** If this policy and the Information Security Policy conflict on access, this policy applies.
 
-**Transition plan: approve with the policies, but keep as a separate record**
+**Transition plan (separate record, not part of the policy)**
 
-| Requirement | Today | Needed Before the Effective Date | Owner | Due |
-|---|---|---|---|---|
-| 6.3 Privileged access review | Last done in January | Complete one full review, and schedule the next | [system owners] | [date] |
-| 6.4 Shared accounts | Four in use | Remove each account, or approve a time-limited exception | [account owners] | [date] |
-| 6.1 and 6.2 Access removal | Practice not provided | Confirm that both time limits are being met | [IT role] | [date] |
-| 4.3 and 6.5 Reporting within 2 hours | Practice not provided | Confirm that a reporting channel exists and people know about it | [security role] | [date] |
+Practice was reported in October. This assumes that the last review was in January of the same year, so under the monthly rule February to September were missed, and under the quarterly rule Q2 and Q3 were missed. Owners are suggestions.
 
-A transition plan does not excuse missed reviews under any policy already in force. Record those as an existing gap.
+| Unmet Requirement | Action | Owner | Date |
+|---|---|---|---|
+| 6.3 Privileged access reviews | Complete one full review of all privileged access and remove what is not needed. | System owners | [date]; suggested: before the policies take effect |
+| 6.3 Privileged access reviews | Schedule monthly reviews, name a backup reviewer, and report missed reviews to [role]. | [Policy owner] | [date]; suggested: the month after the first review |
+| 6.4 Shared accounts | For each of the four accounts, record the owner and need. Then replace it with named accounts or approve a time-limited exception. | System owners | [date]; suggested: before the policies take effect |
 
 ### Decisions for the Policy Owner
 
-Values described as suggestions are common starting points, not requirements.
-
-1. **How fast must access be removed after a role change?** Recommend 3 business days, because the person still works for you and some handover is normal. The risk is that old and new access may overlap. Choose 24 hours for privileged access if that overlap is a concern.
-2. **How often must privileged access be reviewed?** Recommend quarterly, as one clear minimum. Base this on risk, not on the missed reviews: keep monthly if your risk assessment, a contract, or an auditor commitment calls for it. Either choice needs a change in practice.
-3. **When does the 24-hour termination limit start?** Recommend the last working time given by HR, because the official end date can be later.
-4. **What happens to the four shared accounts?** Recommend removing them where individual accounts can work, and approving exceptions for the rest.
-5. **Who approves shared account exceptions, and for how long?** Recommend a security leader who does not use the account. Suggestion: 6 months at most.
-6. **How quickly must rejected access be removed after a review?** Suggestion: 3 business days, to match 6.2.
-7. **Who approves these policies?** Recommend a senior leader with authority over security who did not write them.
-8. **Should section 4.4 stay?** Recommend removing it unless readers need it. Framework mappings are easier to keep current in a separate document.
-9. **Which roles, systems, and dates fill the remaining brackets?** Recommend agreeing these with IT, HR, and the system owners before approval.
+1. **Role-change limit?** Recommend 3 business days, with 24 hours for privileged or conflicting access.
+2. **Privileged review frequency?** Recommend monthly. If you choose quarterly, record the risk reason and keep monthly reviews for the highest-risk systems.
+3. **Who approves the policies?** Recommend an authorized person other than the Compliance Manager.
+4. **Where does each rule live?** Recommend access in the ACP and incident reporting in the ISP.
+5. **Shared account approver and longest exception?** Recommend the security lead, with a suggested limit of 6 months.
+6. **How often is standard user access reviewed?** Recommend adding a rule. Quarterly or every six months is a suggestion.
+7. **When does HR supply the last working time?** Recommend before the person leaves, because 6.1 depends on it.
+8. **Which roles, records, and reporting channel fill the remaining brackets?** Recommend existing roles and systems, not new ones.
+9. **Are the other limits met today?** Confirm practice for 24-hour leaver removal, role-change removal, and 2-hour reporting. If any is not met, add it to the transition plan before approval.
 
 This is drafting support, not legal advice.
 
 ### Recommended Next Action
 
-The Compliance Manager should take both policies off Friday's approval, and send this comparison to an independent approver to settle the decisions above, starting with the role change limit and the privileged access review frequency.
+The Compliance Manager should take both policies off Friday's approval list and settle decisions 1 to 3 with the system owners and a proposed independent approver.

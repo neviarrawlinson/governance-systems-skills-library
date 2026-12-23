@@ -17,6 +17,11 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `control-evidence-quality-check` | Audit Readiness | Evaluates audit evidence for completeness, accuracy, traceability, date coverage, reviewer signoff, control relevance, and submission readiness. Use when reviewing SOC 2, ISO 27001, ITGC, access review, change management, incident, vendor, or policy evidence before submitting to auditors. |
 | `governance-metrics-summary` | Governance Reporting | Turns operational governance data into leadership-ready metrics, trends, risks, exceptions, and action-oriented summaries. Use when summarizing CAB metrics, change volume, emergency changes, delayed closures, RCA actions, audit requests, evidence status, policy exceptions, or GRC program health. |
 | `ai-governance-intake-review` | AI Governance | Reviews proposed AI tools, models, automations, copilots, data uses, and AI-assisted workflows for governance, risk, privacy, security, compliance, ownership, transparency, and approval readiness. Use when evaluating AI tool intake, AI vendor requests, internal AI workflow proposals, or AI risk reviews. |
+| `control-framework-mapping` | Control Mapping | Maps internal controls to SOC 2, ISO 27001:2022, NIST CSF 2.0, NIST SP 800-53, and COBIT 2019, rates each mapping, and lists coverage gaps. |
+| `control-testing-workpaper` | Control Assurance | Plans control tests and drafts workpapers covering design, population, samples, exceptions, and conclusions. |
+| `audit-finding-remediation` | Issue Management | Writes audit findings, reviews action plans, tracks overdue items, and decides whether evidence supports closure. |
+| `user-access-review` | Access Governance | Reviews access listings and completed access reviews for leavers, excess access, ownerless accounts, and segregation of duties conflicts. |
+| `policy-writing-review` | Policy Governance | Drafts and reviews policies, standards, and procedures for testable requirements, consistency, ownership, and fit with practice. |
 
 ## Skill folder standard
 

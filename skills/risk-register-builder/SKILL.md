@@ -11,6 +11,8 @@ Use this skill to turn informal risk information into structured risk register e
 
 The skill should produce clear, business-readable risk statements that include cause, event, impact, likelihood, severity, owner, mitigation, controls, and next steps.
 
+Use `audit-finding-remediation` to write an audit finding, or to track one through to closure.
+
 ## Risk Statement Pattern
 
 Use this structure when possible:

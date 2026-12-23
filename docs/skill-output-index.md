@@ -22,6 +22,11 @@ This page provides a quick index of every tested output example in the Governanc
 | Control Evidence Quality Check | [Change Management Control Evidence Quality Check](../skills/control-evidence-quality-check/examples/tested-output.md) |
 | Governance Metrics Summary | [Governance Metrics Leadership Summary](../skills/governance-metrics-summary/examples/tested-output.md) |
 | AI Governance Intake Review | [AI Reporting Assistant Governance Intake Review](../skills/ai-governance-intake-review/examples/tested-output.md) |
+| Control framework mapping | [Test case output](../tests/results/2026-12-23/control-framework-mapping.md) |
+| Control testing | [Test case output](../tests/results/2026-12-23/control-testing-workpaper.md) |
+| Audit finding and remediation | [Test case output](../tests/results/2026-12-23/audit-finding-remediation.md) |
+| User access review | [Test case output](../tests/results/2026-12-23/user-access-review.md) |
+| Policy writing and review | [Test case output](../tests/results/2026-12-23/policy-writing-review.md) |
 
 ## Why Tested Outputs Matter
 

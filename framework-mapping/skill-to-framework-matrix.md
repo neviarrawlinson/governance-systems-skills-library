@@ -19,6 +19,11 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `control-evidence-quality-check` | Evidence reliability, control operation, audit readiness | Evidence sufficiency, completeness, and traceability | Govern, Identify | MEA03, MEA01 | Assess whether evidence demonstrates control operation and is ready for audit submission. |
 | `governance-metrics-summary` | Performance monitoring, governance reporting | Control monitoring and management review | Govern, Identify, Respond | MEA01, EDM05 | Summarize governance metrics, exceptions, trends, risks, and leadership actions. |
 | `ai-governance-intake-review` | AI use governance, supplier risk, data protection | Security, confidentiality, privacy, change and vendor risk | Govern, Identify, Protect | APO12, APO14, BAI03 | Review AI use cases for data use, model risk, vendor risk, transparency, and approval readiness. |
+| `control-framework-mapping` | Control library, Statement of Applicability support | Control design and coverage across criteria | Govern, Identify | MEA02, APO01 | Show which requirements each control meets, how strongly, and what is uncovered. |
+| `control-testing-workpaper` | Internal audit, control effectiveness evaluation | Ongoing and separate evaluations of controls | Govern, Identify | MEA02, MEA04 | Test a control and document a conclusion that another reviewer can repeat. |
+| `audit-finding-remediation` | Nonconformity and corrective action | Reporting and correcting control deficiencies | Govern, Identify | MEA02, MEA04, APO12 | Take a finding from first draft to closure supported by evidence. |
+| `user-access-review` | Access rights, privileged access, segregation of duties | Logical access, least privilege, segregation of duties | Govern, Protect | DSS05, DSS06 | Find access to remove or change, and decide whether an access review is reliable. |
+| `policy-writing-review` | Information security policies, documented information | Policies and procedures | Govern | APO01, EDM01 | Write policies that people can follow and auditors can test. |
 
 ## Practical Interpretation
 
@@ -37,6 +42,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Vendor and third-party risk | `third-party-risk-review`, `ai-governance-intake-review`, `control-evidence-quality-check` |
 | Executive governance reporting | `governance-metrics-summary`, `executive-grc-summary`, `risk-register-builder` |
 | AI governance | `ai-governance-intake-review`, `third-party-risk-review`, `policy-exception-review` |
+| Control assurance | `control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `control-evidence-quality-check` |
+| Access governance | `user-access-review`, `policy-exception-review`, `control-testing-workpaper` |
+| Policy governance | `policy-writing-review`, `policy-exception-review`, `control-framework-mapping` |
 
 ## How to Use This Matrix
 

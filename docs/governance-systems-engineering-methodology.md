@@ -105,6 +105,11 @@ Each skill in this repository maps to a real governance workflow:
 | Risk register documentation | `risk-register-builder` |
 | Executive reporting | `executive-grc-summary` |
 | Policy exception review | `policy-exception-review` |
+| Control and framework mapping | `control-framework-mapping` |
+| Control testing and workpapers | `control-testing-workpaper` |
+| Audit finding and remediation tracking | `audit-finding-remediation` |
+| User access review and segregation of duties | `user-access-review` |
+| Policy writing and review | `policy-writing-review` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |
 | Metrics reporting | `governance-metrics-summary` |

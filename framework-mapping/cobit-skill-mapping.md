@@ -17,6 +17,11 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `control-evidence-quality-check` | MEA01 Managed Performance and Conformance Monitoring, MEA03 Managed Compliance | Reviews whether evidence supports control operation and audit readiness. |
 | `governance-metrics-summary` | MEA01 Managed Performance and Conformance Monitoring, EDM05 Stakeholder Engagement | Summarizes metrics, exceptions, trends, and leadership actions. |
 | `ai-governance-intake-review` | APO12 Managed Risk, APO14 Managed Data, BAI03 Managed Solutions Identification and Build | Reviews AI use cases for data, vendor, model, access, and approval risks. |
+| `control-framework-mapping` | MEA02 Managed System of Internal Control, APO01 Managed I&T Management Framework | Show which requirements each control meets, how strongly, and what is uncovered. |
+| `control-testing-workpaper` | MEA02 Managed System of Internal Control, MEA04 Managed Assurance | Test a control and document a conclusion that another reviewer can repeat. |
+| `audit-finding-remediation` | MEA02 Managed System of Internal Control, MEA04 Managed Assurance, APO12 Managed Risk | Take a finding from first draft to closure supported by evidence. |
+| `user-access-review` | DSS05 Managed Security Services, DSS06 Managed Business Process Controls | Find access to remove or change, and decide whether an access review is reliable. |
+| `policy-writing-review` | APO01 Managed I&T Management Framework, EDM01 Governance Framework | Write policies that people can follow and auditors can test. |
 
 ## COBIT Workflow Themes
 

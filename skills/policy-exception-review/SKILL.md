@@ -9,6 +9,8 @@ description: Reviews policy exception requests for business justification, risk 
 
 Use this skill to evaluate whether a policy exception request is complete, justified, time-bound, risk-aware, and ready for approval or escalation.
 
+Use `policy-writing-review` to draft or change the policy itself.
+
 ## Review Criteria
 
 ### Exception Scope

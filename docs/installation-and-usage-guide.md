@@ -48,6 +48,11 @@ Use the skill that best matches the workflow you are trying to complete.
 | Convert a finding into a risk register entry | `risk-register-builder` |
 | Summarize governance issues for leadership | `executive-grc-summary` |
 | Review a policy exception | `policy-exception-review` |
+| Map controls to frameworks | `control-framework-mapping` |
+| Test a control and write the workpaper | `control-testing-workpaper` |
+| Write, track, or close an audit finding | `audit-finding-remediation` |
+| Review user access and segregation of duties | `user-access-review` |
+| Write or review a policy | `policy-writing-review` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |
 | Summarize governance metrics | `governance-metrics-summary` |

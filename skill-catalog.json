@@ -68,6 +68,36 @@
       "category": "AI Governance",
       "maturity": "Advanced",
       "description": "Reviews proposed AI tools, models, automations, copilots, data uses, and AI-assisted workflows for governance, risk, privacy, security, compliance, ownership, transparency, and approval readiness. Use when evaluating AI tool intake, AI vendor requests, internal AI workflow proposals, or AI risk reviews."
+    },
+    {
+      "name": "control-framework-mapping",
+      "category": "Control Mapping",
+      "maturity": "Advanced",
+      "description": "Maps internal controls to SOC 2 Trust Services Criteria, ISO 27001:2022 Annex A, NIST CSF 2.0, NIST SP 800-53, and COBIT 2019, rates how fully each control meets each requirement, and lists coverage gaps. Use when building or reviewing a control matrix, crosswalk, or common control set, checking what a new framework adds, or updating outdated framework references."
+    },
+    {
+      "name": "control-testing-workpaper",
+      "category": "Control Assurance",
+      "maturity": "Advanced",
+      "description": "Plans control tests and drafts audit workpapers for design and operating effectiveness, covering test attributes, population completeness, sample selection, tick-mark results, exceptions, and conclusions. Use when testing SOC 2, SOX ITGC, or ISO 27001 controls, writing a test plan or test script, documenting walkthroughs or sample results, or evaluating a control exception."
+    },
+    {
+      "name": "audit-finding-remediation",
+      "category": "Issue Management",
+      "maturity": "Advanced",
+      "description": "Writes audit findings with condition, criteria, cause, effect, and recommendation, reviews management action plans, tracks remediation status and overdue items, and decides whether evidence supports closure. Use when drafting an audit issue, responding to a finding, reviewing a corrective action plan, extending a due date, tracking open findings, or closing one."
+    },
+    {
+      "name": "user-access-review",
+      "category": "Access Governance",
+      "maturity": "Advanced",
+      "description": "Reviews user access listings and access certification results for leavers, excess or privileged access, orphaned, shared, and service accounts, reviewer independence, removal follow-through, and segregation of duties conflicts. Use when running or checking a periodic user access review (UAR), recertifying access, analyzing a role or entitlement export, or testing for SoD conflicts."
+    },
+    {
+      "name": "policy-writing-review",
+      "category": "Policy Governance",
+      "maturity": "Advanced",
+      "description": "Drafts and reviews policies, standards, and procedures for clear and testable requirements, scope, ownership, approval, exceptions, review dates, conflicts with other policies, and fit with actual practice. Use when writing a new policy, updating or simplifying an existing one, comparing policies for contradictions, or preparing a policy for approval, annual review, or audit."
     }
   ]
 }

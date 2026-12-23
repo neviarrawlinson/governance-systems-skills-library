@@ -17,6 +17,11 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `control-evidence-quality-check` | Evidence sufficiency and control operation | Reviews whether evidence demonstrates control operation and traceability. |
 | `governance-metrics-summary` | Performance evaluation and management review | Summarizes control gaps, trends, risks, exceptions, and remediation progress. |
 | `ai-governance-intake-review` | New technology risk, supplier risk, data protection | Reviews AI tool usage, data handling, vendor evidence, prompt retention, transparency, and approval readiness. |
+| `control-framework-mapping` | Control library, Statement of Applicability support | Show which requirements each control meets, how strongly, and what is uncovered. |
+| `control-testing-workpaper` | Internal audit, control effectiveness evaluation | Test a control and document a conclusion that another reviewer can repeat. |
+| `audit-finding-remediation` | Nonconformity and corrective action | Take a finding from first draft to closure supported by evidence. |
+| `user-access-review` | Access rights, privileged access, segregation of duties | Find access to remove or change, and decide whether an access review is reliable. |
+| `policy-writing-review` | Information security policies, documented information | Write policies that people can follow and auditors can test. |
 
 ## Workflow-Based Mapping
 

@@ -17,6 +17,11 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `control-evidence-quality-check` | Control evidence quality | Assesses whether evidence is complete, traceable, timely, and relevant. |
 | `governance-metrics-summary` | Control monitoring and management review | Turns governance metrics into leadership-ready trends and action items. |
 | `ai-governance-intake-review` | AI vendor risk, data processing, confidentiality, privacy | Reviews AI tool intake for data use, vendor due diligence, prompt retention, and approvals. |
+| `control-framework-mapping` | Control design and coverage across criteria | Show which requirements each control meets, how strongly, and what is uncovered. |
+| `control-testing-workpaper` | Ongoing and separate evaluations of controls | Test a control and document a conclusion that another reviewer can repeat. |
+| `audit-finding-remediation` | Reporting and correcting control deficiencies | Take a finding from first draft to closure supported by evidence. |
+| `user-access-review` | Logical access, least privilege, segregation of duties | Find access to remove or change, and decide whether an access review is reliable. |
+| `policy-writing-review` | Policies and procedures | Write policies that people can follow and auditors can test. |
 
 ## SOC 2 Evidence Themes
 

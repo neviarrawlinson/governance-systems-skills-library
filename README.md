@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-11-teal)
+![Skills](https://img.shields.io/badge/skills-16-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -109,6 +109,10 @@ This is not a generic framework reference library. This project is workflow-cent
 - Assessing third-party risk
 - Summarizing governance metrics
 - Reviewing AI use cases before approval
+- Mapping controls to frameworks
+- Testing controls and tracking findings to closure
+- Reviewing user access and segregation of duties
+- Writing and reviewing policies
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -206,6 +210,11 @@ Current plugin-supported skill areas include:
 - Control evidence quality review
 - Governance metrics summary
 - AI governance intake review
+- Control and framework mapping
+- Control testing and workpapers
+- Audit finding and remediation tracking
+- User access review and segregation of duties
+- Policy writing and review
 
 ## Claude Code Plugin Components
 
@@ -265,6 +274,11 @@ Included test cases:
 - [Risk Register Test Case](tests/test-case-risk-register.md)
 - [Policy Exception Test Case](tests/test-case-policy-exception.md)
 - [Governance Metrics Test Case](tests/test-case-governance-metrics.md)
+- [Control Framework Mapping Test Case](tests/test-case-control-framework-mapping.md)
+- [Control Testing Test Case](tests/test-case-control-testing.md)
+- [Audit Finding and Remediation Test Case](tests/test-case-audit-finding-remediation.md)
+- [User Access Review Test Case](tests/test-case-user-access-review.md)
+- [Policy Writing and Review Test Case](tests/test-case-policy-writing-review.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -294,8 +308,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **11 Claude-compatible GRC skills** organized as reusable skill folders
-- **11 tested output examples** using realistic governance scenarios
+- **16 Claude-compatible GRC skills** organized as reusable skill folders
+- **16 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -320,6 +334,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `control-evidence-quality-check` | Audit Readiness | Evaluates audit evidence for completeness, accuracy, traceability, date coverage, reviewer signoff, control relevance, and submission readiness. |
 | `governance-metrics-summary` | Governance Reporting | Turns operational governance data into leadership-ready metrics, trends, risks, exceptions, and action-oriented summaries. |
 | `ai-governance-intake-review` | AI Governance | Reviews proposed AI tools, models, automations, copilots, data uses, and AI-assisted workflows for governance, risk, privacy, security, compliance, ownership, transparency, and approval readiness. |
+| `control-framework-mapping` | Control Mapping | Maps internal controls to SOC 2, ISO 27001:2022, NIST CSF 2.0, NIST SP 800-53, and COBIT 2019, rates each mapping, and lists coverage gaps. |
+| `control-testing-workpaper` | Control Assurance | Plans control tests and drafts workpapers covering design, population, samples, exceptions, and conclusions. |
+| `audit-finding-remediation` | Issue Management | Writes audit findings, reviews action plans, tracks overdue items, and decides whether evidence supports closure. |
+| `user-access-review` | Access Governance | Reviews access listings and completed access reviews for leavers, excess access, ownerless accounts, and segregation of duties conflicts. |
+| `policy-writing-review` | Policy Governance | Drafts and reviews policies, standards, and procedures for testable requirements, consistency, ownership, and fit with practice. |
 
 ## Potential Use Cases
 
@@ -336,6 +355,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Checking whether control evidence is audit-ready | `control-evidence-quality-check` |
 | Turning governance metrics into leadership reporting | `governance-metrics-summary` |
 | Reviewing an AI tool or AI-assisted workflow intake | `ai-governance-intake-review` |
+| Building a control matrix or adding a framework | `control-framework-mapping` |
+| Testing a control and documenting the result | `control-testing-workpaper` |
+| Writing, tracking, or closing an audit finding | `audit-finding-remediation` |
+| Running or checking a user access review | `user-access-review` |
+| Writing, comparing, or approving a policy | `policy-writing-review` |
 
 ## Tested Skill Output
 
@@ -352,6 +376,11 @@ The library includes tested output examples using realistic governance scenarios
 - [Change Management Control Evidence Quality Check Tested Output](skills/control-evidence-quality-check/examples/tested-output.md)
 - [Governance Metrics Leadership Summary Tested Output](skills/governance-metrics-summary/examples/tested-output.md)
 - [AI Reporting Assistant Governance Intake Review Tested Output](skills/ai-governance-intake-review/examples/tested-output.md)
+- [Control framework mapping Tested Output](tests/results/2026-12-23/control-framework-mapping.md)
+- [Control testing Tested Output](tests/results/2026-12-23/control-testing-workpaper.md)
+- [Audit finding and remediation Tested Output](tests/results/2026-12-23/audit-finding-remediation.md)
+- [User access review Tested Output](tests/results/2026-12-23/user-access-review.md)
+- [Policy writing and review Tested Output](tests/results/2026-12-23/policy-writing-review.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -525,7 +554,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 11 skills
+- Tested skill output examples for all 16 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

@@ -28,6 +28,11 @@ third-party-risk-review/
 control-evidence-quality-check/
 governance-metrics-summary/
 ai-governance-intake-review/
+control-framework-mapping/
+control-testing-workpaper/
+audit-finding-remediation/
+user-access-review/
+policy-writing-review/
 ```
 
 Each skill folder contains a `SKILL.md` file and supporting examples or references.

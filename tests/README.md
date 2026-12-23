@@ -32,6 +32,11 @@ The evaluation framework checks whether skill outputs:
 - [Risk Register Test Case](test-case-risk-register.md)
 - [Policy Exception Test Case](test-case-policy-exception.md)
 - [Governance Metrics Test Case](test-case-governance-metrics.md)
+- [Control Framework Mapping Test Case](test-case-control-framework-mapping.md)
+- [Control Testing Test Case](test-case-control-testing.md)
+- [Audit Finding and Remediation Test Case](test-case-audit-finding-remediation.md)
+- [User Access Review Test Case](test-case-user-access-review.md)
+- [Policy Writing and Review Test Case](test-case-policy-writing-review.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

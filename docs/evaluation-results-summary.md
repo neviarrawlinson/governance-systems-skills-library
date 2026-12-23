@@ -20,6 +20,10 @@ Initial test coverage includes:
 - Policy exception review
 - Governance metrics summary
 
+## Latest Results
+
+All 11 skills were run on 2026-12-23. See [Governance Skills Evaluation Results](../tests/governance-skills-eval-results.md) for the findings, fixes, and limits.
+
 ## Next Evaluation Steps
 
 1. Run each test case through the relevant skill.

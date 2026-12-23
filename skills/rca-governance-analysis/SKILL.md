@@ -50,6 +50,15 @@ The goal is not only to confirm the technical cause. The goal is to determine wh
    - Does it identify risk, impact, accountability, and next steps?
    - Are sensitive details handled appropriately?
 
+## Rating Standards
+
+- Strong: Cause, contributing factors, detection, and actions are all complete and evidenced.
+- Adequate: Minor gaps that do not affect the conclusions.
+- Needs Improvement: The account is credible, but the cause, detection, or actions are incomplete.
+- Insufficient: The conclusions cannot be relied on, for example because the timeline contradicts the narrative or the cause stops at human error.
+
+Rate recurrence risk as High when no completed and evidenced action addresses the cause. If the user asks about closure, state "Closure: Approved" or "Closure: Not approved" in the review summary, with the reason.
+
 ## Output Format
 
 ### RCA Governance Review Summary

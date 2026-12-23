@@ -15,6 +15,8 @@
 - `governance-metrics-summary` now returns metrics, trends, and exceptions instead of an approval decision.
 - Sample outputs now follow each skill's output format.
 - Examples now use one fictional ticket format.
+- Skills that recommend a decision or rating now define how to choose it, including when to Hold and when to Reject.
+- All 11 skills were run against their test cases, and the results are recorded in `tests/`.
 - Validation now covers references, sample format, test coverage, catalog entries, and links.
 
 ### Fixed

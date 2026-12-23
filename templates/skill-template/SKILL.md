@@ -26,6 +26,8 @@ State what the skill does not do, and which skill to use instead.
 - Ready with Conditions: [which gaps are minor enough to allow this].
 - Not Ready: [which gaps always block].
 
+If the skill recommends a decision, define when to Hold (it could be approved once information is supplied) and when to Reject (it must be redesigned).
+
 ## Required Output Format
 
 ### Decision Summary

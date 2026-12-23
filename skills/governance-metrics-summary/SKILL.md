@@ -38,6 +38,14 @@ Use this skill to convert raw governance data into a concise executive-ready sum
 
 Executive snapshot, metric table, trend observations, risk/exception callouts, and recommended actions.
 
+## Status Standards
+
+- On Track: No overdue, expired, or unauthorized items need leadership attention.
+- Needs Attention: Control gaps are recurring but contained, and no key control is shown to be failing.
+- At Risk: Approvals, exceptions, or corrective actions have lapsed, or a key risk measure is worsening materially.
+
+If the requester asks for a conclusion that the data does not support, say so and offer wording that it does support.
+
 ## Required Output Format
 
 Return the review in this structure:

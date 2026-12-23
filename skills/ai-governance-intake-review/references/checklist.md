@@ -20,6 +20,7 @@ Use this checklist to perform a structured review before approval, submission, e
 - [ ] Is a human reviewer required before use?
 - [ ] Who validates the output?
 - [ ] Are prohibited uses or approval boundaries defined?
+- [ ] Will people affected by or relying on the output know that AI produced it?
 
 ## Vendor and Security Review
 - [ ] Is this a third-party AI service, embedded feature, internal model, or automation?
@@ -28,3 +29,4 @@ Use this checklist to perform a structured review before approval, submission, e
 ## Governance Decision
 - [ ] Should the use case be approved, conditionally approved, sent to security/privacy/legal, piloted, or rejected?
 - [ ] What conditions or controls are required?
+- [ ] Could a limited pilot use synthetic or de-identified data outside production while reviews finish?

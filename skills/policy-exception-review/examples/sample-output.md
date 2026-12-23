@@ -4,7 +4,7 @@
 
 Status: Not Ready  
 Overall Risk: Medium  
-Recommended Decision: Hold pending additional controls and approvals
+Recommended Decision: Hold
 
 ### Key Findings
 
@@ -23,3 +23,16 @@ Recommended Decision: Hold pending additional controls and approvals
 ### Governance Notes
 
 Policy exception is not ready for approval. Request has a valid operational justification, but requires a defined expiration date, compensating monitoring controls, rollback details, and Security/Compliance review before governance approval.
+
+### Required Follow-Up Actions
+
+1. Set an expiration date for the exception.
+2. Document a rollback plan and a monitoring plan with an owner.
+3. Obtain Security and Compliance review.
+4. Name the risk owner who will accept the residual risk.
+
+### Questions for the Requester
+
+- Why can the change not wait until the freeze ends?
+- How many customers are affected by the reporting defect?
+- Who will monitor the change during the restricted window?

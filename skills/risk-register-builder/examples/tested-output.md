@@ -3,7 +3,7 @@
 ## Input Summary
 
 Finding:  
-During review of production change CM-2026-041, governance identified multiple control gaps. Security review was listed as pending at the time of deployment. Validation evidence only stated “confirmed working” without success criteria, tester ownership, timestamp, or test results. The rollback plan stated “revert if needed” but did not include actual rollback steps, trigger conditions, or ownership. Monitoring evidence was missing, and the related reporting service outage was detected by business users instead of monitoring tools.
+During review of production change CHG-2041, governance identified multiple control gaps. Security review was listed as pending at the time of deployment. Validation evidence only stated “confirmed working” without success criteria, tester ownership, timestamp, or test results. The rollback plan stated “revert if needed” but did not include actual rollback steps, trigger conditions, or ownership. Monitoring evidence was missing, and the related reporting service outage was detected by business users instead of monitoring tools.
 
 Context:  
 System: Reporting Service  
@@ -17,7 +17,7 @@ Control Gaps: Pending security review, weak validation evidence, weak rollback p
 
 | Field | Entry |
 |---|---|
-| Risk ID | RISK-CM-2026-041 |
+| Risk ID | RISK-2041 |
 | Risk Title | Inadequate Production Change Controls for Reporting Service |
 | Risk Category | Change Management / IT Operations |
 | System / Asset | Reporting Service |
@@ -28,7 +28,7 @@ Control Gaps: Pending security review, weak validation evidence, weak rollback p
 | Inherent Risk | High |
 | Residual Risk | High |
 | Review Cadence | Weekly until corrective actions are assigned and in progress. Monthly after remediation begins. |
-| Related Records | CM-2026-041, related RCA, CAB review notes, audit evidence request, corrective action tickets. |
+| Related Records | CHG-2041, related RCA, CAB review notes, audit evidence request, corrective action tickets. |
 
 ## Risk Statement
 

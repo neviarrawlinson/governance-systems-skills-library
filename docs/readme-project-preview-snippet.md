@@ -11,11 +11,11 @@ After screenshots are uploaded to `assets/screenshots/`, copy this section into 
 
 ### Skill Library Scope
 
-![Skill Packs Section](assets/screenshots/skill-packs-section.png)
+![Skill Packs Section](assets/screenshots/skill-library-section.png)
 
 ### Tested Skill Output Index
 
-![Tested Skill Output Index](assets/screenshots/tested-output-index.png)
+![Tested Skill Output Index](assets/screenshots/tested-output-section.png)
 
 ### Repository Structure
 
@@ -23,7 +23,7 @@ After screenshots are uploaded to `assets/screenshots/`, copy this section into 
 
 ### Claude-Compatible Skills Folder
 
-![Skills Folder Structure](assets/screenshots/skills-folder.png)
+![Skills Folder Structure](assets/screenshots/skills-folder-structure.png)
 
 ### Example Tested Output
 

@@ -4,7 +4,7 @@
 
 Status: Not Ready  
 Overall Risk: Medium  
-Recommended Decision: Hold before auditor submission
+Recommended Decision: Hold
 
 ### Key Findings
 
@@ -23,3 +23,16 @@ Recommended Decision: Hold before auditor submission
 ### Governance Notes
 
 Evidence should not be submitted as-is. Add reviewer approval, date coverage, and exception/remediation support before audit submission.
+
+### Required Follow-Up Actions
+
+1. Obtain dated reviewer approval that names the reviewer.
+2. Obtain the exception and remediation record, or written confirmation that there were none.
+3. Confirm that the user export covers the full population and shows its export date.
+4. Replace the Slack screenshot with primary evidence.
+
+### Questions for the Requester
+
+- Who performed the review, and on what date?
+- Were any users removed or changed as a result?
+- When was the user listing exported, and does it include inactive or privileged users?

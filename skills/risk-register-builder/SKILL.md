@@ -86,3 +86,15 @@ Explain the risk in 2 to 4 sentences for a non-technical audience.
 ### Recommended Next Action
 
 Provide one clear next step for the risk owner or governance team.
+
+## Operating Guidance
+
+- Be practical, direct, and decision-oriented.
+- Separate governance blockers from minor documentation improvements.
+- Do not invent approvals, evidence, owners, dates, or risk acceptance.
+- Where information is missing, write "Not provided", state what is missing, and explain why it matters.
+- Label recommended owners and dates as recommendations, not facts.
+
+## Reference Files
+
+Before finalizing the output, read `references/risk-rating-guide.md` and confirm that each item is addressed or listed as a gap.

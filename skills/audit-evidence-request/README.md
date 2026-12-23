@@ -28,7 +28,13 @@ This skill should produce:
 - Required corrections or recommended next actions.
 - A polished note or artifact that can be reused in Jira, Confluence, audit workpapers, or leadership communications.
 
-## Example Files
+## Files
+
+- `SKILL.md`: Claude-compatible skill instructions.
+- `examples/sample-input.md`: Example request.
+- `examples/sample-output.md`: Example skill output.
+- `examples/tested-output.md`: Tested output from a fuller scenario.
+- `references/evidence-quality-checklist.md`: Supporting reference that the skill reads before finalizing.
 
 ## Tested Example
 

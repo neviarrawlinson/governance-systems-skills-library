@@ -87,3 +87,15 @@ Write a concise leadership-ready summary of the incident, governance finding, re
 ### Governance Follow-Up Note
 
 Write a concise note that can be pasted into Jira, Confluence, or an RCA tracking ticket.
+
+## Operating Guidance
+
+- Be practical, direct, and decision-oriented.
+- Separate governance blockers from minor documentation improvements.
+- Do not invent approvals, evidence, owners, dates, or risk acceptance.
+- Where information is missing, write "Not provided", state what is missing, and explain why it matters.
+- Label recommended owners and dates as recommendations, not facts.
+
+## Reference Files
+
+Before finalizing the output, read `references/rca-quality-checklist.md` and confirm that each item is addressed or listed as a gap.

@@ -2,7 +2,7 @@
 
 Determine whether this change is ready for CAB.
 
-**Ticket:** CMCC-1260  
+**Ticket:** CHG-1003  
 **Title:** Deploy customer portal authentication patch  
 **Environment:** Production  
 **Change Type:** Normal  

@@ -4,7 +4,7 @@ Review the following change request for governance completeness and CAB readines
 
 ## Change Request
 
-**Ticket:** CMCC-1245  
+**Ticket:** CHG-1002  
 **Title:** Update production API gateway timeout configuration  
 **Environment:** Production  
 **Change Type:** Standard  

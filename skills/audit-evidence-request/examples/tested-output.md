@@ -6,7 +6,7 @@ Control Area: Change Management
 Request: Provide evidence that production changes were reviewed, approved, tested, and validated before deployment for the selected sample.  
 
 Sample Change:  
-Ticket ID: CM-2026-041  
+Ticket ID: CHG-2041  
 System: Reporting Service  
 Environment: Production  
 Change Type: Normal  
@@ -100,7 +100,7 @@ If the gaps are confirmed, submit the evidence with a clear explanatory note and
 
 **Audit Evidence Submission Note**
 
-The evidence package for CM-2026-041 has been reviewed for audit readiness. The change ticket and manager approval are available. However, several evidence gaps require clarification before final submission.
+The evidence package for CHG-2041 has been reviewed for audit readiness. The change ticket and manager approval are available. However, several evidence gaps require clarification before final submission.
 
 Security review is listed as pending in the known context and must be confirmed to determine whether approval occurred before deployment. Validation evidence currently states “confirmed working,” which does not provide sufficient detail to demonstrate validation criteria, tester ownership, timestamp, or results. Monitoring evidence is not attached, and the rollback plan requires additional detail beyond “revert if needed.”
 

@@ -1,0 +1,78 @@
+# Framework Reference
+
+Short labels for common control themes. These are paraphrased topics, not the official requirement text. Confirm the wording in the source framework before using a mapping in an audit.
+
+Editions: SOC 2 Trust Services Criteria (2017, with 2022 points of focus), ISO/IEC 27001:2022 Annex A, NIST CSF 2.0, NIST SP 800-53 Rev. 5 (Release 5.2.0), COBIT 2019. Check whether a newer edition applies.
+
+## Common Control Themes
+
+Requirements in the same row share a theme. They are not equivalent, so rate each one separately.
+
+| Theme | SOC 2 | ISO 27001:2022 | NIST CSF 2.0 | NIST SP 800-53 | COBIT 2019 |
+|---|---|---|---|---|---|
+| Policies set and maintained | CC5.3 | A.5.1 | GV.PO-01, GV.PO-02 | "-1" control in each family | APO01 |
+| Roles and accountability | CC1.3, CC1.5 | A.5.2, A.5.4 | GV.RR-02 | PM-2, PS-9 | APO01 |
+| Risk assessment | CC3.2 | Clauses 6.1.2, 8.2 | ID.RA-05, ID.RA-06 | RA-3 | APO12 |
+| User registration and identities | CC6.2 | A.5.16 | PR.AA-01 | AC-2, IA-4 | DSS05 |
+| Granting, reviewing, and removing access | CC6.2, CC6.3 | A.5.18 | PR.AA-05 | AC-2 | DSS05, DSS06 |
+| Least privilege and privileged access | CC6.1, CC6.3 | A.8.2, A.5.15 | PR.AA-05 | AC-6 | DSS05 |
+| Segregation of duties | CC6.3, CC5.1 | A.5.3 | PR.AA-05 | AC-5 | DSS06 |
+| Authentication | CC6.1 | A.5.17, A.8.5 | PR.AA-03 | IA-2, IA-5 | DSS05 |
+| Change management | CC8.1 | A.8.32 | ID.RA-07, PR.PS-01 | CM-3, CM-4 | BAI06, BAI07 |
+| Restricting who can change production | CC6.1, CC8.1 | A.8.31, A.8.4 | PR.AA-05 | CM-5 | BAI06, DSS05 |
+| Configuration management | CC7.1 | A.8.9 | PR.PS-01 | CM-2, CM-6 | BAI10 |
+| Vulnerability management | CC7.1 | A.8.8 | ID.RA-01 | RA-5, SI-2 | DSS05 |
+| Logging | CC7.2 | A.8.15 | PR.PS-04 | AU-2, AU-12 | DSS05 |
+| Monitoring for anomalies | CC7.2 | A.8.16 | DE.CM-01, DE.CM-03, DE.CM-09 | SI-4, AU-6 | DSS05 |
+| Evaluating events | CC7.3 | A.5.25 | DE.AE-02, RS.MA-02 | IR-4 | DSS02 |
+| Incident response | CC7.4 | A.5.24, A.5.26 | RS.MA-01 | IR-4, IR-8 | DSS02 |
+| Learning from incidents | CC7.5 | A.5.27 | ID.IM-03 | IR-4 | DSS03 |
+| Backup | A1.2 | A.8.13 | PR.DS-11 | CP-9 | DSS04 |
+| Recovery testing | A1.3 | A.5.30 | ID.IM-02 | CP-4 | DSS04 |
+| Vendor risk | CC9.2 | A.5.19, A.5.20, A.5.22 | GV.SC-07 | SA-9, SR-6 | APO10 |
+| Control monitoring and evaluation | CC4.1 | Clause 9.2, A.5.35, A.5.36 | ID.IM-01 | CA-2, CA-7 | MEA01, MEA02 |
+| Reporting and fixing deficiencies | CC4.2 | Clause 10.2 | ID.IM-01, ID.RA-06 | CA-5 | MEA02 |
+
+The NIST SP 800-53 numbers were checked against NIST's published Release 5.2.0 catalog. The grouping by theme is this library's own judgment.
+
+A1 criteria apply only when Availability is in the SOC 2 scope.
+
+## Old to New References
+
+### ISO 27001:2013 to 2022
+
+| 2013 | 2022 |
+|---|---|
+| A.6.1.2 | A.5.3 |
+| A.9.1.1 | A.5.15 |
+| A.9.2.1 | A.5.16 |
+| A.9.2.2, A.9.2.5, A.9.2.6 | A.5.18 |
+| A.9.2.3 | A.8.2 |
+| A.9.2.4 | A.5.17 |
+| A.12.1.2, A.14.2.2, A.14.2.3, A.14.2.4 | A.8.32 |
+| A.12.1.4, A.14.2.6 | A.8.31 |
+| A.12.3.1 | A.8.13 |
+| A.12.4.1 | A.8.15 |
+| A.12.6.1 | A.8.8 |
+| A.15.2.1, A.15.2.2 | A.5.22 |
+| A.16.1.6 | A.5.27 |
+
+The 2022 edition reuses some short numbers for different topics. For example, `A.6.1` is now screening, not access control. Check the title as well as the number.
+
+### NIST CSF 1.1 to 2.0
+
+| 1.1 | 2.0 |
+|---|---|
+| ID.GV-1 | GV.PO-01, GV.PO-02 |
+| ID.SC-4 | GV.SC-07, ID.RA-10 |
+| PR.AC-1 | PR.AA-01, PR.AA-05 |
+| PR.AC-4 | PR.AA-05 |
+| PR.AC-7 | PR.AA-03 |
+| PR.IP-1 | PR.PS-01 |
+| PR.IP-3 | PR.PS-01, ID.RA-07 |
+| PR.IP-4 | PR.DS-11 |
+| PR.PT-1 | PR.PS-04 |
+| DE.CM-7 | DE.CM-01, DE.CM-03, DE.CM-06, DE.CM-09 |
+| DE.CM-8 | ID.RA-01 |
+
+CSF 2.0 uses two digits after the hyphen (`PR.AA-05`). CSF 1.1 uses one or two without a leading zero (`PR.AC-4`).

@@ -17,6 +17,11 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `control-evidence-quality-check` | Yes | Yes |  |  |  |  |
 | `governance-metrics-summary` | Yes | Yes |  | Yes | Yes |  |
 | `ai-governance-intake-review` | Yes | Yes | Yes |  |  |  |
+| `control-framework-mapping` | Yes | Yes |  |  |  |  |
+| `control-testing-workpaper` | Yes | Yes |  |  |  |  |
+| `audit-finding-remediation` | Yes | Yes |  |  |  |  |
+| `user-access-review` | Yes |  | Yes |  |  |  |
+| `policy-writing-review` | Yes |  |  |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -152,6 +157,60 @@ Primary CSF themes:
 Governance value:
 
 This skill supports AI governance by reviewing data use, AI vendor risk, prompt retention, model training risk, transparency, access, and approval readiness.
+
+### `control-framework-mapping`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Show which requirements each control meets, how strongly, and what is uncovered.
+
+### `control-testing-workpaper`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Test a control and document a conclusion that another reviewer can repeat.
+
+### `audit-finding-remediation`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Take a finding from first draft to closure supported by evidence.
+
+### `user-access-review`
+
+Primary CSF themes:
+
+- Govern
+- Protect
+
+Governance value:
+
+Find access to remove or change, and decide whether an access review is reliable.
+
+### `policy-writing-review`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Write policies that people can follow and auditors can test.
 
 ## NIST CSF Use Cases
 

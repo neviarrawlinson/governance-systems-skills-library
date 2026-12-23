@@ -9,6 +9,8 @@ description: Evaluates audit evidence for completeness, accuracy, traceability, 
 
 Use this skill to determine whether evidence is audit-ready before it is submitted to an auditor, assessor, customer, or internal reviewer.
 
+This skill reviews evidence, not the control. Use `control-testing-workpaper` to test a control and reach a conclusion about it.
+
 ## Review Criteria
 
 ### Evidence Relevance

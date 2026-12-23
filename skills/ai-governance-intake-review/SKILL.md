@@ -29,6 +29,7 @@ Use this skill to evaluate whether an AI use case is ready for governance review
 - Is a human reviewer required before use?
 - Who validates the output?
 - Are prohibited uses or approval boundaries defined?
+- Will people affected by or relying on the output know that AI produced it?
 
 ### Vendor and Security Review
 - Is this a third-party AI service, embedded feature, internal model, or automation?
@@ -37,10 +38,21 @@ Use this skill to evaluate whether an AI use case is ready for governance review
 ### Governance Decision
 - Should the use case be approved, conditionally approved, sent to security/privacy/legal, piloted, or rejected?
 - What conditions or controls are required?
+- Could a limited pilot use synthetic or de-identified data outside production while reviews finish?
 
 ## Expected Output
 
 AI intake readiness decision, risk classification, required reviews, guardrails, and approval conditions.
+
+## Decision Standards
+
+- Approve: No material gaps remain, and any residual risk is accepted by someone with authority.
+- Conditionally Approve: Remaining gaps are minor, and each condition has an owner and a deadline.
+- Hold: Reviews, terms, ownership, or safeguards are missing, but the use case could be approved once they are supplied.
+- Reject: The use case is prohibited or presents a risk that safeguards would not resolve.
+- Escalate: The review is complete, but the decision exceeds the reviewer's authority or the reviewers disagree.
+
+Rate risk as Low, Medium, High, or Critical based on data sensitivity, the effect of a wrong output, the degree of human oversight, and vendor terms. Missing evidence never lowers the rating.
 
 ## Required Output Format
 
@@ -66,7 +78,7 @@ Recommended Decision: Approve / Conditionally Approve / Hold / Reject / Escalate
 
 ### Governance Notes
 
-Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record.
+Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record. Include the required reviews, guardrails, and pilot conditions.
 
 ### Required Follow-Up Actions
 
@@ -84,3 +96,7 @@ Ask only the questions needed to resolve material gaps.
 - Do not invent approvals, evidence, owners, dates, or risk acceptance.
 - Where information is missing, state what is missing and why it matters.
 - Keep final notes usable in Jira, Confluence, audit workpapers, or leadership summaries.
+
+## Reference Files
+
+Before finalizing the output, read `references/checklist.md` and confirm that each item is addressed or listed as a gap.

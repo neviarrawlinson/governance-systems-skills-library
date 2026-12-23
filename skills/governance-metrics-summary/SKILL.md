@@ -38,39 +38,50 @@ Use this skill to convert raw governance data into a concise executive-ready sum
 
 Executive snapshot, metric table, trend observations, risk/exception callouts, and recommended actions.
 
+## Status Standards
+
+- On Track: No overdue, expired, or unauthorized items need leadership attention.
+- Needs Attention: Control gaps are recurring but contained, and no key control is shown to be failing.
+- At Risk: Approvals, exceptions, or corrective actions have lapsed, or a key risk measure is worsening materially.
+
+If the requester asks for a conclusion that the data does not support, say so and offer wording that it does support.
+
 ## Required Output Format
 
 Return the review in this structure:
 
-### Governance Decision Summary
+### Executive Governance Metrics Summary
 
-Status: Ready / Ready with Conditions / Not Ready  
-Overall Risk: Low / Medium / High / Critical  
-Recommended Decision: Approve / Conditionally Approve / Hold / Reject / Escalate
+Reporting Period:  
+Status: On Track / Needs Attention / At Risk  
+Primary Risk Theme:  
+Leadership Decision Needed:
 
-### Key Findings
+### Key Metrics
 
-- Finding 1
-- Finding 2
-- Finding 3
+| Metric | Count | Interpretation |
+|---|---:|---|
+|  |  |  |
 
-### Missing or Weak Areas
+Check that categories reconcile to the total. If they do not, report the difference instead of adjusting a number.
 
-| Area | Issue | Required Fix | Owner / Reviewer |
-|---|---|---|---|
-|  |  |  |  |
+### Trends and Insights
 
-### Governance Notes
+List the most important patterns. Describe something as improving or worsening only when a prior period is provided.
 
-Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record.
+### Exceptions
 
-### Required Follow-Up Actions
+List the items that need leadership visibility.
 
-List the top 3 to 5 actions needed before approval, closure, or escalation.
+### Recommended Actions
 
-### Questions for the Requester
+| Action | Owner | Timing |
+|---|---|---|
+|  |  |  |
 
-Ask only the questions needed to resolve material gaps.
+### Data Gaps
+
+List missing or inconsistent data that limits the conclusions.
 
 ## Operating Guidance
 
@@ -80,3 +91,7 @@ Ask only the questions needed to resolve material gaps.
 - Do not invent approvals, evidence, owners, dates, or risk acceptance.
 - Where information is missing, state what is missing and why it matters.
 - Keep final notes usable in Jira, Confluence, audit workpapers, or leadership summaries.
+
+## Reference Files
+
+Before finalizing the output, read `references/checklist.md` and confirm that each item is addressed or listed as a gap.

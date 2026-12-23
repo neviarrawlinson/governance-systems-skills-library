@@ -1,34 +1,29 @@
 # Sample Output: CAB Readiness Check
 
-## CAB Readiness Decision
+### CAB Readiness Result
 
-**CAB Status:** Not Ready  
-**Decision:** Hold from CAB agenda until blockers are resolved  
-**Primary Blockers:** Missing rollback plan and pending Security approval
+CAB Status: Not Ready  
+Recommended CAB Decision: Hold  
+Primary Reason: The rollback plan is missing and Security approval is pending for a production authentication change.
 
-## Readiness Review
+### CAB Talking Points
 
-| Category | Status | Notes |
-|---|---|---|
-| Implementation Plan | Complete | No blocker identified. |
-| Validation Plan | Complete | No blocker identified. |
-| Rollback Plan | Missing | CAB blocker. A production authentication change must include a tested rollback or contingency plan. |
-| Risk Assessment | Complete | Medium risk appears reasonable. |
-| Monitoring Plan | Complete | No blocker identified. |
-| Manager Approval | Complete | No blocker identified. |
-| Security Approval | Pending | CAB blocker due to authentication impact. |
-| Compliance Approval | Not Required | Acceptable if routing logic is documented. |
+- The change deploys an authentication patch to the production customer portal.
+- Implementation, validation, and monitoring plans are reported as complete, and no freeze window conflict was identified.
+- If the patch fails, customers could lose the ability to log in, and there is no documented way to reverse it.
 
-## CAB Summary
+### Blockers or Conditions
 
-This change should not move to CAB approval until the requester adds a rollback plan and Security approval is completed. The production authentication scope creates a material risk if rollback is not defined.
+| Item | Severity | Owner | Required Action |
+|---|---|---|---|
+| Rollback plan missing | Blocker | Requester | Document backout steps, trigger, and owner, and confirm whether they were tested |
+| Security approval pending | Blocker | Security | Complete the review before the CAB decision |
+| Compliance approval marked not required | Minor | Requester | Record the reason it is not required |
 
-## Required Corrections
+### CAB Summary Statement
 
-1. Add a rollback or contingency plan.
-2. Confirm whether rollback has been tested in a lower environment.
-3. Obtain Security approval before CAB review.
+CHG-1003 deploys an authentication patch to the production customer portal on 2026-05-15 at 8:00 PM PT. The change is on hold until a rollback plan is documented and Security approval is complete.
 
-## Recommended Next Action
+### Final Recommendation
 
-Return the change to the requester with a clear note that CAB review is blocked pending rollback documentation and Security approval.
+Return the change to the requester to add the rollback plan, and ask Security to complete its review. Reconsider the change at the next CAB once both blockers are closed.

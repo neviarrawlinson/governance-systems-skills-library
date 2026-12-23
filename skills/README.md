@@ -27,8 +27,10 @@ SKILL.md
 README.md
 examples/sample-input.md
 examples/sample-output.md
-references/
+references/checklist.md
 ```
+
+See the [Skill Authoring Standard](../docs/skill-authoring-standard.md) for the full rules and the template.
 
 ## Quality standard
 

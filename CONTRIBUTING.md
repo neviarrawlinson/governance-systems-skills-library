@@ -11,6 +11,10 @@ Contributions should strengthen the practical GRC workflow focus of this project
 - Avoid turning this project into a generic framework encyclopedia.
 - Include examples when adding a new skill.
 
+## Adding a Skill
+
+Start from `templates/skill-template/` and follow the [Skill Authoring Standard](docs/skill-authoring-standard.md).
+
 ## Skill Naming
 
 Use lowercase hyphenated names, such as:

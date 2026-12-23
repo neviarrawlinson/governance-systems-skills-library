@@ -1,17 +1,38 @@
 # Sample Output: Executive GRC Summary
 
-## Executive GRC Summary
+### Executive Summary
 
-This week, Governance reviewed 18 production changes, with 4 returned for incomplete validation plans. Two emergency changes were approved after appropriate management and technical review. RCA review identified a recurring monitoring gap across two incidents, which will require corrective action tracking. Audit evidence collection remains active for AWS and Salesforce, and one new risk register entry was opened for incomplete rollback planning in production change records.
+- Change governance is operating, but documentation and monitoring gaps are recurring.
+- 18 production changes were reviewed this week, and 4 were returned for missing validation plans.
+- Two incidents showed the same monitoring gap, which raises the chance that customers notice failures first.
+- A new risk was opened because incomplete rollback plans could extend an outage.
 
-## Key Highlights
+### Current Status
 
-- 18 production changes reviewed.
-- 4 changes returned for documentation gaps.
-- 2 emergency changes approved with required review.
-- Recurring monitoring gaps identified through RCA review.
-- AWS and Salesforce audit evidence collection remains in progress.
+Status: At Risk  
+Primary Risk: Recurring monitoring and rollback planning gaps  
+Decision Needed: Yes. Assign an owner for the recurring monitoring gap.
 
-## Leadership Attention Needed
+### Key Updates
 
-Monitoring gaps are emerging as a recurring RCA theme. Governance recommends tracking corrective actions centrally and reviewing progress during the next leadership update.
+| Area | Update | Owner | Status |
+|---|---|---|---|
+| Production changes | 18 reviewed, 4 returned for missing validation plans | Not provided | Ongoing |
+| Emergency changes | 2 approved after manager and technical approval | Not provided | Completed |
+| RCA | Repeated monitoring gaps across 2 incidents | Not provided | Open |
+| Audit evidence | AWS and Salesforce collection | Not provided | In progress |
+| Risk register | 1 entry opened for incomplete rollback planning | Not provided | Open |
+
+### Risks, Blockers, or Exceptions
+
+- Repeated monitoring gaps could delay detection of future incidents.
+- Incomplete rollback plans could lengthen recovery from a failed change.
+- No owners were provided for open items.
+
+### Next Actions
+
+| Action | Owner | Due Date |
+|---|---|---|
+| Assign an owner for the recurring monitoring gap | IT leadership (recommended) | Not provided |
+| Return incomplete changes until validation plans are added | Governance (recommended) | Ongoing |
+| Confirm the audit evidence deadline for AWS and Salesforce | Governance (recommended) | Not provided |

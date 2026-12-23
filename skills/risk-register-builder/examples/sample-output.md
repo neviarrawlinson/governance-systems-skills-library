@@ -1,23 +1,32 @@
 # Sample Output: Risk Register Builder
 
-## Risk Register Entry
+### Risk Register Entry
 
 | Field | Entry |
 |---|---|
+| Risk ID | To be assigned |
 | Risk Title | Incomplete rollback planning for production changes |
-| Risk Statement | If production changes are allowed to proceed without complete rollback plans, failed implementations may take longer to recover, increasing operational disruption and audit exposure. |
-| Risk Category | Change Management, Operational Risk, IT Governance |
-| Inherent Likelihood | Medium |
-| Inherent Impact | High |
-| Inherent Risk Rating | High |
-| Existing Controls | Manual governance review, CAB review, change documentation requirements |
-| Control Gaps | Jira does not block progression when rollback documentation is missing. Review quality depends on manual detection. |
-| Recommended Treatment | Mitigate |
-| Mitigation Plan | Add required rollback fields, define rejection criteria, create Jira automation to flag or block incomplete production changes, and report exceptions in CAB metrics. |
-| Risk Owner | IT Governance or Change Management Owner |
-| Target Due Date | To be assigned |
-| Residual Risk Expectation | Medium after workflow enforcement and reporting controls are implemented |
+| Risk Category | Change Management / IT Operations |
+| Risk Statement | Because production changes can progress without a complete rollback plan, there is a risk that a failed change cannot be reversed quickly, resulting in extended disruption and audit exposure. |
+| Cause | Jira does not block a change when the rollback plan is missing |
+| Event | A failed production change cannot be reversed quickly |
+| Impact | Longer outages, inconsistent CAB decisions, and weak audit evidence |
+| Likelihood | Medium. The gap occurs sometimes, and detection is manual. |
+| Impact Rating | High. A failed production change could cause a significant outage. |
+| Inherent Risk | High |
+| Existing Controls | Manual governance review |
+| Control Gaps | No system enforcement. Detection depends on individual reviewers. |
+| Mitigation Plan | Make the rollback field required, define rejection criteria, and report exceptions to CAB |
+| Risk Owner | Not provided. Change Management owner recommended. |
+| Due Date Recommendation | Within 60 days |
+| Residual Risk | High today. Target is Medium once enforcement is operating. |
+| Status | Open |
+| Evidence Needed | Workflow configuration, a test showing a blocked change, and monthly exception reports |
 
-## Recommended Next Action
+### Plain-English Summary
 
-Create a Jira enhancement request to enforce rollback documentation for production changes before CAB approval.
+Some production changes move forward without a clear plan for undoing them. If one of those changes fails, it could take longer to restore service. Reviewers currently catch this by hand, so some cases may be missed.
+
+### Recommended Next Action
+
+Assign a risk owner, then request a Jira change that blocks production changes from reaching CAB without a rollback plan.

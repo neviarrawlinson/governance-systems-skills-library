@@ -5,7 +5,8 @@ on:
     branches:
       - main
     paths:
-      - "skills/**"
+      - "**.md"
+      - ".claude-plugin/plugin.json"
       - "scripts/validate-skills.py"
       - "skill-catalog.json"
       - ".github/workflows/validate-skills.yml"

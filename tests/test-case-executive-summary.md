@@ -14,7 +14,7 @@ Governance needs to brief leadership on recurring production change control gaps
 Use the executive-grc-summary skill to turn the following governance activity into an executive-ready summary.
 
 Governance Activity Summary:
-During review of production change CM-2026-041 for the Reporting Service, governance identified control gaps across change approval, validation, rollback planning, monitoring, RCA quality, audit evidence readiness, and risk documentation.
+During review of production change CHG-2041 for the Reporting Service, governance identified control gaps across change approval, validation, rollback planning, monitoring, RCA quality, audit evidence readiness, and risk documentation.
 
 Key Issues:
 - Security review was pending at deployment.

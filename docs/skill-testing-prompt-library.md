@@ -75,7 +75,7 @@ Control Area: Change Management
 Request: Provide evidence that production changes were reviewed, approved, tested, and validated before deployment for the selected sample.
 
 Sample Change:
-Ticket ID: CM-2026-041
+Ticket ID: CHG-2041
 System: Reporting Service
 Environment: Production
 Change Type: Normal
@@ -99,7 +99,7 @@ The ticket includes manager approval and a deployment note. Security review is l
 Use the risk-register-builder skill to convert the following governance finding into a structured risk register entry.
 
 Finding:
-During review of production change CM-2026-041, governance identified multiple control gaps. Security review was listed as pending at the time of deployment. Validation evidence only stated “confirmed working” without success criteria, tester ownership, timestamp, or test results. The rollback plan stated “revert if needed” but did not include actual rollback steps, trigger conditions, or ownership. Monitoring evidence was missing, and the related reporting service outage was detected by business users instead of monitoring tools.
+During review of production change CHG-2041, governance identified multiple control gaps. Security review was listed as pending at the time of deployment. Validation evidence only stated “confirmed working” without success criteria, tester ownership, timestamp, or test results. The rollback plan stated “revert if needed” but did not include actual rollback steps, trigger conditions, or ownership. Monitoring evidence was missing, and the related reporting service outage was detected by business users instead of monitoring tools.
 
 Context:
 System: Reporting Service
@@ -116,7 +116,7 @@ Control Gaps: Pending security review, weak validation evidence, weak rollback p
 Use the executive-grc-summary skill to turn the following governance activity into a concise executive-ready summary.
 
 Governance Activity Summary:
-During review of production change CM-2026-041 for the Reporting Service, governance identified multiple control gaps across change approval, validation, rollback planning, post-deployment monitoring, RCA quality, audit evidence readiness, and risk documentation.
+During review of production change CHG-2041 for the Reporting Service, governance identified multiple control gaps across change approval, validation, rollback planning, post-deployment monitoring, RCA quality, audit evidence readiness, and risk documentation.
 
 Key Issues:
 - Security review was listed as pending at the time of deployment.

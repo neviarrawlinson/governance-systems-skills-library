@@ -20,6 +20,7 @@ Use this skill to evaluate third-party risk and produce a practical vendor revie
 - What data will the vendor access, process, store, or transmit?
 - Does the vendor integrate with internal systems?
 - Will the vendor have admin, API, SSO, production, customer, PHI, PII, financial, or sensitive data access?
+- Is SSO enforced, and will user and service account access be reviewed periodically?
 
 ### Security Evidence
 - Is a SOC 2, ISO 27001 certificate, penetration test summary, security whitepaper, or questionnaire available?
@@ -39,11 +40,21 @@ Use this skill to evaluate third-party risk and produce a practical vendor revie
 ### Risk Rating and Decision
 - What is the recommended risk rating?
 - What conditions should be required before approval?
-- Should the vendor be approved, conditionally approved, deferred, or rejected?
+- Should the vendor be approved, conditionally approved, held, or rejected?
 
 ## Expected Output
 
 Vendor risk summary, missing evidence list, approval conditions, residual risk statement, and stakeholder questions.
+
+## Decision Standards
+
+- Approve: No material gaps remain, and any residual risk is accepted by someone with authority.
+- Conditionally Approve: Remaining gaps are minor, and each condition has an owner and a deadline.
+- Hold: Due diligence evidence, contract terms, or approvals are missing, but the relationship could be approved once they are supplied.
+- Reject: The vendor or the proposed use presents a risk that more evidence would not resolve.
+- Escalate: The review is complete, but the decision exceeds the reviewer's authority or the reviewers disagree.
+
+Rate risk as Low, Medium, High, or Critical based on data sensitivity, access to production systems, business criticality, and the quality of the assurance evidence. Missing evidence never lowers the rating.
 
 ## Required Output Format
 
@@ -69,7 +80,7 @@ Recommended Decision: Approve / Conditionally Approve / Hold / Reject / Escalate
 
 ### Governance Notes
 
-Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record.
+Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record. Include the missing evidence, approval conditions, and residual risk.
 
 ### Required Follow-Up Actions
 
@@ -87,3 +98,7 @@ Ask only the questions needed to resolve material gaps.
 - Do not invent approvals, evidence, owners, dates, or risk acceptance.
 - Where information is missing, state what is missing and why it matters.
 - Keep final notes usable in Jira, Confluence, audit workpapers, or leadership summaries.
+
+## Reference Files
+
+Before finalizing the output, read `references/checklist.md` and confirm that each item is addressed or listed as a gap.

@@ -2,7 +2,7 @@
 
 ## Input Summary
 
-Governance reviewed production change CM-2026-041 for the Reporting Service and identified multiple control gaps across change approval, validation, rollback planning, post-deployment monitoring, RCA quality, audit evidence readiness, and risk documentation.
+Governance reviewed production change CHG-2041 for the Reporting Service and identified multiple control gaps across change approval, validation, rollback planning, post-deployment monitoring, RCA quality, audit evidence readiness, and risk documentation.
 
 Key issues included:
 
@@ -22,7 +22,7 @@ Purpose: Summarize the governance concern, business impact, current status, risk
 
 ### Executive Summary
 
-Governance review of production change CM-2026-041 identified control gaps that contributed to elevated operational and audit risk for the Reporting Service. The change record did not contain sufficient evidence to demonstrate complete security review, detailed validation, actionable rollback planning, or post-deployment monitoring.
+Governance review of production change CHG-2041 identified control gaps that contributed to elevated operational and audit risk for the Reporting Service. The change record did not contain sufficient evidence to demonstrate complete security review, detailed validation, actionable rollback planning, or post-deployment monitoring.
 
 The related outage was detected by business users rather than monitoring tools, and the RCA did not fully explain why the configuration issue occurred or why existing controls did not prevent or detect the failure. A risk register entry has been created, and residual risk remains high until corrective actions are assigned, completed, and validated through a future production change.
 

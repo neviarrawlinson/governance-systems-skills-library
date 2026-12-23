@@ -26,6 +26,12 @@ The evaluation framework checks whether skill outputs:
 - [Third-Party Risk Test Case](test-case-third-party-risk.md)
 - [AI Governance Test Case](test-case-ai-governance.md)
 - [Executive Summary Test Case](test-case-executive-summary.md)
+- [CAB Readiness Test Case](test-case-cab-readiness.md)
+- [RCA Governance Test Case](test-case-rca-governance.md)
+- [Audit Evidence Request Test Case](test-case-audit-evidence-request.md)
+- [Risk Register Test Case](test-case-risk-register.md)
+- [Policy Exception Test Case](test-case-policy-exception.md)
+- [Governance Metrics Test Case](test-case-governance-metrics.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

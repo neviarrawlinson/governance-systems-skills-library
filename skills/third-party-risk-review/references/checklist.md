@@ -11,6 +11,7 @@ Use this checklist to perform a structured review before approval, submission, e
 - [ ] What data will the vendor access, process, store, or transmit?
 - [ ] Does the vendor integrate with internal systems?
 - [ ] Will the vendor have admin, API, SSO, production, customer, PHI, PII, financial, or sensitive data access?
+- [ ] Is SSO enforced, and will user and service account access be reviewed periodically?
 
 ## Security Evidence
 - [ ] Is a SOC 2, ISO 27001 certificate, penetration test summary, security whitepaper, or questionnaire available?
@@ -30,4 +31,4 @@ Use this checklist to perform a structured review before approval, submission, e
 ## Risk Rating and Decision
 - [ ] What is the recommended risk rating?
 - [ ] What conditions should be required before approval?
-- [ ] Should the vendor be approved, conditionally approved, deferred, or rejected?
+- [ ] Should the vendor be approved, conditionally approved, held, or rejected?

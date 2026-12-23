@@ -77,6 +77,19 @@ Use the following readiness outcomes:
 - Ready with Conditions: The request can proceed if specific minor items are corrected before deployment.
 - Not Ready: The request has missing or weak information that creates governance, operational, audit, or approval risk.
 
+When the status is Not Ready, choose the CAB recommendation as follows:
+
+- Hold: Required information, evidence, or a pending approval is missing, but the change could be approved as designed once it is supplied.
+- Reject: The submission must be redesigned or resubmitted. Use this when the change is materially misclassified, the plan cannot work as written, required controls or approvals were bypassed, or it falls in a restricted window without justification.
+
+If both apply, use Reject. A pending approval alone is a Hold.
+
+Rate overall risk by the likely effect of failure and how well it could be detected and reversed:
+
+- Low: limited internal effect, with tested validation and rollback.
+- Medium: noticeable disruption, or a gap in validation, rollback, or monitoring.
+- High: customer, security, or data impact, or a production change that cannot be reversed.
+
 ## Output Format
 
 Return the review in this format:
@@ -124,3 +137,7 @@ Governance review completed. Ready for CAB / Not ready for CAB pending the items
 ### Recommended Next Action
 
 Provide one clear next action for the requester, approver, or governance owner.
+
+## Reference Files
+
+Before finalizing the output, read `references/change-review-checklist.md` and confirm that each item is addressed or listed as a gap.

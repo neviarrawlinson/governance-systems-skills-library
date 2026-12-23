@@ -34,6 +34,7 @@ Practical Claude-compatible skill packs for Governance Systems Engineering, chan
 - [Repository Structure](#repository-structure)
 - [How to Use This Library](#how-to-use-this-library)
 - [Validate Skills](#validate-skills)
+- [Add a Skill](#add-a-skill)
 - [Validate Plugin Readiness](#validate-plugin-readiness)
 - [Package Skills](#package-skills)
 - [GitHub Actions](#github-actions)
@@ -258,6 +259,12 @@ Included test cases:
 - [Third-Party Risk Test Case](tests/test-case-third-party-risk.md)
 - [AI Governance Test Case](tests/test-case-ai-governance.md)
 - [Executive Summary Test Case](tests/test-case-executive-summary.md)
+- [CAB Readiness Test Case](tests/test-case-cab-readiness.md)
+- [RCA Governance Test Case](tests/test-case-rca-governance.md)
+- [Audit Evidence Request Test Case](tests/test-case-audit-evidence-request.md)
+- [Risk Register Test Case](tests/test-case-risk-register.md)
+- [Policy Exception Test Case](tests/test-case-policy-exception.md)
+- [Governance Metrics Test Case](tests/test-case-governance-metrics.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -397,16 +404,11 @@ This project includes resources to support public launch, portfolio integration,
 
 Launch and portfolio resources:
 
-- [Public Launch Plan](docs/public-launch-plan.md)
+- [Project Case Study](docs/project-case-study.md)
+- [Portfolio Positioning Notes](docs/portfolio-positioning-notes.md)
+- [Portfolio Proof Checklist](docs/portfolio-proof-checklist.md)
+- [LinkedIn v1 Announcement](docs/linkedin-v1-announcement.md)
 - [GitHub About Section](docs/github-about-section.md)
-- [GitHub Profile README Snippet](docs/github-profile-readme-snippet.md)
-- [Resume Project Bullets](docs/resume-project-bullets.md)
-- [LinkedIn v1 Project Announcement](docs/linkedin-v1-project-announcement.md)
-- [Hashnode Article Draft](docs/hashnode-article-draft.md)
-- [Portfolio Project Page](docs/portfolio-project-page.md)
-- [Interview Talking Points](docs/interview-talking-points.md)
-- [Demo Script](docs/demo-script.md)
-- [Project Launch Checklist](templates/project-launch-checklist.md)
 
 These resources are designed to help explain the project as a Governance Systems Engineering portfolio asset for GRC, audit readiness, risk management, AI governance, and operational governance roles.
 
@@ -454,7 +456,11 @@ Run:
 python scripts/validate-skills.py
 ```
 
-The validation script checks whether each skill folder includes the expected Claude-compatible structure.
+The validation script checks each skill against the [Skill Authoring Standard](docs/skill-authoring-standard.md), including structure, sample format, references, test coverage, catalog entries, and links.
+
+## Add a Skill
+
+Copy [templates/skill-template/](templates/skill-template/) and follow the [Skill Authoring Standard](docs/skill-authoring-standard.md).
 
 ## Validate Plugin Readiness
 

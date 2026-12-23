@@ -156,9 +156,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.4.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.5.0)
 
-Current release: **v1.4.0 - Plugin Validation and Evaluation Framework**
+Current release: **v1.5.0 - Six New Skills, Review Guide, and Full Test Coverage**
 
 ## Getting Started
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v1.5.0 - Six New Skills, Review Guide, and Full Test Coverage
+
 ### Added
 
 - Added a skill template and the Skill Authoring Standard.

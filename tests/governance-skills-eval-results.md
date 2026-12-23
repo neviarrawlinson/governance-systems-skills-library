@@ -2,7 +2,7 @@
 
 ## Latest Run: 2026-12-23
 
-All 16 skills reached the expected decision. The outputs covered 123 of 124 expected findings.
+All 16 skills reached the expected decision. The outputs covered 122 of 124 expected findings.
 
 | Skill | Test Case | Decision | Findings Covered | Notes |
 |---|---|---|---:|---|
@@ -17,11 +17,11 @@ All 16 skills reached the expected decision. The outputs covered 123 of 124 expe
 | control-evidence-quality-check | [Audit evidence quality](test-case-audit-evidence.md) | Match: do not submit | 9 of 9 | First run |
 | governance-metrics-summary | [Governance metrics](test-case-governance-metrics.md) | Match: At Risk | 7 of 7 | |
 | ai-governance-intake-review | [AI governance](test-case-ai-governance.md) | Match: Hold | 10 of 11 | Does not name the data owner as an approver. Missed the synthetic data pilot in the first run. |
-| control-framework-mapping | [Control framework mapping](test-case-control-framework-mapping.md) | Match: Not Ready | 9 of 9 | First run |
-| control-testing-workpaper | [Control testing](test-case-control-testing.md) | Match: Not Effective | 7 of 7 | First run |
-| audit-finding-remediation | [Audit finding and remediation](test-case-audit-finding-remediation.md) | Match: Do Not Close, overdue | 8 of 8 | First run |
-| user-access-review | [User access review](test-case-user-access-review.md) | Match: Not Reliable | 8 of 8 | First run |
-| policy-writing-review | [Policy writing and review](test-case-policy-writing-review.md) | Match: Not Ready | 8 of 8 | First run |
+| control-framework-mapping | [Control framework mapping](test-case-control-framework-mapping.md) | Match: Not Ready | 8 of 9 | Second run. Does not say outright that CTL-102 is the strongest control. |
+| control-testing-workpaper | [Control testing](test-case-control-testing.md) | Match: Not Effective | 7 of 7 | Second run |
+| audit-finding-remediation | [Audit finding and remediation](test-case-audit-finding-remediation.md) | Match: Do Not Close, overdue | 8 of 8 | Second run |
+| user-access-review | [User access review](test-case-user-access-review.md) | Match: Not Reliable | 8 of 8 | Second run |
+| policy-writing-review | [Policy writing and review](test-case-policy-writing-review.md) | Match: Not Ready | 8 of 8 | Second run |
 
 The outputs are in [results/2026-12-23](results/2026-12-23/).
 
@@ -36,7 +36,9 @@ The 8 changed skills were run again. The other 3 were not changed, so their firs
 
 ## The Five Newest Skills
 
-`control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `user-access-review`, and `policy-writing-review` were run once. The run also reported instructions that were unclear, such as how to count accounts that a review left out. Those instructions were clarified to match the choices made in the run. The skills were not run again after that.
+`control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `user-access-review`, and `policy-writing-review` were run twice. The first run reached the expected decisions, but reported some unclear instructions, such as how to count accounts that a review left out. Those were clarified and all five skills were run again. The decisions and the findings covered were the same in both runs. The results and outputs shown are from the second run.
+
+One recommendation changed. For privileged access reviews, the policy skill first suggested the less strict frequency and then the stricter one, after it was told to give a risk reason for a less strict choice.
 
 ## Method and Limits
 

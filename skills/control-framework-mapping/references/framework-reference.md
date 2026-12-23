@@ -2,7 +2,7 @@
 
 Short labels for common control themes. These are paraphrased topics, not the official requirement text. Confirm the wording in the source framework before using a mapping in an audit.
 
-Editions: SOC 2 Trust Services Criteria (2017, with 2022 points of focus), ISO/IEC 27001:2022 Annex A, NIST CSF 2.0, NIST SP 800-53 Rev. 5, COBIT 2019. Check whether a newer edition applies.
+Editions: SOC 2 Trust Services Criteria (2017, with 2022 points of focus), ISO/IEC 27001:2022 Annex A, NIST CSF 2.0, NIST SP 800-53 Rev. 5 (Release 5.2.0), COBIT 2019. Check whether a newer edition applies.
 
 ## Common Control Themes
 
@@ -11,7 +11,7 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Theme | SOC 2 | ISO 27001:2022 | NIST CSF 2.0 | NIST SP 800-53 | COBIT 2019 |
 |---|---|---|---|---|---|
 | Policies set and maintained | CC5.3 | A.5.1 | GV.PO-01, GV.PO-02 | "-1" control in each family | APO01 |
-| Roles and accountability | CC1.3, CC1.5 | A.5.2, A.5.4 | GV.RR-02 | PM-2 | APO01 |
+| Roles and accountability | CC1.3, CC1.5 | A.5.2, A.5.4 | GV.RR-02 | PM-2, PS-9 | APO01 |
 | Risk assessment | CC3.2 | Clauses 6.1.2, 8.2 | ID.RA-05, ID.RA-06 | RA-3 | APO12 |
 | User registration and identities | CC6.2 | A.5.16 | PR.AA-01 | AC-2, IA-4 | DSS05 |
 | Granting, reviewing, and removing access | CC6.2, CC6.3 | A.5.18 | PR.AA-05 | AC-2 | DSS05, DSS06 |
@@ -32,6 +32,8 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Vendor risk | CC9.2 | A.5.19, A.5.20, A.5.22 | GV.SC-07 | SA-9, SR-6 | APO10 |
 | Control monitoring and evaluation | CC4.1 | Clause 9.2, A.5.35, A.5.36 | ID.IM-01 | CA-2, CA-7 | MEA01, MEA02 |
 | Reporting and fixing deficiencies | CC4.2 | Clause 10.2 | ID.IM-01, ID.RA-06 | CA-5 | MEA02 |
+
+The NIST SP 800-53 numbers were checked against NIST's published Release 5.2.0 catalog. The grouping by theme is this library's own judgment.
 
 A1 criteria apply only when Availability is in the SOC 2 scope.
 

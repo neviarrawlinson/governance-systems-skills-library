@@ -28,7 +28,8 @@ Use the organization's own scoring model when the user provides one. Otherwise u
 
 ## Rating Checks
 
-- Rate inherent risk before considering existing controls.
+- Rate inherent risk as if no controls were in place. Use the control wording in the likelihood table only for residual risk.
+- If existing controls are not effective, residual risk equals inherent risk.
 - Rate residual risk using controls that operate today. Planned controls do not lower the current residual rating. State the target rating separately.
 - A control that failed in the finding under review does not count as an effective control.
 - State the reason for each rating in one sentence.

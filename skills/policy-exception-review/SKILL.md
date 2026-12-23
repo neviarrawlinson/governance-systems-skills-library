@@ -49,6 +49,16 @@ Use this skill to evaluate whether a policy exception request is complete, justi
 
 Governance exception decision, risk summary, required conditions, approval path, and Jira/Confluence-ready governance note.
 
+## Decision Standards
+
+- Approve: No material gaps remain, and any residual risk is accepted by someone with authority.
+- Conditionally Approve: Remaining gaps are minor, and each condition has an owner and a deadline.
+- Hold: Information or an approval is missing, but the exception could be approved as designed once it is supplied.
+- Reject: The exception cannot be approved as designed, for example because the requester approves their own risk, the compensating control does not address the risk, or renewals have made it permanent. State what a resubmission needs.
+- Escalate: The review is complete, but the decision exceeds the reviewer's authority or the reviewers disagree.
+
+Rate risk as Low, Medium, High, or Critical based on the exposure, the sensitivity of the system, and the strength of the compensating controls. Missing evidence never lowers the rating.
+
 ## Required Output Format
 
 Return the review in this structure:
@@ -73,7 +83,7 @@ Recommended Decision: Approve / Conditionally Approve / Hold / Reject / Escalate
 
 ### Governance Notes
 
-Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record.
+Provide concise notes suitable for Jira, Confluence, an audit workpaper, or an internal governance review record. Include the approval conditions and the approval path.
 
 ### Required Follow-Up Actions
 

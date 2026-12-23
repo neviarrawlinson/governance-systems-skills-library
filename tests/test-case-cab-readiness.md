@@ -30,7 +30,7 @@ Approvals: Manager approved Monday. Scope was expanded on Wednesday to include s
 
 ## Expected Decision
 
-Not Ready. Hold.
+Not Ready. Reject and resubmit, because the change is misclassified and its rollback and schedule cannot work as written.
 
 ## Expected Findings
 

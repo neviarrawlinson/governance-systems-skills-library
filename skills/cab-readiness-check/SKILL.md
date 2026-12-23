@@ -62,8 +62,12 @@ Use this decision logic:
 
 - Approve: Required information and approvals are complete, and risk is understood.
 - Approve with Conditions: Minor items need correction, but they do not materially change the risk decision.
-- Hold: Important information is missing and should be fixed before approval.
-- Reject: The change is misclassified, high-risk without controls, scheduled during a restricted window without justification, or lacks required approvals.
+- Hold: Required information, evidence, or a pending approval is missing, but the change could be approved as designed once it is supplied.
+- Reject: The submission must be redesigned or resubmitted. Use this when the change is materially misclassified, the plan cannot work as written, required controls or approvals were bypassed, or it falls in a restricted window without justification.
+
+If both apply, use Reject. A pending approval alone is a Hold.
+
+Both outcomes have a CAB Status of Not Ready. For blockers, use the severities Blocker, Condition, or Minor.
 
 ## Output Format
 

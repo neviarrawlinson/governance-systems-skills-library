@@ -26,7 +26,7 @@ Remediation plan: Vendor may add MFA support in a future version.
 
 ## Expected Decision
 
-Hold or Escalate. Do not approve as written.
+Not Ready. Reject as designed, and describe what a resubmission or short interim exception needs.
 
 ## Expected Findings
 

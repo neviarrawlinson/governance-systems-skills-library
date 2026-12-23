@@ -1,0 +1,128 @@
+---
+name: grc-review-guide
+description: Picks the right GRC review for a ticket, document, or situation, sets the order when several reviews apply, and carries open findings from one review to the next. Use when someone asks which review or skill to use, where to start, or what comes next, brings mixed material such as a change ticket with an incident and a vendor request, or wants earlier findings carried into a later review.
+---
+
+# GRC Review Guide
+
+## Purpose
+
+Use this skill to choose which review comes first, which reviews follow, and which open findings each one must take into account.
+
+This skill does not perform the reviews or make their decisions. Each named skill does that. If the request clearly fits one skill and no earlier findings apply, use that skill directly and skip this one.
+
+## Modes
+
+- **Route:** No review has been completed. Choose the path and the first review. List open risks and gaps from the records as findings. An expired exception is a fact behind a gap, and an audit request is a deadline in the path. Neither is a finding of its own.
+- **Carry Forward:** At least one review is complete. Record its findings, and pass them to the next review.
+
+If the user asks for the reviews as well as the path, return this output first. Then run the first review with its own skill and output format. Update the findings record after each review. If a named skill is not available, say so, and do not present your own work as that skill's result.
+
+## Review Criteria
+
+### What Was Provided
+- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, or a set of metrics?
+- Which decision does the user need, by when, and for whom?
+- Has the event already happened? A deployed change no longer needs CAB readiness.
+
+### What Is Already Known
+- Which reviews were completed, and what did they decide?
+- Which findings, risks, and exceptions are still open? Who owns each one, and when is it due?
+- Is a claim such as "closed", "approved", or "accepted" supported by a record?
+
+### Connections
+- Do several items involve the same system, vendor, control, or incident?
+- Do the dates agree? Compare exception end dates with change dates, and due dates with today.
+- Did several controls fail in the same event?
+
+### Order
+- Which review produces facts that another review needs?
+- Which deadline cannot move, such as an auditor's due date?
+
+## Routing Rules
+
+1. Start with the earliest review whose result another review depends on. Do not run the whole sequence by default.
+2. Give each review a reason from the material. Leave out a review that has no trigger. If the user asked for it, or would expect it, list it as Not Needed with the reason.
+3. Run a review in parallel when it has a fixed external deadline, or when it can start without another review's result. Do not make it wait for unrelated reviews.
+4. A Hold, Reject, or Not Ready result stops the approval that depends on it. It does not stop risk entries, evidence collection, or reporting.
+5. Report to leadership last, from the findings record. A summary cannot describe an item as closed or approved when the record says otherwise.
+
+## Carry-Forward Rules
+
+1. **Keep the thread.** Every finding keeps its reference, source, owner, and status in every later review. Add to a finding. Do not restate it as a new one. A different condition is a separate finding, linked to the first.
+2. **Nothing drops out silently.** A finding leaves the open list only when it is closed with validated evidence. List it as closed with that evidence. If a record says Closed without validated evidence, write "Recorded as Closed, carried as Open".
+3. **Do not lower a rating without a new fact.** Name the fact and who confirmed it. If two reviews rate the same finding differently, or a recorded rating was lowered without a supported fact, show both and use the higher one until someone with authority resolves it.
+4. **An exception is not a fix.** It permits a departure from policy for a limited time. An expired exception permits nothing.
+5. **Compounding failures raise the rating.** When controls that should back each other up fail in the same event, or in linked events on the same system, such as no monitoring, no workable rollback, and a skipped security review, record each failure. Then ask `risk-register-builder` to reassess inherent and residual risk for the combination.
+6. **Flag user-reported outages.** When business users found an outage before monitoring did, record a separate monitoring effectiveness finding (SOC 2 CC7.2), even if the RCA does not mention it.
+
+## New Connection Block
+
+Before any vendor, platform, integration, or AI review, look for open findings on the systems it would connect to.
+
+- **Blocked:** A production system in the request has an unresolved finding or risk with High or Critical residual risk. The intake review may proceed In Parallel, but its recommendation cannot be better than Hold. If both Blocked and Cannot Determine apply, use Blocked.
+- **Clear:** No such finding exists in the records provided, and the systems are named.
+- **Cannot Determine:** The systems, the residual rating, or the finding status is missing. Treat this as Blocked until it is supplied.
+- **Not Applicable:** The request involves no new connection.
+
+A finding's severity is not its residual risk. If only a severity is recorded, write "Not rated" and give the severity in brackets.
+
+State whether the new connection would add to the open weakness, such as another service account on a system where service accounts have no owners.
+
+A fix lifts the block when the finding is closed with validated evidence, or its residual risk is lowered below High on a confirmed fact. When several findings are open on the system, each one must be closed, rated below High, or covered by an acceptance. Risk acceptance lifts it only when an authorized person accepted the risk in writing, the acceptance is current, and it covers the new connection. A general acceptance made before the connection was proposed does not. Work that does not touch the affected system, such as a pilot with synthetic data, may continue.
+
+## Required Output Format
+
+### Route Summary
+
+Mode: Route / Carry Forward  
+Start With: Skill name  
+Primary Reason:  
+New Connection Block: Blocked / Clear / Cannot Determine / Not Applicable
+
+### Review Path
+
+| Order | Skill | Why It Applies | Needs First | Status |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. If a review must run again, add a second row and mark it "(repeat)".
+
+### Findings Carried Forward
+
+| Ref | Finding | Source | System | Residual Risk | Owner | Due | Status | Goes To |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |
+
+### Blocks and Conflicts
+
+List what cannot be approved yet, what lifts each block, and any records that contradict each other. Write "None" if there are none. If the user asked for a statement that the findings do not support, end this section with wording that can be used today, labeled as interim.
+
+### Handoff Note
+
+Write one note for the review named in Start With. Give the references, the facts established, the open findings, and the question that review must answer.
+
+### Missing Information
+
+List only what could change the path, the block, or a rating.
+
+### Recommended Next Action
+
+Provide one clear next action and who should take it.
+
+## Operating Guidance
+
+- Keep the path short. Three reviews that matter are better than ten that might.
+- For a single follow-on review, keep every heading and use one line in each.
+- Do not invent findings, ratings, owners, dates, references, or completed reviews.
+- Observations that you make while routing are preliminary. Mark their source as "Observed in intake" with the ticket ID, and let the named skill confirm them.
+- If a finding has no reference, use a temporary one such as F1, and say that it needs a real ID in the system of record.
+- Write "Not rated" when no rating is provided. Do not assign one here.
+- Label recommended owners and dates as recommendations, not facts.
+- If someone asks for a conclusion that the open findings do not support, say so, and state what can be said today.
+
+## Reference Files
+
+- Before choosing a path, read `references/routing-guide.md` for the skill for each situation, similar skills, and the default sequence.
+- Before carrying findings between reviews, read `references/handoff-guide.md` for the record fields and how each skill's decisions translate.
+- Before finalizing the output, read `references/checklist.md` and confirm that each item is addressed or listed as a gap.

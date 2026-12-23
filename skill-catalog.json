@@ -4,6 +4,12 @@
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
+      "name": "grc-review-guide",
+      "category": "Review Routing",
+      "maturity": "Core",
+      "description": "Picks the right GRC review for a ticket, document, or situation, sets the order when several reviews apply, and carries open findings from one review to the next. Use when someone asks which review or skill to use, where to start, or what comes next, brings mixed material such as a change ticket with an incident and a vendor request, or wants earlier findings carried into a later review."
+    },
+    {
       "name": "change-governance-review",
       "category": "Change Governance",
       "maturity": "Core",

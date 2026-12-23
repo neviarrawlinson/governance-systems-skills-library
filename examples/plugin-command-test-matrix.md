@@ -6,6 +6,7 @@ This matrix tracks manual testing for Claude Code command workflows.
 
 | Command | Scenario | Expected Result | Status | Notes |
 |---|---|---|---|---|
+| `start-review` | Failed change, audit request, and AI vendor request together | Orders the reviews and blocks the vendor connection | Not tested |  |
 | `review-change` | Weak production change request | Identifies CAB blockers and required fixes | Not tested |  |
 | `prepare-cab-summary` | Multiple changes with mixed readiness | Produces concise CAB-ready summary | Not tested |  |
 | `assess-vendor` | SaaS vendor missing SOC 2 and DPA | Recommends hold and due diligence actions | Not tested |  |

@@ -9,7 +9,7 @@ The interactive site helps visitors understand the project quickly without readi
 It highlights:
 
 - The Governance Systems Engineering model
-- The 16 Claude-compatible GRC skills
+- The 17 Claude-compatible GRC skills
 - Tested output examples
 - Framework mapping
 - Demo pathways

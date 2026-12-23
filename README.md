@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-16-teal)
+![Skills](https://img.shields.io/badge/skills-17-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -100,6 +100,7 @@ This project was created to demonstrate how GRC work can move beyond static docu
 
 This is not a generic framework reference library. This project is workflow-centered and focuses on the work practitioners actually perform:
 
+- Choosing the right review and carrying findings forward
 - Reviewing technology change requests
 - Preparing CAB decisions
 - Evaluating RCA quality
@@ -215,6 +216,7 @@ Current plugin-supported skill areas include:
 - Audit finding and remediation tracking
 - User access review and segregation of duties
 - Policy writing and review
+- Review routing and findings handoff
 
 ## Claude Code Plugin Components
 
@@ -231,6 +233,7 @@ Plugin components include:
 
 Included command workflows:
 
+- `start-review`
 - `review-change`
 - `prepare-cab-summary`
 - `assess-vendor`
@@ -279,6 +282,8 @@ Included test cases:
 - [Audit Finding and Remediation Test Case](tests/test-case-audit-finding-remediation.md)
 - [User Access Review Test Case](tests/test-case-user-access-review.md)
 - [Policy Writing and Review Test Case](tests/test-case-policy-writing-review.md)
+- [GRC Review Guide Test Case](tests/test-case-review-guide.md)
+- [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -308,8 +313,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **16 Claude-compatible GRC skills** organized as reusable skill folders
-- **16 tested output examples** using realistic governance scenarios
+- **17 Claude-compatible GRC skills** organized as reusable skill folders
+- **17 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -323,6 +328,7 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 | Skill | Category | Purpose |
 |---|---|---|
+| `grc-review-guide` | Review Routing | Picks the right review for a situation, sets the order when several apply, and carries open findings from one review to the next. |
 | `change-governance-review` | Change Governance | Reviews change requests for governance completeness, CAB readiness, risk, rollback, validation, monitoring, approvals, and audit readiness. |
 | `cab-readiness-check` | Change Governance | Determines whether a change request is ready for CAB review and decision-making. |
 | `rca-governance-analysis` | Incident Governance | Reviews RCA documentation for root cause quality, process gaps, monitoring gaps, ownership, corrective actions, and executive readiness. |
@@ -344,6 +350,7 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 | Scenario | Relevant Skill |
 |---|---|
+| Not sure which review to use, or several apply at once | `grc-review-guide` |
 | Reviewing a production change before CAB | `change-governance-review` |
 | Determining whether a change is ready for CAB | `cab-readiness-check` |
 | Reviewing an incomplete RCA | `rca-governance-analysis` |
@@ -381,6 +388,7 @@ The library includes tested output examples using realistic governance scenarios
 - [Audit finding and remediation Tested Output](tests/results/2026-12-23/audit-finding-remediation.md)
 - [User access review Tested Output](tests/results/2026-12-23/user-access-review.md)
 - [Policy writing and review Tested Output](tests/results/2026-12-23/policy-writing-review.md)
+- [GRC review guide Tested Output](tests/results/2026-12-23/grc-review-guide.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -554,7 +562,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 16 skills
+- Tested skill output examples for all 17 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

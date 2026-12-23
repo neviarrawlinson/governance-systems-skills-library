@@ -22,6 +22,7 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `audit-finding-remediation` | MEA02 Managed System of Internal Control, MEA04 Managed Assurance, APO12 Managed Risk | Take a finding from first draft to closure supported by evidence. |
 | `user-access-review` | DSS05 Managed Security Services, DSS06 Managed Business Process Controls | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | APO01 Managed I&T Management Framework, EDM01 Governance Framework | Write policies that people can follow and auditors can test. |
+| `grc-review-guide` | EDM03 Ensured Risk Optimization, APO12 Managed Risk | Choose the right review, and keep open findings visible from one review to the next. |
 
 ## COBIT Workflow Themes
 

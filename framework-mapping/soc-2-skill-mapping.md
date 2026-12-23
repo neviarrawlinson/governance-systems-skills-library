@@ -22,6 +22,7 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `audit-finding-remediation` | Reporting and correcting control deficiencies | Take a finding from first draft to closure supported by evidence. |
 | `user-access-review` | Logical access, least privilege, segregation of duties | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | Policies and procedures | Write policies that people can follow and auditors can test. |
+| `grc-review-guide` | Risk assessment, communication of control deficiencies | Choose the right review, and keep open findings visible from one review to the next. |
 
 ## SOC 2 Evidence Themes
 

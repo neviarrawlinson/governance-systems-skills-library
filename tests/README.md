@@ -37,6 +37,8 @@ The evaluation framework checks whether skill outputs:
 - [Audit Finding and Remediation Test Case](test-case-audit-finding-remediation.md)
 - [User Access Review Test Case](test-case-user-access-review.md)
 - [Policy Writing and Review Test Case](test-case-policy-writing-review.md)
+- [GRC Review Guide Test Case](test-case-review-guide.md)
+- [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

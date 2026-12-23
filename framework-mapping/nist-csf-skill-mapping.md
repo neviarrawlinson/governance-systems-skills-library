@@ -22,6 +22,7 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `audit-finding-remediation` | Yes | Yes |  |  |  |  |
 | `user-access-review` | Yes |  | Yes |  |  |  |
 | `policy-writing-review` | Yes |  |  |  |  |  |
+| `grc-review-guide` | Yes | Yes |  |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -211,6 +212,17 @@ Primary CSF themes:
 Governance value:
 
 Write policies that people can follow and auditors can test.
+
+### `grc-review-guide`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Choose the right review, and keep open findings visible from one review to the next.
 
 ## NIST CSF Use Cases
 

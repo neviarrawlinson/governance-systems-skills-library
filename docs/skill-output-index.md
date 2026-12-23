@@ -27,6 +27,7 @@ This page provides a quick index of every tested output example in the Governanc
 | Audit finding and remediation | [Test case output](../tests/results/2026-12-23/audit-finding-remediation.md) |
 | User access review | [Test case output](../tests/results/2026-12-23/user-access-review.md) |
 | Policy writing and review | [Test case output](../tests/results/2026-12-23/policy-writing-review.md) |
+| GRC review guide | [Test case output](../tests/results/2026-12-23/grc-review-guide.md) |
 
 ## Why Tested Outputs Matter
 

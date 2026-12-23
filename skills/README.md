@@ -6,6 +6,7 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 
 | Skill | Category | Purpose |
 |---|---|---|
+| `grc-review-guide` | Review Routing | Picks the right review for a situation, sets the order when several apply, and carries open findings from one review to the next. |
 | `change-governance-review` | Change Governance | Reviews change requests for governance completeness, CAB readiness, risk, rollback, validation, monitoring, approvals, and audit readiness. |
 | `cab-readiness-check` | Change Governance | Determines whether a change request is ready for CAB review and decision-making. |
 | `rca-governance-analysis` | Incident Governance | Reviews RCA documentation for root cause quality, process gaps, monitoring gaps, ownership, corrective actions, and executive readiness. |

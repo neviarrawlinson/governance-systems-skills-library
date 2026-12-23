@@ -22,7 +22,7 @@ Initial test coverage includes:
 
 ## Latest Results
 
-All 16 skills were run on 2026-12-23. See [Governance Skills Evaluation Results](../tests/governance-skills-eval-results.md) for the findings, fixes, and limits.
+All 17 skills were run on 2026-12-23. See [Governance Skills Evaluation Results](../tests/governance-skills-eval-results.md) for the findings, fixes, and limits.
 
 ## Next Evaluation Steps
 

@@ -53,6 +53,7 @@ Use the skill that best matches the workflow you are trying to complete.
 | Write, track, or close an audit finding | `audit-finding-remediation` |
 | Review user access and segregation of duties | `user-access-review` |
 | Write or review a policy | `policy-writing-review` |
+| Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |
 | Summarize governance metrics | `governance-metrics-summary` |

@@ -19,6 +19,7 @@ This document maps the Governance Systems Skills Library plugin components.
 
 | Command | Related Skill |
 |---|---|
+| `start-review` | `grc-review-guide` |
 | `review-change` | `change-governance-review`, `cab-readiness-check` |
 | `prepare-cab-summary` | `cab-readiness-check`, `executive-grc-summary` |
 | `review-rca` | `rca-governance-analysis` |

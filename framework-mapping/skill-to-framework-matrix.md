@@ -24,6 +24,7 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `audit-finding-remediation` | Nonconformity and corrective action | Reporting and correcting control deficiencies | Govern, Identify | MEA02, MEA04, APO12 | Take a finding from first draft to closure supported by evidence. |
 | `user-access-review` | Access rights, privileged access, segregation of duties | Logical access, least privilege, segregation of duties | Govern, Protect | DSS05, DSS06 | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | Information security policies, documented information | Policies and procedures | Govern | APO01, EDM01 | Write policies that people can follow and auditors can test. |
+| `grc-review-guide` | Risk treatment follow-up, continual improvement | Risk assessment, communication of control deficiencies | Govern, Identify | EDM03, APO12 | Choose the right review, and keep open findings visible from one review to the next. |
 
 ## Practical Interpretation
 

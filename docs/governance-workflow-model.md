@@ -31,6 +31,8 @@ The Governance Systems Skills Library is built around a simple operating model:
 
 ## Example End-to-End Flow
 
+Use `grc-review-guide` to choose the first review and to carry findings through this flow. Its [routing guide](../skills/grc-review-guide/references/routing-guide.md) covers every skill in the library.
+
 1. A production change is submitted.
 2. `change-governance-review` checks completeness.
 3. `cab-readiness-check` decides whether the change can move to CAB.

@@ -2,7 +2,7 @@
 
 ## Latest Run: 2026-12-23
 
-All 17 skills reached the expected decision. The outputs covered 132 of 133 expected findings. The `grc-review-guide` run was not blind, so its 9 findings are weaker evidence than the others.
+All 17 skills reached the expected decision. The outputs covered 139 of 141 expected findings.
 
 | Skill | Test Case | Decision | Findings Covered | Notes |
 |---|---|---|---:|---|
@@ -17,12 +17,13 @@ All 17 skills reached the expected decision. The outputs covered 132 of 133 expe
 | control-evidence-quality-check | [Audit evidence quality](test-case-audit-evidence.md) | Match: do not submit | 9 of 9 | First run |
 | governance-metrics-summary | [Governance metrics](test-case-governance-metrics.md) | Match: At Risk | 7 of 7 | |
 | ai-governance-intake-review | [AI governance](test-case-ai-governance.md) | Match: Hold | 10 of 11 | Does not name the data owner as an approver. Missed the synthetic data pilot in the first run. |
-| control-framework-mapping | [Control framework mapping](test-case-control-framework-mapping.md) | Match: Not Ready | 9 of 9 | First run |
-| control-testing-workpaper | [Control testing](test-case-control-testing.md) | Match: Not Effective | 7 of 7 | First run |
-| audit-finding-remediation | [Audit finding and remediation](test-case-audit-finding-remediation.md) | Match: Do Not Close, overdue | 8 of 8 | First run |
-| user-access-review | [User access review](test-case-user-access-review.md) | Match: Not Reliable | 8 of 8 | First run |
-| policy-writing-review | [Policy writing and review](test-case-policy-writing-review.md) | Match: Not Ready | 8 of 8 | First run |
-| grc-review-guide | [GRC review guide](test-case-review-guide.md) | Match: start with change review, connection blocked | 9 of 9 | Not a blind run. See below. |
+| control-framework-mapping | [Control framework mapping](test-case-control-framework-mapping.md) | Match: Not Ready | 8 of 9 | Second run. Does not say outright that CTL-102 is the strongest control. |
+| control-testing-workpaper | [Control testing](test-case-control-testing.md) | Match: Not Effective | 7 of 7 | Second run |
+| audit-finding-remediation | [Audit finding and remediation](test-case-audit-finding-remediation.md) | Match: Do Not Close, overdue | 8 of 8 | Second run |
+| user-access-review | [User access review](test-case-user-access-review.md) | Match: Not Reliable | 8 of 8 | Second run |
+| policy-writing-review | [Policy writing and review](test-case-policy-writing-review.md) | Match: Not Ready | 8 of 8 | Second run |
+| grc-review-guide | [GRC review guide](test-case-review-guide.md) | Match: start with change review, connection Blocked | 9 of 9 | Second blind run |
+| grc-review-guide | [GRC review guide, carry forward](test-case-review-guide-carry-forward.md) | Match: start with finding remediation, connection Blocked | 8 of 8 | Second blind run. The first run covered 7. |
 
 The outputs are in [results/2026-12-23](results/2026-12-23/).
 
@@ -37,15 +38,23 @@ The 8 changed skills were run again. The other 3 were not changed, so their firs
 
 ## The Five Newest Skills
 
-`control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `user-access-review`, and `policy-writing-review` were run once. The run also reported instructions that were unclear, such as how to count accounts that a review left out. Those instructions were clarified to match the choices made in the run. The skills were not run again after that.
+`control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `user-access-review`, and `policy-writing-review` were run twice. The first run reached the expected decisions, but reported some unclear instructions, such as how to count accounts that a review left out. Those were clarified and all five skills were run again. The decisions and the findings covered were the same in both runs. The results and outputs shown are from the second run.
+
+One recommendation changed. For privileged access reviews, the policy skill first suggested the less strict frequency and then the stricter one, after it was told to give a risk reason for a less strict choice.
 
 ## GRC Review Guide
 
-The same Claude session wrote the skill and its test case, then ran the test. It knew the expected findings. This shows that the instructions can produce the expected output, but not that a fresh session would do so. A blind run is still needed.
+`grc-review-guide` has two test cases, and each was run twice by a new session that could see only the skill and the prompt. Each case had its own session.
+
+- **First run:** both decisions matched. The carry-forward output did not say that the new vendor would add another service account to the same weakness. The runs also reported unclear instructions, such as how a fix lifts the connection block and how to show a finding that was closed without evidence.
+- **Second run:** after those instructions were clarified, both decisions matched and all 17 findings were covered.
+- **After the second run:** three instructions were clarified to settle remaining questions: how the block works when several findings are open, how to treat expired exceptions and audit requests, and how to number parallel reviews. The skill was not run again after that. The first output still lists the expired exception and the audit request as findings.
+
+The same Claude session wrote the skill and the test cases, and scored the outputs.
 
 ## Method and Limits
 
-- Except for `grc-review-guide`, Claude ran each skill from its `SKILL.md` and `references/` files and the test prompt only. It could not see the expected findings.
+- Claude ran each skill from its `SKILL.md` and `references/` files and the test prompt only. It could not see the expected findings.
 - Several skills shared one session in each run, so they were not fully isolated from each other.
 - Claude also compared the outputs with the expected findings. A person has not reviewed the scores.
 - Each test ran once per version. Results can vary between runs.

@@ -27,7 +27,8 @@
 
 - [ ] Open High and Critical residual risks were checked for every system in a new connection.
 - [ ] Any risk acceptance is written, authorized, current, and covers the new connection.
-- [ ] The output says what lifts the block.
+- [ ] The output says what lifts the block, by a fix and by risk acceptance.
+- [ ] The output says whether the new connection adds to the open weakness.
 
 ## Handoff
 

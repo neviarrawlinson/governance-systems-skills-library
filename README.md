@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-17-teal)
+![Skills](https://img.shields.io/badge/skills-20-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -114,6 +114,9 @@ This is not a generic framework reference library. This project is workflow-cent
 - Testing controls and tracking findings to closure
 - Reviewing user access and segregation of duties
 - Writing and reviewing policies
+- Checking whether services can really be recovered
+- Assessing the privacy impact of new data uses
+- Answering customer security questionnaires
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -216,6 +219,9 @@ Current plugin-supported skill areas include:
 - Audit finding and remediation tracking
 - User access review and segregation of duties
 - Policy writing and review
+- Business continuity and disaster recovery review
+- Privacy impact assessment
+- Security questionnaire responses
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -282,8 +288,12 @@ Included test cases:
 - [Audit Finding and Remediation Test Case](tests/test-case-audit-finding-remediation.md)
 - [User Access Review Test Case](tests/test-case-user-access-review.md)
 - [Policy Writing and Review Test Case](tests/test-case-policy-writing-review.md)
+- [Business Continuity Test Case](tests/test-case-business-continuity.md)
+- [Privacy Impact Assessment Test Case](tests/test-case-privacy-impact-assessment.md)
+- [Security Questionnaire Test Case](tests/test-case-security-questionnaire.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
+- [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -313,8 +323,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **17 Claude-compatible GRC skills** organized as reusable skill folders
-- **17 tested output examples** using realistic governance scenarios
+- **20 Claude-compatible GRC skills** organized as reusable skill folders
+- **Output examples for all 20 skills** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -345,6 +355,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `audit-finding-remediation` | Issue Management | Writes audit findings, reviews action plans, tracks overdue items, and decides whether evidence supports closure. |
 | `user-access-review` | Access Governance | Reviews access listings and completed access reviews for leavers, excess access, ownerless accounts, and segregation of duties conflicts. |
 | `policy-writing-review` | Policy Governance | Drafts and reviews policies, standards, and procedures for testable requirements, consistency, ownership, and fit with practice. |
+| `business-continuity-review` | Resilience | Reviews continuity and disaster recovery plans and tests, compares recovery targets with what backups, dependencies, and vendors can deliver, and rates what is proven. |
+| `privacy-impact-assessment` | Privacy | Screens, drafts, and reviews privacy impact assessments, compares each data use with its purpose and notice, and rates the risk to people. |
+| `security-questionnaire-response` | Customer Assurance | Drafts and checks answers to customer, partner, and insurer questionnaires, ties each answer to evidence, and stops untrue answers before they are sent. |
 
 ## Potential Use Cases
 
@@ -367,6 +380,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Writing, tracking, or closing an audit finding | `audit-finding-remediation` |
 | Running or checking a user access review | `user-access-review` |
 | Writing, comparing, or approving a policy | `policy-writing-review` |
+| Approving a recovery plan or relying on a recovery test | `business-continuity-review` |
+| Deciding whether a new use of personal data can go ahead | `privacy-impact-assessment` |
+| Answering a customer's security questionnaire | `security-questionnaire-response` |
 
 ## Tested Skill Output
 
@@ -389,6 +405,9 @@ The library includes tested output examples using realistic governance scenarios
 - [User access review Tested Output](tests/results/2026-12-23/user-access-review.md)
 - [Policy writing and review Tested Output](tests/results/2026-12-23/policy-writing-review.md)
 - [GRC review guide Tested Output](tests/results/2026-12-23/grc-review-guide.md)
+- [Business continuity Example Output, not yet blind tested](tests/results/2026-12-24/business-continuity-review.md)
+- [Privacy impact assessment Example Output, not yet blind tested](tests/results/2026-12-24/privacy-impact-assessment.md)
+- [Security questionnaire Example Output, not yet blind tested](tests/results/2026-12-24/security-questionnaire-response.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -562,7 +581,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 17 skills
+- Skill output examples for all 20 skills. The three newest have not had a blind test run yet.
 - Public launch and portfolio documentation
 - Demo and use case resources
 

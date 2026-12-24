@@ -23,6 +23,9 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `audit-finding-remediation` | Issue Management | Writes audit findings, reviews action plans, tracks overdue items, and decides whether evidence supports closure. |
 | `user-access-review` | Access Governance | Reviews access listings and completed access reviews for leavers, excess access, ownerless accounts, and segregation of duties conflicts. |
 | `policy-writing-review` | Policy Governance | Drafts and reviews policies, standards, and procedures for testable requirements, consistency, ownership, and fit with practice. |
+| `business-continuity-review` | Resilience | Reviews continuity and disaster recovery plans and tests, compares recovery targets with what backups, dependencies, and vendors can deliver, and rates what is proven. |
+| `privacy-impact-assessment` | Privacy | Screens, drafts, and reviews privacy impact assessments, compares each data use with its purpose and notice, and rates the risk to people. |
+| `security-questionnaire-response` | Customer Assurance | Drafts and checks answers to customer, partner, and insurer questionnaires, ties each answer to evidence, and stops untrue answers before they are sent. |
 
 ## Skill folder standard
 

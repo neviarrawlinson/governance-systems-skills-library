@@ -28,6 +28,9 @@ This page provides a quick index of every tested output example in the Governanc
 | User access review | [Test case output](../tests/results/2026-12-23/user-access-review.md) |
 | Policy writing and review | [Test case output](../tests/results/2026-12-23/policy-writing-review.md) |
 | GRC review guide | [Test case output](../tests/results/2026-12-23/grc-review-guide.md) |
+| Business continuity | [Test case output, not yet blind tested](../tests/results/2026-12-24/business-continuity-review.md) |
+| Privacy impact assessment | [Test case output, not yet blind tested](../tests/results/2026-12-24/privacy-impact-assessment.md) |
+| Security questionnaire | [Test case output, not yet blind tested](../tests/results/2026-12-24/security-questionnaire-response.md) |
 
 ## Why Tested Outputs Matter
 

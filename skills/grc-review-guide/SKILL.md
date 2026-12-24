@@ -21,7 +21,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 ## Review Criteria
 
 ### What Was Provided
-- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, or a set of metrics?
+- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, or a set of metrics?
 - Which decision does the user need, by when, and for whom?
 - Has the event already happened? A deployed change no longer needs CAB readiness.
 
@@ -45,7 +45,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 2. Give each review a reason from the material. Leave out a review that has no trigger. If the user asked for it, or would expect it, list it as Not Needed with the reason.
 3. Run a review in parallel when it has a fixed external deadline, or when it can start without another review's result. Do not make it wait for unrelated reviews.
 4. A Hold, Reject, or Not Ready result stops the approval that depends on it. It does not stop risk entries, evidence collection, or reporting.
-5. Report to leadership last, from the findings record. A summary cannot describe an item as closed or approved when the record says otherwise.
+5. Report to leadership last, from the findings record. A summary cannot describe an item as closed or approved when the record says otherwise. The same applies to answers sent to a customer or an insurer. If those have a fixed deadline, start them in parallel, and hold only the answers that depend on an unfinished review.
 
 ## Carry-Forward Rules
 
@@ -58,7 +58,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 
 ## New Connection Block
 
-Before any vendor, platform, integration, or AI review, look for open findings on the systems it would connect to.
+Before any vendor, platform, integration, AI, or privacy review of a new connection, look for open findings on the systems it would connect to.
 
 - **Blocked:** A production system in the request has an unresolved finding or risk with High or Critical residual risk. The intake review may proceed In Parallel, but its recommendation cannot be better than Hold. If both Blocked and Cannot Determine apply, use Blocked.
 - **Clear:** No such finding exists in the records provided, and the systems are named.

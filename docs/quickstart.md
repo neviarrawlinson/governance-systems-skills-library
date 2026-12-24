@@ -33,6 +33,9 @@ control-testing-workpaper/
 audit-finding-remediation/
 user-access-review/
 policy-writing-review/
+business-continuity-review/
+privacy-impact-assessment/
+security-questionnaire-response/
 grc-review-guide/
 ```
 

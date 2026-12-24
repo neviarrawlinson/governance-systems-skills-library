@@ -1,8 +1,21 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-23
+## Author Check: 2026-12-24
 
-All 17 skills reached the expected decision. The outputs covered 139 of 141 expected findings.
+Three new skills and a third `grc-review-guide` test were checked. **These were not blind runs.** The Claude session that wrote the skills and the expected findings also wrote these outputs, so the results show what the instructions are meant to produce. They do not show how reliably a new session follows them. They are not included in the totals below, and are not scored.
+
+| Skill | Test Case | Expected Decision | Output |
+|---|---|---|---|
+| business-continuity-review | [Business continuity](test-case-business-continuity.md) | Reject, Falls Short | [Output](results/2026-12-24/business-continuity-review.md) |
+| privacy-impact-assessment | [Privacy impact assessment](test-case-privacy-impact-assessment.md) | Reject, High risk to people, pause the pilot | [Output](results/2026-12-24/privacy-impact-assessment.md) |
+| security-questionnaire-response | [Security questionnaire](test-case-security-questionnaire.md) | Reject the draft, provide truthful answers | [Output](results/2026-12-24/security-questionnaire-response.md) |
+| grc-review-guide | [GRC review guide, customer assurance](test-case-review-guide-customer-assurance.md) | Start with continuity review, connection Blocked | [Output](results/2026-12-24/grc-review-guide-customer-assurance.md) |
+
+`grc-review-guide`, `third-party-risk-review`, `ai-governance-intake-review`, `audit-evidence-request`, and `control-framework-mapping` had small routing or reference additions on this date. Their earlier tests were not run again.
+
+## Last Blind Run: 2026-12-23
+
+All 17 skills that existed on this date reached the expected decision. The outputs covered 139 of 141 expected findings.
 
 | Skill | Test Case | Decision | Findings Covered | Notes |
 |---|---|---|---:|---|
@@ -36,7 +49,7 @@ The outputs are in [results/2026-12-23](results/2026-12-23/).
 
 The 8 changed skills were run again. The other 3 were not changed, so their first run stands.
 
-## The Five Newest Skills
+## The Five Core Skills Added in v1.5.0
 
 `control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `user-access-review`, and `policy-writing-review` were run twice. The first run reached the expected decisions, but reported some unclear instructions, such as how to count accounts that a review left out. Those were clarified and all five skills were run again. The decisions and the findings covered were the same in both runs. The results and outputs shown are from the second run.
 

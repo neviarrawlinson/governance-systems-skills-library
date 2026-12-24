@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -200,6 +200,24 @@
       "category": "Executive Reporting",
       "maturity": "Advanced",
       "description": "Drafts and checks cyber, technology, and compliance risk reports for a board or board committee by tracing every figure to its source, comparing risks with the board's appetite, testing trends, following up earlier promises, and stating the decision that directors must make. Use when preparing or reviewing a board paper, audit or risk committee deck, or CISO annual report, when someone wants to mark a risk green or leave out bad news, or when a regulator expects written reports to the board."
+    },
+    {
+      "name": "soc-report-review",
+      "category": "Third-Party Risk",
+      "maturity": "Advanced",
+      "description": "Reads a SOC 1 or SOC 2 report from a vendor and decides what it supports for a stated use, by checking type, period, scope, opinion, each exception, the controls that the vendor expects you to run, carved-out subcontractors, and the bridge letter. Use when a SOC 1, SOC 2, or SOC 3 report or bridge letter arrives, when finance or audit wants to rely on one for SOX, when someone says that a report is clean, or when user entity controls must be matched to your own controls."
+    },
+    {
+      "name": "incident-response-readiness-review",
+      "category": "Incident Response",
+      "maturity": "Advanced",
+      "description": "Reviews incident response plans, playbooks, and tabletop exercises by checking who can declare and decide, whether contacts and the plan work when systems are down, whether notice deadlines are right, what an exercise proved, and whether earlier actions were fixed. Also designs exercises. Use when approving or updating an incident response plan, planning or reporting a tabletop or other cyber exercise, answering a regulator, auditor, or insurer about testing, or when someone says that the plan was tested and passed."
+    },
+    {
+      "name": "encryption-key-management-review",
+      "category": "Data Protection",
+      "maturity": "Advanced",
+      "description": "Reviews how data is encrypted and how keys and certificates are managed, by asking which threat each layer of encryption stops, who can use or delete the keys, whether rotation, backup, and algorithms hold up, and whether a claim such as \"everything is encrypted\" is true. Use when someone claims encryption at rest or in transit, when reviewing a key management policy, KMS or HSM design, key rotation, FIPS validation, certificates, or post-quantum plans, or when a key may be exposed."
     }
   ]
 }

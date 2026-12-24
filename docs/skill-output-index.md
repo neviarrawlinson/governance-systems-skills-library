@@ -44,6 +44,9 @@ This page provides a quick index of every tested output example in the Governanc
 | Security awareness training | [Test case output](../tests/results/2026-12-24/security-awareness-training-review.md) |
 | Asset inventory | [Test case output](../tests/results/2026-12-24/asset-inventory-review.md) |
 | Board risk reporting | [Test case output](../tests/results/2026-12-24/board-risk-reporting.md) |
+| SOC report | [Test case output](../tests/results/2026-12-24/soc-report-review.md) |
+| Incident response readiness | [Test case output](../tests/results/2026-12-24/incident-response-readiness-review.md) |
+| Encryption and key management | [Test case output](../tests/results/2026-12-24/encryption-key-management-review.md) |
 
 ## Why Tested Outputs Matter
 

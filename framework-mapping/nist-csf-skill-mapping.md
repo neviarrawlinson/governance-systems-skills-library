@@ -39,6 +39,9 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `security-awareness-training-review` | Yes |  | Yes |  |  |  |
 | `asset-inventory-review` |  | Yes | Yes |  |  |  |
 | `board-risk-reporting` | Yes |  |  |  |  |  |
+| `soc-report-review` | Yes |  |  |  |  |  |
+| `incident-response-readiness-review` |  | Yes |  |  | Yes | Yes |
+| `encryption-key-management-review` |  |  | Yes |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -417,6 +420,38 @@ Governance value:
 
 Give directors the facts and the choices that only they can decide.
 
+### `soc-report-review`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Know what a report proves before anyone relies on it.
+
+### `incident-response-readiness-review`
+
+Primary CSF themes:
+
+- Identify
+- Respond
+- Recover
+
+Governance value:
+
+Find out before an incident who can decide, and what does not work.
+
+### `encryption-key-management-review`
+
+Primary CSF themes:
+
+- Protect
+
+Governance value:
+
+Make sure that whoever takes the data does not also get the key.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -444,6 +479,9 @@ Give directors the facts and the choices that only they can decide.
 | Check or plan security awareness training | `security-awareness-training-review` |
 | Check whether an asset inventory is complete | `asset-inventory-review` |
 | Write or check a risk report for the board | `board-risk-reporting` |
+| Review a SOC 1 or SOC 2 report from a vendor | `soc-report-review` |
+| Check an incident response plan or exercise | `incident-response-readiness-review` |
+| Check encryption, keys, or certificates | `encryption-key-management-review` |
 
 ## Usage Note
 

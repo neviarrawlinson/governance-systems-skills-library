@@ -42,6 +42,9 @@ This test plan covers the following skills:
 - `security-awareness-training-review`
 - `asset-inventory-review`
 - `board-risk-reporting`
+- `soc-report-review`
+- `incident-response-readiness-review`
+- `encryption-key-management-review`
 - `grc-review-guide`
 
 ## Evaluation Approach

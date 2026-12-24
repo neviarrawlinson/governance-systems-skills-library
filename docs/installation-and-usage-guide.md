@@ -69,6 +69,9 @@ Use the skill that best matches the workflow you are trying to complete.
 | Check or plan security awareness training | `security-awareness-training-review` |
 | Check whether an asset inventory is complete | `asset-inventory-review` |
 | Write or check a risk report for the board | `board-risk-reporting` |
+| Review a SOC 1 or SOC 2 report from a vendor | `soc-report-review` |
+| Check an incident response plan or exercise | `incident-response-readiness-review` |
+| Check encryption, keys, or certificates | `encryption-key-management-review` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

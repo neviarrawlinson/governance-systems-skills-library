@@ -9,7 +9,7 @@ description: Reviews vendors that are already approved and in use, by comparing 
 
 Use this skill to decide whether an approved vendor should continue as it is, continue with actions, be limited, or be replaced.
 
-An approval covers what was reviewed on that day. This skill looks for what has changed since. Use `third-party-risk-review` for a new vendor, or for a full new review when the use has grown beyond the approval. Use `vendor-contract-security-review` to check or change contract terms, and `breach-notification-assessment` at once if a vendor incident may have exposed your data.
+An approval covers what was reviewed on that day. This skill looks for what has changed since. Use `third-party-risk-review` for a new vendor, or for a full new review when the use has grown beyond the approval. Use `soc-report-review` to read one SOC report in depth, or when finance will rely on it. Use `vendor-contract-security-review` to check or change contract terms, and `breach-notification-assessment` at once if a vendor incident may have exposed your data.
 
 ## Modes
 

@@ -39,6 +39,9 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `security-awareness-training-review` | Awareness, education, and training, competence | Show whether training changes what people do, and not only who attended. |
 | `asset-inventory-review` | Inventory of assets, return of assets, secure disposal | Make sure that other controls cover every asset that they should. |
 | `board-risk-reporting` | Leadership, management review | Give directors the facts and the choices that only they can decide. |
+| `soc-report-review` | Monitoring and review of supplier services | Know what a report proves before anyone relies on it. |
+| `incident-response-readiness-review` | Incident planning, response, learning, and evidence | Find out before an incident who can decide, and what does not work. |
+| `encryption-key-management-review` | Use of cryptography | Make sure that whoever takes the data does not also get the key. |
 
 ## Workflow-Based Mapping
 

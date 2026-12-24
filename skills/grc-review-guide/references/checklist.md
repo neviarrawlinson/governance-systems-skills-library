@@ -13,6 +13,9 @@
 - [ ] A high-impact AI use has an AI risk assessment after intake.
 - [ ] A figure that depends on an untested asset list waits for the asset review.
 - [ ] A paper for a board goes to `board-risk-reporting`, and works back from the date that papers are due.
+- [ ] A SOC report that a decision rests on has its own review.
+- [ ] An exposed key has a notification assessment now, and replacing it does not wait.
+- [ ] A live incident was not sent to the readiness review.
 - [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 

@@ -11,7 +11,7 @@ Use this skill to turn incident facts into a list of possible notices, each with
 
 This skill does not give legal advice or make the legal decision. It identifies which duties appear to apply, and states the facts that counsel needs. Do not wait for the investigation to end before using it.
 
-Use `rca-governance-analysis` for why the incident happened. Use `privacy-impact-assessment` for a planned use of data. Use `regulatory-change-assessment` for a new notification law.
+Use `rca-governance-analysis` for why the incident happened. Use `incident-response-readiness-review` for a plan or an exercise, when no incident is under way. Use `encryption-key-management-review` for how the keys should be managed. Use `privacy-impact-assessment` for a planned use of data. Use `regulatory-change-assessment` for a new notification law.
 
 ## Modes
 

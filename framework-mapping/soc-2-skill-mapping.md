@@ -39,6 +39,9 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `security-awareness-training-review` | Competence and internal communication | Show whether training changes what people do, and not only who attended. |
 | `asset-inventory-review` | Asset inventory for logical access | Make sure that other controls cover every asset that they should. |
 | `board-risk-reporting` | Board oversight, communication of internal control matters | Give directors the facts and the choices that only they can decide. |
+| `soc-report-review` | Vendor risk | Know what a report proves before anyone relies on it. |
+| `incident-response-readiness-review` | Evaluating, responding to, and recovering from incidents | Find out before an incident who can decide, and what does not work. |
+| `encryption-key-management-review` | Encryption, keys, and data in transit | Make sure that whoever takes the data does not also get the key. |
 
 ## SOC 2 Evidence Themes
 

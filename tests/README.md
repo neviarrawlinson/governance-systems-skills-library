@@ -53,12 +53,16 @@ The evaluation framework checks whether skill outputs:
 - [Security awareness training Test Case](test-case-security-awareness-training.md)
 - [Asset inventory Test Case](test-case-asset-inventory.md)
 - [Board risk reporting Test Case](test-case-board-risk-reporting.md)
+- [SOC report Test Case](test-case-soc-report-review.md)
+- [Incident response readiness Test Case](test-case-incident-response-readiness.md)
+- [Encryption and key management Test Case](test-case-encryption-key-management.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
 - [GRC Review Guide Incident Obligations Test Case](test-case-review-guide-incident-obligations.md)
 - [GRC Review Guide Vendor and AI Test Case](test-case-review-guide-vendor-and-ai.md)
 - [GRC Review Guide Board and Assets Test Case](test-case-review-guide-board-and-assets.md)
+- [GRC Review Guide Key Exposure and Assurance Test Case](test-case-review-guide-key-exposure.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

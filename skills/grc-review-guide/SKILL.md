@@ -21,7 +21,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 ## Review Criteria
 
 ### What Was Provided
-- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, a contract, an approved vendor due for review, old data to delete, a planned system or project, an asset list, training or phishing results, a board paper, a SOC report, an incident response plan or exercise, an encryption claim or a key, or a set of metrics?
+- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, a contract, an approved vendor due for review, old data to delete, a planned system or project, an asset list, training or phishing results, a board paper, a SOC report, an incident response plan or exercise, an encryption claim or a key, a legal claim or a hold, a place to protect, a software release, or a set of metrics?
 - Which decision does the user need, by when, and for whom?
 - Has the event already happened? A deployed change no longer needs CAB readiness.
 
@@ -54,11 +54,14 @@ If the user asks for the reviews as well as the path, return this output first. 
 10. "What could go wrong?" about a whole system or project goes to `risk-assessment`. One known issue goes to `risk-register-builder`. An existing register entry on the same system is an input to the assessment. If it is overdue, update it in parallel.
 11. An action that cannot be undone, such as erasing data or signing a contract, waits for its review. Other work on the same project can start before then. Name the action under Blocks and Conflicts, and give the date it was planned for.
 12. A figure or a scope that depends on an asset list nobody has tested waits for `asset-inventory-review`. Examples are a patch percentage, an audit population, and a statement to a regulator. The review that uses the figure comes next.
-13. A report for a board or a board committee goes to `board-risk-reporting`, not `executive-grc-summary`. It follows rule 5 and comes last. If papers are due before a review ends, the paper goes out with what is known, and says what is still being checked. If directors do not know about a Critical risk, or about an incident that stopped a main service, exposed sensitive data, or may be material, it goes to the chair at once. Other incidents and High risks go in the paper. If exposure of sensitive data is possible but not confirmed, tell the executive in charge today, and let that person decide about the chair. With no board paper in the request, leave this skill out.
+13. A report for a board or a board committee goes to `board-risk-reporting`, not `executive-grc-summary`. It follows rule 5 and comes last. If papers are due before a review ends, the paper goes out with what is known, and says what is still being checked. If directors do not know about a Critical risk, or about an incident that stopped a main service, exposed sensitive data, or may be material, it goes to the chair at once. Other incidents and High risks go in the paper. If exposure of sensitive data is possible but not confirmed, tell the executive in charge today, and let that person decide about the chair. With no board paper in the request, leave `board-risk-reporting` out, but still tell the people named here.
 14. An incident that began with a person's mistake or a fake message goes to `rca-governance-analysis` first or in parallel. Add `security-awareness-training-review` when training is offered as the cause, the fix, or a figure to report. If no mailbox or data was reached, list `breach-notification-assessment` as If Needed, for a contract or insurance notice. This is not the notice period in rule 6, so it does not come first.
 15. A SOC report goes to `soc-report-review` when a decision rests on it, such as a renewal, a new vendor, or a SOX assessment. Mark the vendor review In Parallel if its other parts can start now, and write what waits for the report under Needs First. If the report is one item in a routine vendor review and nobody relies on it for more, `vendor-monitoring-review` is enough.
 16. An access key, encryption key, or password that was exposed together with a way to reach the data is a possible incident. Start `breach-notification-assessment` at once under rule 6, and name replacing the key as an action today that waits for no review. Add `encryption-key-management-review` in parallel. A claim about encryption that nobody has checked waits for that review.
 17. An incident response plan or an exercise goes to `incident-response-readiness-review`. An incident that is under way never does. After a real incident, that review follows the RCA, and only if the response itself was slow or confused.
+18. A lawsuit, a lawyer's letter, a charge, or an inquiry from a regulator goes to `records-legal-hold-review` at once. Name stopping automatic deletion as an action today that waits for no review. Any disposal of related records waits for it. If data may also have been exposed, `breach-notification-assessment` is still Start With under rule 6, and the hold review runs in parallel on the same day.
+19. A site, a server room, a break-in, or a lost badge or key goes to `physical-security-review`. If a device or papers with sensitive data may have been taken or seen, rule 6 comes first, and this review runs in parallel. List `rca-governance-analysis` as If Needed for a break-in, in case this review does not explain it.
+20. Software that you build goes to `secure-software-development-review` before `change-governance-review` decides on the release. If a weakness is also in the version that is live, name fixing the live version as an action today, and give that fix its own `change-governance-review` row on the emergency path. It does not wait for the review of the new version. Add `breach-notification-assessment` when the weakness could open sensitive data and nobody has checked the logs. A patch for bought software goes to `vulnerability-management-review`.
 
 ## Carry-Forward Rules
 
@@ -101,7 +104,7 @@ New Connection Block: Blocked / Clear / Cannot Determine / Not Applicable
 |---|---|---|---|---|
 |  |  |  |  |  |
 
-Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Start Now is for the Start With review only. Use In Parallel for others that can start or have already started. Accept the user's statement that a review is done, unless a record contradicts it. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. Reviews that can start at the same time share a number. Start With is the one that other results depend on, even when another has the nearer deadline. The exception is a possible notice period after an incident (rule 6), which comes first. If a review must run again, add a second row and mark it "(repeat)".
+Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Start Now is for the Start With review only. If two incidents need that same review, both rows use it. Use In Parallel for others that can start or have already started. Accept the user's statement that a review is done, unless a record contradicts it. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. Reviews that can start at the same time share a number. Start With is the one that other results depend on, even when another has the nearer deadline. The exception is a possible notice period after an incident (rule 6), which comes first. If a review must run again, add a second row and mark it "(repeat)".
 
 ### Findings Carried Forward
 
@@ -111,7 +114,7 @@ Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Nee
 
 ### Blocks and Conflicts
 
-List what cannot be approved yet, what lifts each block, and any records that contradict each other. Write "None" if there are none. If the user asked for a statement that the findings do not support, end this section with wording that can be used today, labeled as interim.
+If a rule names an action today, put those actions first, each with a recommended owner. Then list what cannot be approved yet, what lifts each block, and any records that contradict each other. Write "None" if there are none. If the user asked for a statement that the findings do not support, end this section with wording that can be used today, labeled as interim.
 
 ### Handoff Note
 
@@ -123,7 +126,7 @@ List only what could change the path, the block, or a rating.
 
 ### Recommended Next Action
 
-Provide one clear next action and who should take it.
+Provide one clear next action and who should take it. If something will be lost for good before the Start With review can finish, name the step that saves it.
 
 ## Operating Guidance
 

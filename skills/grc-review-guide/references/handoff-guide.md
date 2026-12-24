@@ -22,16 +22,16 @@ Skills use different words for a decision. Use this table to decide what happens
 
 | Effect | Decisions that have it |
 |---|---|
-| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven, No Notice on Current Facts, Controlled, Report, No Action, Control Deficiency, Criterion Met, Continue, Dispose, Ready to Present, Rely, Adequate, Ready to Run |
-| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven, Prepare Notices, Partly Controlled, Report with Corrections, Plan, Monitor, Treat by Date, Continue with Actions, Dispose in Part, Improve, Rely with Actions, Ready with Actions, Adequate with Actions, Limited Reliance |
-| Act now, with a deadline | Notify Now, Act Now |
-| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine, Unproven, Cannot Conclude, Criterion at Risk, Treat Before Go-Live, Do Not Dispose, Restrict |
-| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close, Falls Short, Not Controlled, Do Not Report, Redesign, Exit, Do Not Rely, Not Adequate, Not Ready to Run |
+| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven, No Notice on Current Facts, Controlled, Report, No Action, Control Deficiency, Criterion Met, Continue, Dispose, Ready to Present, Rely, Adequate, Ready to Run, Working, No Hold on Current Facts, Lift, Protected, Ship |
+| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven, Prepare Notices, Partly Controlled, Report with Corrections, Plan, Monitor, Treat by Date, Continue with Actions, Dispose in Part, Improve, Rely with Actions, Ready with Actions, Adequate with Actions, Limited Reliance, Working with Gaps, Lift in Part, Protected with Actions, Ship with Conditions |
+| Act now, with a deadline | Notify Now, Act Now, Preserve Now, Preserve as a Precaution |
+| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine, Unproven, Cannot Conclude, Criterion at Risk, Treat Before Go-Live, Do Not Dispose, Restrict, Keep |
+| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close, Falls Short, Not Controlled, Do Not Report, Redesign, Exit, Do Not Rely, Not Adequate, Not Ready to Run, Not Working, Not Protected, Do Not Ship |
 | Send to someone with authority | Escalate, Significant Deficiency, Material Weakness, Criterion Not Met |
 
 A condition is a finding. Carry it forward with an owner and a due date.
 
-For Limited Reliance, only the needs and dates that are named may proceed. For Do Not Rely, get other evidence. It says nothing about whether the vendor should stay. For Not Ready on an incident response plan, use the stopgaps now. For Restrict, the current service continues. Only growth, or the data or access that is limited, stops. For Dispose in Part, only the sets that are named may go.
+For Limited Reliance, only the needs and dates that are named may proceed. For Do Not Rely, get other evidence. It says nothing about whether the vendor should stay. For Not Ready on an incident response plan, use the stopgaps now. For Restrict, the current service continues. Only growth, or the data or access that is limited, stops. For Dispose in Part, only the sets that are named may go. For Keep or Not Working on a legal hold, nothing in scope may be destroyed, and the sources that still delete are stopped today. Lift does not permit deletion. For Do Not Ship, the block covers the new version only, so a weakness that is already live needs its own fix.
 
 If a skill returns both a status and a decision, follow the decision. For example, Not Ready with Reject means stop and redesign.
 
@@ -53,6 +53,9 @@ If a skill returns both a status and a decision, follow the decision. For exampl
 - A SOC report that supports one need does not support another product, another date, or the controls that you must run.
 - A tabletop exercise does not prove that backups, tools, or contacts work.
 - Encryption does not protect data from someone who can use the key.
+- A legal hold notice does not prove that the systems stopped deleting.
+- A badge log does not show who followed someone through the door.
+- A clean scan covers one version on one day.
 - A retention period that has ended does not permit deletion while a legal hold applies.
 - A complete training record does not show that people behave differently.
 - A reliable asset inventory does not mean that the assets are secure.

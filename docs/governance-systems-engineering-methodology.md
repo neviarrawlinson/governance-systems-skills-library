@@ -129,6 +129,9 @@ Each skill in this repository maps to a real governance workflow:
 | SOC report review | `soc-report-review` |
 | Incident response readiness review | `incident-response-readiness-review` |
 | Encryption and key management review | `encryption-key-management-review` |
+| Records and legal hold review | `records-legal-hold-review` |
+| Physical security review | `physical-security-review` |
+| Secure software development review | `secure-software-development-review` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

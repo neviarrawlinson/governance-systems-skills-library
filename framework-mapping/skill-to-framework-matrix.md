@@ -44,6 +44,9 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `soc-report-review` | Monitoring and review of supplier services | Vendor risk | Govern | APO10, MEA04 | Know what a report proves before anyone relies on it. |
 | `incident-response-readiness-review` | Incident planning, response, learning, and evidence | Evaluating, responding to, and recovering from incidents | Identify, Respond, Recover | DSS02, DSS04 | Find out before an incident who can decide, and what does not work. |
 | `encryption-key-management-review` | Use of cryptography | Encryption, keys, and data in transit | Protect | DSS05, APO13 | Make sure that whoever takes the data does not also get the key. |
+| `records-legal-hold-review` | Collection of evidence, protection of records | Protection of confidential information, retention | Govern, Identify | APO14, MEA03 | Make sure that the records are kept, and not only that people were told to keep them. |
+| `physical-security-review` | Physical perimeters, entry, monitoring, media, and utilities | Physical access, disposal, environmental protection | Protect, Detect | DSS01, DSS05 | Find out who can get in, and whether anyone would notice. |
+| `secure-software-development-review` | Secure development, security testing, source code access, and test information | Change management, detection of new weaknesses | Identify, Protect | BAI03, BAI07 | Let the records show whether secure development happens, and not the policy. |
 
 ## Practical Interpretation
 
@@ -82,6 +85,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Vendor assurance | `soc-report-review`, `vendor-monitoring-review`, `third-party-risk-review` |
 | Incident readiness | `incident-response-readiness-review`, `business-continuity-review`, `breach-notification-assessment` |
 | Encryption and keys | `encryption-key-management-review`, `data-classification-retention-review` |
+| Records and disputes | `records-legal-hold-review`, `data-classification-retention-review` |
+| Physical security | `physical-security-review`, `user-access-review`, `asset-inventory-review` |
+| Software development | `secure-software-development-review`, `vulnerability-management-review`, `change-governance-review` |
 
 ## How to Use This Matrix
 

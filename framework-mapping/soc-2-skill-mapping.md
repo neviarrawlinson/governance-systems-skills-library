@@ -42,6 +42,9 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `soc-report-review` | Vendor risk | Know what a report proves before anyone relies on it. |
 | `incident-response-readiness-review` | Evaluating, responding to, and recovering from incidents | Find out before an incident who can decide, and what does not work. |
 | `encryption-key-management-review` | Encryption, keys, and data in transit | Make sure that whoever takes the data does not also get the key. |
+| `records-legal-hold-review` | Protection of confidential information, retention | Make sure that the records are kept, and not only that people were told to keep them. |
+| `physical-security-review` | Physical access, disposal, environmental protection | Find out who can get in, and whether anyone would notice. |
+| `secure-software-development-review` | Change management, detection of new weaknesses | Let the records show whether secure development happens, and not the policy. |
 
 ## SOC 2 Evidence Themes
 

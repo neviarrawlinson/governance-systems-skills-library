@@ -42,6 +42,9 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `soc-report-review` | APO10 Managed Vendors, MEA04 Managed Assurance | Know what a report proves before anyone relies on it. |
 | `incident-response-readiness-review` | DSS02 Managed Service Requests and Incidents, DSS04 Managed Continuity | Find out before an incident who can decide, and what does not work. |
 | `encryption-key-management-review` | DSS05 Managed Security Services, APO13 Managed Security | Make sure that whoever takes the data does not also get the key. |
+| `records-legal-hold-review` | APO14 Managed Data, MEA03 Managed Compliance with External Requirements | Make sure that the records are kept, and not only that people were told to keep them. |
+| `physical-security-review` | DSS01 Managed Operations, DSS05 Managed Security Services | Find out who can get in, and whether anyone would notice. |
+| `secure-software-development-review` | BAI03 Managed Solutions Identification and Build, BAI07 Managed IT Change Acceptance and Transitioning | Let the records show whether secure development happens, and not the policy. |
 
 ## COBIT Workflow Themes
 

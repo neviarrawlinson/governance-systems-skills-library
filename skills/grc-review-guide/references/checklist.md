@@ -16,6 +16,8 @@
 - [ ] A SOC report that a decision rests on has its own review.
 - [ ] An exposed key has a notification assessment now, and replacing it does not wait.
 - [ ] A live incident was not sent to the readiness review.
+- [ ] A legal claim has a hold review now, and stopping deletion does not wait.
+- [ ] A software release has a security review before the change decision, and a live weakness has its own action.
 - [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 

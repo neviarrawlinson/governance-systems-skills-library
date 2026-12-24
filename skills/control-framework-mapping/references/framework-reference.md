@@ -36,10 +36,15 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Security terms in vendor contracts | CC9.2 | A.5.20, A.5.23 | GV.SC-05 | SA-4, SA-9, SR-8 | APO09, APO10 |
 | Data classification | C1.1 | A.5.12, A.5.13 | ID.AM-05, ID.AM-07 | RA-2 | APO14 |
 | Retention and disposal | C1.2, CC6.5 | A.5.33, A.7.14, A.8.10 | ID.AM-08 | SI-12, MP-6 | APO14, DSS05 |
+| Preserving evidence and records | C1.1 | A.5.28, A.5.33 | ID.AM-08 | AU-11, SI-12 | APO14, MEA03 |
 | Awareness and training | CC1.4, CC2.2 | Clause 7.3, A.6.3 | PR.AT-01, PR.AT-02 | AT-2, AT-3, AT-4 | APO07 |
 | Asset inventory | CC6.1 | A.5.9, A.5.11 | ID.AM-01, ID.AM-02, ID.AM-08 | CM-8, PM-5 | BAI09, BAI10 |
 | Encryption at rest and in transit | CC6.1, CC6.7 | A.8.24 | PR.DS-01, PR.DS-02 | SC-8, SC-13, SC-28 | DSS05 |
 | Key and certificate management | CC6.1 | A.8.24 | PR.DS-01, PR.DS-02 | SC-12, SC-17 | DSS05 |
+| Physical access | CC6.4 | A.7.1, A.7.2, A.7.4 | PR.AA-06, DE.CM-02 | PE-2, PE-3, PE-6, PE-8 | DSS05 |
+| Power, fire, heat, and water protection | A1.2 | A.7.5, A.7.11 | PR.IR-02 | PE-9, PE-11, PE-13, PE-14, PE-15 | DSS01 |
+| Secure software development | CC8.1 | A.8.25, A.8.28, A.8.29 | PR.PS-06 | SA-3, SA-11, SA-15 | BAI03 |
+| Open source and build integrity | CC6.8, CC8.1 | A.5.21, A.8.4 | ID.RA-09 | SR-3, SR-4, SI-7, CM-14 | BAI03, APO10 |
 | Board oversight and reporting | CC1.2, CC2.2 | Clauses 5.1, 9.3 | GV.OV-01, GV.RM-05, GV.RR-01 | PM-6, PM-9 | EDM03, EDM05 |
 | Privacy impact assessment | Privacy criteria (P series) | A.5.34 | GV.OC-03 | RA-8 | APO12, MEA03 |
 | Legal and regulatory requirements | CC3.4 | A.5.31 | GV.OC-03 | "-1" control in each family | MEA03 |

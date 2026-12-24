@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -218,6 +218,24 @@
       "category": "Data Protection",
       "maturity": "Advanced",
       "description": "Reviews how data is encrypted and how keys and certificates are managed, by asking which threat each layer of encryption stops, who can use or delete the keys, whether rotation, backup, and algorithms hold up, and whether a claim such as \"everything is encrypted\" is true. Use when someone claims encryption at rest or in transit, when reviewing a key management policy, KMS or HSM design, key rotation, FIPS validation, certificates, or post-quantum plans, or when a key may be exposed."
+    },
+    {
+      "name": "records-legal-hold-review",
+      "category": "Legal and Records",
+      "maturity": "Advanced",
+      "description": "Decides whether records must be preserved for a lawsuit, investigation, audit, or complaint, checks whether a legal hold really stops deletion, finds what may already be lost, and decides when a hold can end. Use when a demand letter, charge, subpoena, or regulator inquiry arrives, when a dispute is likely, when chat or email deletes itself, when a person on hold leaves, when someone says that a hold is in place, or when someone wants to lift one."
+    },
+    {
+      "name": "physical-security-review",
+      "category": "Physical Security",
+      "maturity": "Advanced",
+      "description": "Reviews whether offices, server rooms, branches, and storage areas keep out people who should not be there, by comparing who can enter with who needs to, testing whether doors, cameras, alarms, visitor logs, and keys work, and checking power, fire, and water protection. Use when reviewing badge access, visitors, a data center or server room, a site visit or tailgating test, a lost key or badge, a new site, or a claim such as \"access to our server room is restricted and logged\"."
+    },
+    {
+      "name": "secure-software-development-review",
+      "category": "Software Security",
+      "maturity": "Advanced",
+      "description": "Reviews whether software that you build is safe to release and whether secure development practices really happen, by checking code review, security testing, open source parts, secrets, the build and signing process, test data, and AI-written code against records. Use when deciding on a release with open security findings, reviewing a software development policy or pipeline, answering a customer about SSDF, SBOM, or secure coding, or when someone says that all code is reviewed, scanned, or free of known vulnerabilities."
     }
   ]
 }

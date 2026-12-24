@@ -42,6 +42,9 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `soc-report-review` | Monitoring and review of supplier services | Know what a report proves before anyone relies on it. |
 | `incident-response-readiness-review` | Incident planning, response, learning, and evidence | Find out before an incident who can decide, and what does not work. |
 | `encryption-key-management-review` | Use of cryptography | Make sure that whoever takes the data does not also get the key. |
+| `records-legal-hold-review` | Collection of evidence, protection of records | Make sure that the records are kept, and not only that people were told to keep them. |
+| `physical-security-review` | Physical perimeters, entry, monitoring, media, and utilities | Find out who can get in, and whether anyone would notice. |
+| `secure-software-development-review` | Secure development, security testing, source code access, and test information | Let the records show whether secure development happens, and not the policy. |
 
 ## Workflow-Based Mapping
 

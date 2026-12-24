@@ -42,6 +42,9 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `soc-report-review` | Third-Party Risk | Reads a vendor's SOC 1 or SOC 2 report and decides what it supports, for which need and dates, by checking scope, period, exceptions, expected customer controls, and carve-outs. |
 | `incident-response-readiness-review` | Incident Response | Checks whether an incident response plan would work under pressure, what an exercise proved, whether notice deadlines are right, and whether earlier findings came back. |
 | `encryption-key-management-review` | Data Protection | Checks which threats encryption stops, who can use or delete the keys, whether rotation, algorithms, and certificates hold up, and whether an encryption claim is true. |
+| `records-legal-hold-review` | Legal and Records | Decides whether records must be preserved for a dispute, checks whether a legal hold really stops deletion, finds what may be lost, and decides when a hold can end. |
+| `physical-security-review` | Physical Security | Compares who can enter a place with who needs to, checks doors, cameras, visitors, keys, and backup power, and tests claims about restricted access. |
+| `secure-software-development-review` | Software Security | Decides whether software that you build can be released, and checks claims about code review, scanning, open source parts, secrets, and signing against records. |
 
 ## Skill folder standard
 

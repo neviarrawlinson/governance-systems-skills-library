@@ -72,6 +72,9 @@ Use the skill that best matches the workflow you are trying to complete.
 | Review a SOC 1 or SOC 2 report from a vendor | `soc-report-review` |
 | Check an incident response plan or exercise | `incident-response-readiness-review` |
 | Check encryption, keys, or certificates | `encryption-key-management-review` |
+| Preserve records for a dispute, or check a legal hold | `records-legal-hold-review` |
+| Check who can enter a site or server room | `physical-security-review` |
+| Decide on a software release, or check secure development | `secure-software-development-review` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

@@ -11,7 +11,7 @@ Use this skill to answer another organization's questions about your own control
 
 An answer can be relied on in a contract, an insurance claim, or a dispute. Treat each one as a statement that someone may later test.
 
-Use `third-party-risk-review` to judge answers that a vendor gave to you. Use `audit-evidence-request` for a request from your auditor. Use `control-evidence-quality-check` to review the evidence itself, and `encryption-key-management-review` when an answer about encryption cannot be confirmed.
+Use `third-party-risk-review` to judge answers that a vendor gave to you. Use `audit-evidence-request` for a request from your auditor. Use `control-evidence-quality-check` to review the evidence itself, `encryption-key-management-review` when an answer about encryption cannot be confirmed, and `secure-software-development-review` when an answer about secure coding cannot be.
 
 ## Modes
 

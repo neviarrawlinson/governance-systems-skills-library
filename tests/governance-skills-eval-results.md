@@ -1,6 +1,25 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-24, v1.10.0
+## Latest Run: 2026-12-24, v1.11.0
+
+The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 56 of 56 expected findings.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| records-legal-hold-review | [Records and legal hold](test-case-records-legal-hold.md) | Match: Not Working, Keep | 14 of 14 | [Output](results/2026-12-24/records-legal-hold-review.md) |
+| physical-security-review | [Physical security](test-case-physical-security.md) | Match: Not Protected, do not sign | 15 of 15 | [Output](results/2026-12-24/physical-security-review.md) |
+| secure-software-development-review | [Secure software development](test-case-secure-software-development.md) | Match: Do Not Ship, Not Working | 17 of 17 | [Output](results/2026-12-24/secure-software-development-review.md) |
+| grc-review-guide | [Dispute and release](test-case-review-guide-dispute-and-release.md) | Match: start with breach notification, Blocked | 10 of 10 | [Output](results/2026-12-24/grc-review-guide-dispute-and-release.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run. Only the second run was scored finding by finding.
+- **What the first run found:** the decisions were right, but some instructions were unclear. The skills now say how to order sources when a date is unknown, how to judge staff and public areas, when a weak practice blocks a release, how an urgent fix for a live weakness can go out, and how to judge "we follow SSDF".
+- **An error in the test:** the physical security test expected the Illinois biometric law to apply to a credit union. The first run pointed out an exemption for financial institutions. The statute (740 ILCS 14/25) confirms it. The guide and the expected finding were corrected before the second run.
+- **After the second run:** small clarifications were made to all four skills, such as what to do when nobody knows whether a weak practice touches the release. These tests were not run again.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case. A full score here shows that the skill matches its author's expectations, not that it is complete.
+- **Sources:** NIST SP 800-53 and CSF 2.0 references were checked against NIST's published catalogs. Federal Rule 37(e) and the status of the SSDF drafts were read on published pages. HIPAA 164.310, 18 U.S.C. 1519, the biometric law exemption, OMB M-26-05, the Cyber Resilience Act, the SEC proposal, the Sedona guide, and SLSA were read as summaries. OSHA 1910.36(d), 29 CFR 1602.14, the antitrust agencies' 2024 notice, and the OWASP list were read on their published pages. PCI DSS came from published guides. ISO, SOC 2, and COBIT references were not checked against the licensed text.
+- **Not run again:** the other `grc-review-guide` test cases, and seven skills that had a sentence or reference rows added.
+
+## Earlier Run: 2026-12-24, v1.10.0
 
 The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 52 of 53 expected findings.
 

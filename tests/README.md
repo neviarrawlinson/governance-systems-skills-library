@@ -56,6 +56,9 @@ The evaluation framework checks whether skill outputs:
 - [SOC report Test Case](test-case-soc-report-review.md)
 - [Incident response readiness Test Case](test-case-incident-response-readiness.md)
 - [Encryption and key management Test Case](test-case-encryption-key-management.md)
+- [Records and legal hold Test Case](test-case-records-legal-hold.md)
+- [Physical security Test Case](test-case-physical-security.md)
+- [Secure software development Test Case](test-case-secure-software-development.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
@@ -63,6 +66,7 @@ The evaluation framework checks whether skill outputs:
 - [GRC Review Guide Vendor and AI Test Case](test-case-review-guide-vendor-and-ai.md)
 - [GRC Review Guide Board and Assets Test Case](test-case-review-guide-board-and-assets.md)
 - [GRC Review Guide Key Exposure and Assurance Test Case](test-case-review-guide-key-exposure.md)
+- [GRC Review Guide Dispute and Release Test Case](test-case-review-guide-dispute-and-release.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

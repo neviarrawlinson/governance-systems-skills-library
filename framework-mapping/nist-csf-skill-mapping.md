@@ -42,6 +42,9 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `soc-report-review` | Yes |  |  |  |  |  |
 | `incident-response-readiness-review` |  | Yes |  |  | Yes | Yes |
 | `encryption-key-management-review` |  |  | Yes |  |  |  |
+| `records-legal-hold-review` | Yes | Yes |  |  |  |  |
+| `physical-security-review` |  |  | Yes | Yes |  |  |
+| `secure-software-development-review` |  | Yes | Yes |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -452,6 +455,39 @@ Governance value:
 
 Make sure that whoever takes the data does not also get the key.
 
+### `records-legal-hold-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Make sure that the records are kept, and not only that people were told to keep them.
+
+### `physical-security-review`
+
+Primary CSF themes:
+
+- Protect
+- Detect
+
+Governance value:
+
+Find out who can get in, and whether anyone would notice.
+
+### `secure-software-development-review`
+
+Primary CSF themes:
+
+- Identify
+- Protect
+
+Governance value:
+
+Let the records show whether secure development happens, and not the policy.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -482,6 +518,9 @@ Make sure that whoever takes the data does not also get the key.
 | Review a SOC 1 or SOC 2 report from a vendor | `soc-report-review` |
 | Check an incident response plan or exercise | `incident-response-readiness-review` |
 | Check encryption, keys, or certificates | `encryption-key-management-review` |
+| Preserve records for a dispute, or check a legal hold | `records-legal-hold-review` |
+| Check who can enter a site or server room | `physical-security-review` |
+| Decide on a software release, or check secure development | `secure-software-development-review` |
 
 ## Usage Note
 

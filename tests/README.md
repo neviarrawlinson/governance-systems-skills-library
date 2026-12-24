@@ -40,9 +40,15 @@ The evaluation framework checks whether skill outputs:
 - [Business Continuity Test Case](test-case-business-continuity.md)
 - [Privacy Impact Assessment Test Case](test-case-privacy-impact-assessment.md)
 - [Security Questionnaire Test Case](test-case-security-questionnaire.md)
+- [Breach notification Test Case](test-case-breach-notification.md)
+- [Vulnerability management Test Case](test-case-vulnerability-management.md)
+- [Internal audit planning Test Case](test-case-internal-audit-planning.md)
+- [Control deficiency evaluation Test Case](test-case-control-deficiency.md)
+- [Regulatory change Test Case](test-case-regulatory-change.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
+- [GRC Review Guide Incident Obligations Test Case](test-case-review-guide-incident-obligations.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

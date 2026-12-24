@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-20-teal)
+![Skills](https://img.shields.io/badge/skills-25-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -117,6 +117,11 @@ This is not a generic framework reference library. This project is workflow-cent
 - Checking whether services can really be recovered
 - Assessing the privacy impact of new data uses
 - Answering customer security questionnaires
+- Working out who must be notified about an incident, and by when
+- Checking patch priorities and patch compliance figures
+- Planning internal audits around risk
+- Rating how serious a control failure is
+- Turning a new rule into dated actions
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -159,9 +164,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.6.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.7.0)
 
-Current release: **v1.6.0 - Continuity, Privacy, and Security Questionnaire Skills**
+Current release: **v1.7.0 - Incident, Audit, and Regulatory Skills**
 
 ## Getting Started
 
@@ -222,6 +227,11 @@ Current plugin-supported skill areas include:
 - Business continuity and disaster recovery review
 - Privacy impact assessment
 - Security questionnaire responses
+- Breach notification assessment
+- Vulnerability and patch management review
+- Internal audit planning and scoping
+- Control deficiency evaluation
+- Regulatory change impact assessment
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -291,9 +301,15 @@ Included test cases:
 - [Business Continuity Test Case](tests/test-case-business-continuity.md)
 - [Privacy Impact Assessment Test Case](tests/test-case-privacy-impact-assessment.md)
 - [Security Questionnaire Test Case](tests/test-case-security-questionnaire.md)
+- [Breach notification Test Case](tests/test-case-breach-notification.md)
+- [Vulnerability management Test Case](tests/test-case-vulnerability-management.md)
+- [Internal audit planning Test Case](tests/test-case-internal-audit-planning.md)
+- [Control deficiency evaluation Test Case](tests/test-case-control-deficiency.md)
+- [Regulatory change Test Case](tests/test-case-regulatory-change.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
+- [GRC Review Guide Incident Obligations Test Case](tests/test-case-review-guide-incident-obligations.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -323,8 +339,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **20 Claude-compatible GRC skills** organized as reusable skill folders
-- **20 tested output examples** using realistic governance scenarios
+- **25 Claude-compatible GRC skills** organized as reusable skill folders
+- **25 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -358,6 +374,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `business-continuity-review` | Resilience | Reviews continuity and disaster recovery plans and tests, compares recovery targets with what backups, dependencies, and vendors can deliver, and rates what is proven. |
 | `privacy-impact-assessment` | Privacy | Screens, drafts, and reviews privacy impact assessments, compares each data use with its purpose and notice, and rates the risk to people. |
 | `security-questionnaire-response` | Customer Assurance | Drafts and checks answers to customer, partner, and insurer questionnaires, ties each answer to evidence, and stops untrue answers before they are sent. |
+| `breach-notification-assessment` | Incident Governance | Assesses whether an incident triggers notices to regulators, people, customers, or insurers, when each clock started, and when each notice is due. |
+| `vulnerability-management-review` | Vulnerability Management | Ranks vulnerabilities by exposure and known exploitation, and checks whether patch compliance figures are supported by the records. |
+| `internal-audit-planning` | Internal Audit | Builds and reviews risk-based audit plans and scopes single audits, checking coverage, independence, hours, reliance, and board approval. |
+| `control-deficiency-evaluation` | Control Assurance | Evaluates how serious a control failure is, including SOX severity levels, IT general controls, combined deficiencies, and SOC 2 criteria. |
+| `regulatory-change-assessment` | Regulatory Compliance | Confirms the status, applicability, dates, and duties of a new or changed rule, compares them with current controls, and builds a dated plan. |
 
 ## Potential Use Cases
 
@@ -383,6 +404,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Approving a recovery plan or relying on a recovery test | `business-continuity-review` |
 | Deciding whether a new use of personal data can go ahead | `privacy-impact-assessment` |
 | Answering a customer's security questionnaire | `security-questionnaire-response` |
+| Working out who must be told about an incident, and by when | `breach-notification-assessment` |
+| Deciding what to patch first, or checking a patch compliance figure | `vulnerability-management-review` |
+| Planning next year's audits, or scoping one audit | `internal-audit-planning` |
+| Deciding whether a control failure is a material weakness | `control-deficiency-evaluation` |
+| Finding out what a new law or rule means for you | `regulatory-change-assessment` |
 
 ## Tested Skill Output
 
@@ -408,6 +434,11 @@ The library includes tested output examples using realistic governance scenarios
 - [Business continuity Tested Output](tests/results/2026-12-24/business-continuity-review.md)
 - [Privacy impact assessment Tested Output](tests/results/2026-12-24/privacy-impact-assessment.md)
 - [Security questionnaire Tested Output](tests/results/2026-12-24/security-questionnaire-response.md)
+- [Breach notification Tested Output](tests/results/2026-12-24/breach-notification-assessment.md)
+- [Vulnerability management Tested Output](tests/results/2026-12-24/vulnerability-management-review.md)
+- [Internal audit planning Tested Output](tests/results/2026-12-24/internal-audit-planning.md)
+- [Control deficiency evaluation Tested Output](tests/results/2026-12-24/control-deficiency-evaluation.md)
+- [Regulatory change Tested Output](tests/results/2026-12-24/regulatory-change-assessment.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -581,7 +612,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 20 skills
+- Tested skill output examples for all 25 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

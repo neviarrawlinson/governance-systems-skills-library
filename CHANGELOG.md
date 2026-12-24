@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## v1.7.0 - Incident, Audit, and Regulatory Skills
+
+### Added
+
+- Added the `breach-notification-assessment` skill.
+- Added the `vulnerability-management-review` skill.
+- Added the `internal-audit-planning` skill.
+- Added the `control-deficiency-evaluation` skill.
+- Added the `regulatory-change-assessment` skill.
+- Added a fourth test case for `grc-review-guide`.
+
+### Changed
+
+- `grc-review-guide` now routes to the five new skills, and starts breach notification work before the RCA is finished.
+- Six existing skills now say when to use the new skills instead.
+- The framework reference now covers incident notices and regulatory requirements.
+- The new skills and `grc-review-guide` were run blind against their test cases, and the results are recorded in `tests/`.
+
 ## v1.6.0 - Continuity, Privacy, and Security Questionnaire Skills
 
 ### Added

@@ -56,6 +56,11 @@ Use the skill that best matches the workflow you are trying to complete.
 | Review a recovery plan or test | `business-continuity-review` |
 | Assess the privacy impact of a project | `privacy-impact-assessment` |
 | Answer a security questionnaire | `security-questionnaire-response` |
+| Work out who to notify after an incident | `breach-notification-assessment` |
+| Prioritize vulnerabilities or check patch metrics | `vulnerability-management-review` |
+| Plan or scope an internal audit | `internal-audit-planning` |
+| Rate how serious a control failure is | `control-deficiency-evaluation` |
+| Assess a new law, rule, or standard | `regulatory-change-assessment` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

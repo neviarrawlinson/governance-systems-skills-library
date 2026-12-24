@@ -26,6 +26,11 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `business-continuity-review` | Yes | Yes | Yes |  |  | Yes |
 | `privacy-impact-assessment` | Yes | Yes |  |  |  |  |
 | `security-questionnaire-response` | Yes |  |  |  |  |  |
+| `breach-notification-assessment` | Yes |  |  |  | Yes |  |
+| `vulnerability-management-review` | Yes | Yes | Yes |  |  |  |
+| `internal-audit-planning` | Yes | Yes |  |  |  |  |
+| `control-deficiency-evaluation` | Yes | Yes |  |  |  |  |
+| `regulatory-change-assessment` | Yes |  |  |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -261,6 +266,61 @@ Governance value:
 
 Give outside parties answers that are truthful and supported by evidence.
 
+### `breach-notification-assessment`
+
+Primary CSF themes:
+
+- Govern
+- Respond
+
+Governance value:
+
+Tell the right people about an incident before each deadline.
+
+### `vulnerability-management-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+- Protect
+
+Governance value:
+
+Fix the most dangerous weaknesses first, and report results that are true.
+
+### `internal-audit-planning`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Point audit time at the highest risks, and show the board what is not covered.
+
+### `control-deficiency-evaluation`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Give a control failure a severity that the facts support.
+
+### `regulatory-change-assessment`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Turn a new rule into dated work before its deadlines.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -275,6 +335,11 @@ Give outside parties answers that are truthful and supported by evidence.
 | Check recovery readiness | `business-continuity-review` |
 | Assess a use of personal data | `privacy-impact-assessment` |
 | Answer a customer questionnaire | `security-questionnaire-response` |
+| Work out who to notify after an incident | `breach-notification-assessment` |
+| Prioritize vulnerabilities or check patch metrics | `vulnerability-management-review` |
+| Plan or scope an internal audit | `internal-audit-planning` |
+| Rate how serious a control failure is | `control-deficiency-evaluation` |
+| Assess a new law, rule, or standard | `regulatory-change-assessment` |
 
 ## Usage Note
 

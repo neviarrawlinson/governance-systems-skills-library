@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -122,6 +122,36 @@
       "category": "Customer Assurance",
       "maturity": "Advanced",
       "description": "Drafts and checks your organization's answers to security, privacy, and compliance questionnaires from customers, prospects, partners, or insurers, ties each answer to current evidence, and flags answers that are untrue, overstated, or a new commitment. Use when completing a SIG, CAIQ, HECVAT, RFP security section, cyber insurance application, or custom vendor questionnaire, building an answer library, or reviewing draft answers before they are sent."
+    },
+    {
+      "name": "breach-notification-assessment",
+      "category": "Incident Governance",
+      "maturity": "Advanced",
+      "description": "Assesses whether a security or privacy incident triggers duties to notify regulators, affected people, customers, or insurers, when each clock started, and when each notice is due. Use when an incident may have exposed personal, health, financial, or customer data or disrupted a regulated service, when asking who must be told and by when, or when checking a decision that no notice is required."
+    },
+    {
+      "name": "vulnerability-management-review",
+      "category": "Vulnerability Management",
+      "maturity": "Advanced",
+      "description": "Reviews vulnerability and patch management by ranking findings on exposure, known exploitation, and impact, testing patch compliance figures against scan coverage and clock rules, and checking exceptions, closures, and unsupported systems. Use when prioritizing scan results, checking a patch compliance report or SLA metric before it is reported, reviewing overdue vulnerabilities, or judging whether a patching program works."
+    },
+    {
+      "name": "internal-audit-planning",
+      "category": "Internal Audit",
+      "maturity": "Advanced",
+      "description": "Builds and reviews risk-based annual internal audit plans and scopes single audit engagements, checking risk coverage, auditor independence, hours against capacity, reliance on others' work, scope limits, and board approval. Use when drafting or reviewing an audit plan or audit universe, writing an engagement planning memo or scope statement, deciding what to audit next, or explaining what an audit will not cover."
+    },
+    {
+      "name": "control-deficiency-evaluation",
+      "category": "Control Assurance",
+      "maturity": "Advanced",
+      "description": "Evaluates how serious a failed control is, including whether a SOX or ITGC failure is a control deficiency, significant deficiency, or material weakness, and whether SOC 2 exceptions mean a criterion was not met, by testing potential effect, compensating controls, and combinations. Use when classifying a control failure, preparing a deficiency evaluation or summary of deficiencies, checking a proposed severity, or deciding who must be told."
+    },
+    {
+      "name": "regulatory-change-assessment",
+      "category": "Regulatory Compliance",
+      "maturity": "Advanced",
+      "description": "Assesses what a new or changed law, regulation, standard, or regulator guidance means for an organization by confirming its legal status, whether it applies, each effective and compliance date, and the gaps in current controls, then builds a dated action plan. Use when a new rule, amendment, or law firm alert arrives, when checking a claim that a rule does not apply, or when planning to comply by a deadline."
     }
   ]
 }

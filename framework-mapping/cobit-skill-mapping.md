@@ -26,6 +26,11 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `business-continuity-review` | DSS04 Managed Continuity, APO10 Managed Vendors | Show whether a service can be recovered within the time and data loss the business accepts. |
 | `privacy-impact-assessment` | APO12 Managed Risk, APO14 Managed Data, MEA03 Managed Compliance with External Requirements | Decide whether a use of personal data can go ahead, and what must change first. |
 | `security-questionnaire-response` | APO08 Managed Relationships, APO09 Managed Service Agreements, MEA03 Managed Compliance with External Requirements | Give outside parties answers that are truthful and supported by evidence. |
+| `breach-notification-assessment` | DSS02 Managed Service Requests and Incidents, MEA03 Managed Compliance with External Requirements | Tell the right people about an incident before each deadline. |
+| `vulnerability-management-review` | DSS05 Managed Security Services, APO12 Managed Risk | Fix the most dangerous weaknesses first, and report results that are true. |
+| `internal-audit-planning` | MEA04 Managed Assurance, APO12 Managed Risk | Point audit time at the highest risks, and show the board what is not covered. |
+| `control-deficiency-evaluation` | MEA02 Managed System of Internal Control, EDM03 Ensured Risk Optimization | Give a control failure a severity that the facts support. |
+| `regulatory-change-assessment` | MEA03 Managed Compliance with External Requirements, APO01 Managed I&T Management Framework | Turn a new rule into dated work before its deadlines. |
 
 ## COBIT Workflow Themes
 

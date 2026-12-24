@@ -26,6 +26,11 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `business-continuity-review` | ICT readiness for business continuity, backup, redundancy | Show whether a service can be recovered within the time and data loss the business accepts. |
 | `privacy-impact-assessment` | Privacy and protection of personal data | Decide whether a use of personal data can go ahead, and what must change first. |
 | `security-questionnaire-response` | Contractual requirements, communication with external parties | Give outside parties answers that are truthful and supported by evidence. |
+| `breach-notification-assessment` | Contact with authorities, incident response, privacy | Tell the right people about an incident before each deadline. |
+| `vulnerability-management-review` | Management of technical vulnerabilities, asset inventory | Fix the most dangerous weaknesses first, and report results that are true. |
+| `internal-audit-planning` | Internal audit, independent review | Point audit time at the highest risks, and show the board what is not covered. |
+| `control-deficiency-evaluation` | Nonconformity and corrective action | Give a control failure a severity that the facts support. |
+| `regulatory-change-assessment` | Legal, statutory, regulatory, and contractual requirements | Turn a new rule into dated work before its deadlines. |
 
 ## Workflow-Based Mapping
 

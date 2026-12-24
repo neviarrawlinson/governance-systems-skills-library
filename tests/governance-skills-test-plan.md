@@ -29,6 +29,11 @@ This test plan covers the following skills:
 - `business-continuity-review`
 - `privacy-impact-assessment`
 - `security-questionnaire-response`
+- `breach-notification-assessment`
+- `vulnerability-management-review`
+- `internal-audit-planning`
+- `control-deficiency-evaluation`
+- `regulatory-change-assessment`
 - `grc-review-guide`
 
 ## Evaluation Approach

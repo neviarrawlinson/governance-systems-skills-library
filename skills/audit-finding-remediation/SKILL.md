@@ -9,7 +9,7 @@ description: Writes audit findings with condition, criteria, cause, effect, and 
 
 Use this skill to take an audit finding from first draft to supported closure, with a cause that the action plan fixes and evidence that the fix worked.
 
-Use `control-testing-workpaper` to test the control or repeat the test. Use `risk-register-builder` when a finding must become a risk entry. Use `rca-governance-analysis` to review the root cause analysis of an incident.
+Use `control-testing-workpaper` to test the control or repeat the test. Use `risk-register-builder` when a finding must become a risk entry. Use `rca-governance-analysis` to review the root cause analysis of an incident. Use `control-deficiency-evaluation` when the severity must be a SOX classification or a SOC 2 criterion conclusion.
 
 ## Modes
 

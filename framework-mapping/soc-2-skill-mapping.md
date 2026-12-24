@@ -26,6 +26,11 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `business-continuity-review` | Availability, backup, recovery testing, disruption risk | Show whether a service can be recovered within the time and data loss the business accepts. |
 | `privacy-impact-assessment` | Privacy criteria, when in scope | Decide whether a use of personal data can go ahead, and what must change first. |
 | `security-questionnaire-response` | Communication with external parties | Give outside parties answers that are truthful and supported by evidence. |
+| `breach-notification-assessment` | Incident response, communication with external parties, privacy when in scope | Tell the right people about an incident before each deadline. |
+| `vulnerability-management-review` | Vulnerability detection and monitoring | Fix the most dangerous weaknesses first, and report results that are true. |
+| `internal-audit-planning` | Ongoing and separate evaluations of controls | Point audit time at the highest risks, and show the board what is not covered. |
+| `control-deficiency-evaluation` | Evaluating and communicating control deficiencies | Give a control failure a severity that the facts support. |
+| `regulatory-change-assessment` | Assessing changes that could affect internal control | Turn a new rule into dated work before its deadlines. |
 
 ## SOC 2 Evidence Themes
 

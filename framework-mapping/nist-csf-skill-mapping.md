@@ -36,6 +36,9 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `data-classification-retention-review` | Yes | Yes | Yes |  |  |  |
 | `vendor-contract-security-review` | Yes |  |  |  |  |  |
 | `vendor-monitoring-review` | Yes | Yes |  |  |  |  |
+| `security-awareness-training-review` | Yes |  | Yes |  |  |  |
+| `asset-inventory-review` |  | Yes | Yes |  |  |  |
+| `board-risk-reporting` | Yes |  |  |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -382,6 +385,38 @@ Governance value:
 
 Catch changes in a vendor before the renewal or an incident does.
 
+### `security-awareness-training-review`
+
+Primary CSF themes:
+
+- Govern
+- Protect
+
+Governance value:
+
+Show whether training changes what people do, and not only who attended.
+
+### `asset-inventory-review`
+
+Primary CSF themes:
+
+- Identify
+- Protect
+
+Governance value:
+
+Make sure that other controls cover every asset that they should.
+
+### `board-risk-reporting`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Give directors the facts and the choices that only they can decide.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -406,6 +441,9 @@ Catch changes in a vendor before the renewal or an incident does.
 | Classify data or check retention and disposal | `data-classification-retention-review` |
 | Review security terms in a vendor contract | `vendor-contract-security-review` |
 | Review a vendor that is already in use | `vendor-monitoring-review` |
+| Check or plan security awareness training | `security-awareness-training-review` |
+| Check whether an asset inventory is complete | `asset-inventory-review` |
+| Write or check a risk report for the board | `board-risk-reporting` |
 
 ## Usage Note
 

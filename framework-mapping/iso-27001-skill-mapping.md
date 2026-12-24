@@ -36,6 +36,9 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `data-classification-retention-review` | Classification and labeling, protection of records, information deletion | Keep data as long as required, and no longer. |
 | `vendor-contract-security-review` | Supplier agreements, cloud services, contractual requirements | Turn security needs into terms that can be enforced. |
 | `vendor-monitoring-review` | Monitoring, review, and change management of supplier services | Catch changes in a vendor before the renewal or an incident does. |
+| `security-awareness-training-review` | Awareness, education, and training, competence | Show whether training changes what people do, and not only who attended. |
+| `asset-inventory-review` | Inventory of assets, return of assets, secure disposal | Make sure that other controls cover every asset that they should. |
+| `board-risk-reporting` | Leadership, management review | Give directors the facts and the choices that only they can decide. |
 
 ## Workflow-Based Mapping
 

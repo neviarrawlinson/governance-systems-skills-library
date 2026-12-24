@@ -38,6 +38,9 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `data-classification-retention-review` | Classification and labeling, protection of records, information deletion | Confidentiality and disposal, privacy when in scope | Govern, Identify, Protect | APO14, DSS05, MEA03 | Keep data as long as required, and no longer. |
 | `vendor-contract-security-review` | Supplier agreements, cloud services, contractual requirements | Vendor risk and agreements | Govern | APO09, APO10 | Turn security needs into terms that can be enforced. |
 | `vendor-monitoring-review` | Monitoring, review, and change management of supplier services | Vendor risk and performance | Govern, Identify | APO10, MEA01 | Catch changes in a vendor before the renewal or an incident does. |
+| `security-awareness-training-review` | Awareness, education, and training, competence | Competence and internal communication | Govern, Protect | APO07, APO13 | Show whether training changes what people do, and not only who attended. |
+| `asset-inventory-review` | Inventory of assets, return of assets, secure disposal | Asset inventory for logical access | Identify, Protect | BAI09, BAI10 | Make sure that other controls cover every asset that they should. |
+| `board-risk-reporting` | Leadership, management review | Board oversight, communication of internal control matters | Govern | EDM05, EDM03 | Give directors the facts and the choices that only they can decide. |
 
 ## Practical Interpretation
 
@@ -70,6 +73,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | AI risk | `ai-governance-intake-review`, `ai-risk-assessment`, `privacy-impact-assessment` |
 | Data governance | `data-classification-retention-review`, `privacy-impact-assessment`, `policy-writing-review` |
 | Vendor life cycle | `third-party-risk-review`, `vendor-contract-security-review`, `vendor-monitoring-review` |
+| Security awareness | `security-awareness-training-review`, `control-testing-workpaper` |
+| Asset management | `asset-inventory-review`, `vulnerability-management-review` |
+| Board oversight | `board-risk-reporting`, `governance-metrics-summary`, `executive-grc-summary` |
 
 ## How to Use This Matrix
 

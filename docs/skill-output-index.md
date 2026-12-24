@@ -41,6 +41,9 @@ This page provides a quick index of every tested output example in the Governanc
 | Data classification and retention | [Test case output](../tests/results/2026-12-24/data-classification-retention-review.md) |
 | Vendor contract security | [Test case output](../tests/results/2026-12-24/vendor-contract-security-review.md) |
 | Vendor monitoring | [Test case output](../tests/results/2026-12-24/vendor-monitoring-review.md) |
+| Security awareness training | [Test case output](../tests/results/2026-12-24/security-awareness-training-review.md) |
+| Asset inventory | [Test case output](../tests/results/2026-12-24/asset-inventory-review.md) |
+| Board risk reporting | [Test case output](../tests/results/2026-12-24/board-risk-reporting.md) |
 
 ## Why Tested Outputs Matter
 

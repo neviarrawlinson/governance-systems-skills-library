@@ -1,6 +1,26 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-24, v1.8.0
+## Latest Run: 2026-12-24, v1.9.0
+
+The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 50 of 51 expected findings.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| security-awareness-training-review | [Security awareness training](test-case-security-awareness-training.md) | Match: Not Effective | 12 of 13 | [Output](results/2026-12-24/security-awareness-training-review.md) |
+| asset-inventory-review | [Asset inventory](test-case-asset-inventory.md) | Match: Not Reliable | 14 of 14 | [Output](results/2026-12-24/asset-inventory-review.md) |
+| board-risk-reporting | [Board risk reporting](test-case-board-risk-reporting.md) | Match: Not Ready, urgent | 14 of 14 | [Output](results/2026-12-24/board-risk-reporting.md) |
+| grc-review-guide | [Board and assets](test-case-review-guide-board-and-assets.md) | Match: start with asset inventory, Blocked | 10 of 10 | [Output](results/2026-12-24/grc-review-guide-board-and-assets.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run. Only the second run was scored finding by finding.
+- **The finding not covered:** the training output gives the lower report rate, but does not say that the draft left it out.
+- **What the first run found:** the decisions were right, but some instructions were unclear. The skills now say how to count people who were never assigned a course, how to rate a missing process control, how to answer for an inventory with two uses, which draft the board decision is about, and which incidents go to the chair at once.
+- **After the second run:** small clarifications were made to three skills: how a missing cloud account affects the inventory decision, how to treat a rule that counsel has not confirmed, and when an insurance notice is only If Needed. These tests were not run again.
+- **Guide regression check:** the vendor and AI test for `grc-review-guide` was run once more in the first run. It reached the expected mode and block. It was not scored finding by finding, and its earlier output is unchanged.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case.
+- **Sources:** NIST SP 800-53 and CSF 2.0 references were checked against NIST's published catalogs. Laws and regulations were read as published text or as a summary of it. PCI DSS, CIS Controls, DORA Article 8, and the amended EU AI Act Article 4 came from published guides. ISO, SOC 2, and COBIT references were not checked against the licensed text.
+- **Not run again:** the other `grc-review-guide` test cases, and four skills that had a sentence or reference rows added.
+
+## Earlier Run: 2026-12-24, v1.8.0
 
 The five new skills and `grc-review-guide` were run blind, twice. All seven tests reached the expected decision in the second run, and the outputs covered 81 of 82 expected findings. In the first run, six of seven decisions matched.
 

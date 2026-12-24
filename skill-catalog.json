@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -182,6 +182,24 @@
       "category": "Third-Party Risk",
       "maturity": "Advanced",
       "description": "Reviews vendors that are already approved and in use, by comparing what was approved with what happens today, checking SOC report coverage and exceptions, bridge letters, incidents, service levels, open conditions, subcontractor changes, access, and renewal dates. Use when a periodic or annual vendor review or a renewal decision is due, a new SOC 2 report or a vendor incident arrives, the way a vendor is used has changed, or someone asks whether a vendor monitoring program covers the right vendors."
+    },
+    {
+      "name": "security-awareness-training-review",
+      "category": "Security Awareness",
+      "maturity": "Advanced",
+      "description": "Reviews and plans security awareness and role-based training by checking who should be trained against who was, recalculating completion, testing whether phishing results can be compared, linking content to real incidents and high-risk roles, and separating attendance from changed behavior. Use when reporting training completion or phishing simulation results, when an auditor or regulator asks for training evidence, when planning next year's program, or when someone claims that training is working."
+    },
+    {
+      "name": "asset-inventory-review",
+      "category": "Asset Management",
+      "maturity": "Advanced",
+      "description": "Reviews and designs inventories of hardware, software, cloud accounts, SaaS, and data by comparing the list with independent sources in both directions, removing duplicates, checking owners, criticality, support dates, and disposals, and deciding whether other controls can rely on it. Use when someone claims that a CMDB or asset inventory is complete, when patching, scanning, or audit scope is taken from it, when a regulator, PCI DSS, or ISO 27001 asks for one, or when unknown or unsupported assets are found."
+    },
+    {
+      "name": "board-risk-reporting",
+      "category": "Executive Reporting",
+      "maturity": "Advanced",
+      "description": "Drafts and checks cyber, technology, and compliance risk reports for a board or board committee by tracing every figure to its source, comparing risks with the board's appetite, testing trends, following up earlier promises, and stating the decision that directors must make. Use when preparing or reviewing a board paper, audit or risk committee deck, or CISO annual report, when someone wants to mark a risk green or leave out bad news, or when a regulator expects written reports to the board."
     }
   ]
 }

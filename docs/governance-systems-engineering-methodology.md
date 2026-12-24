@@ -123,6 +123,9 @@ Each skill in this repository maps to a real governance workflow:
 | Data classification, retention, and disposal | `data-classification-retention-review` |
 | Vendor contract security review | `vendor-contract-security-review` |
 | Ongoing vendor monitoring | `vendor-monitoring-review` |
+| Security awareness training review | `security-awareness-training-review` |
+| Asset inventory review | `asset-inventory-review` |
+| Board risk reporting | `board-risk-reporting` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

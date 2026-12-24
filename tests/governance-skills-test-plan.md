@@ -39,6 +39,9 @@ This test plan covers the following skills:
 - `data-classification-retention-review`
 - `vendor-contract-security-review`
 - `vendor-monitoring-review`
+- `security-awareness-training-review`
+- `asset-inventory-review`
+- `board-risk-reporting`
 - `grc-review-guide`
 
 ## Evaluation Approach

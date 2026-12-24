@@ -9,6 +9,8 @@ description: Turns operational governance data into leadership-ready metrics, tr
 
 Use this skill to convert raw governance data into a concise executive-ready summary that supports decisions, accountability, and process improvement.
 
+Use `board-risk-reporting` to present measures to a board, and `security-awareness-training-review` to check training and phishing figures.
+
 ## Review Criteria
 
 ### Metric Context

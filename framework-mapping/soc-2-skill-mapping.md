@@ -36,6 +36,9 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `data-classification-retention-review` | Confidentiality and disposal, privacy when in scope | Keep data as long as required, and no longer. |
 | `vendor-contract-security-review` | Vendor risk and agreements | Turn security needs into terms that can be enforced. |
 | `vendor-monitoring-review` | Vendor risk and performance | Catch changes in a vendor before the renewal or an incident does. |
+| `security-awareness-training-review` | Competence and internal communication | Show whether training changes what people do, and not only who attended. |
+| `asset-inventory-review` | Asset inventory for logical access | Make sure that other controls cover every asset that they should. |
+| `board-risk-reporting` | Board oversight, communication of internal control matters | Give directors the facts and the choices that only they can decide. |
 
 ## SOC 2 Evidence Themes
 

@@ -22,8 +22,8 @@ Skills use different words for a decision. Use this table to decide what happens
 
 | Effect | Decisions that have it |
 |---|---|
-| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven, No Notice on Current Facts, Controlled, Report, No Action, Control Deficiency, Criterion Met, Continue, Dispose |
-| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven, Prepare Notices, Partly Controlled, Report with Corrections, Plan, Monitor, Treat by Date, Continue with Actions, Dispose in Part |
+| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven, No Notice on Current Facts, Controlled, Report, No Action, Control Deficiency, Criterion Met, Continue, Dispose, Ready to Present |
+| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven, Prepare Notices, Partly Controlled, Report with Corrections, Plan, Monitor, Treat by Date, Continue with Actions, Dispose in Part, Improve |
 | Act now, with a deadline | Notify Now, Act Now |
 | Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine, Unproven, Cannot Conclude, Criterion at Risk, Treat Before Go-Live, Do Not Dispose, Restrict |
 | Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close, Falls Short, Not Controlled, Do Not Report, Redesign, Exit |
@@ -51,6 +51,9 @@ If a skill returns both a status and a decision, follow the decision. For exampl
 - A signed contract does not show that the vendor does what it says.
 - A clean SOC opinion does not mean that there were no exceptions.
 - A retention period that has ended does not permit deletion while a legal hold applies.
+- A complete training record does not show that people behave differently.
+- A reliable asset inventory does not mean that the assets are secure.
+- A board paper that was presented does not mean that the board accepted a risk. The minutes must say so.
 - A completed backup does not prove that the service can be recovered.
 - A vendor approval does not replace a privacy assessment, and a privacy assessment does not approve the vendor.
 - An answer sent to a customer does not prove the control. It is a claim that needs evidence.

@@ -36,6 +36,9 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `data-classification-retention-review` | APO14 Managed Data, DSS05 Managed Security Services, MEA03 Managed Compliance with External Requirements | Keep data as long as required, and no longer. |
 | `vendor-contract-security-review` | APO09 Managed Service Agreements, APO10 Managed Vendors | Turn security needs into terms that can be enforced. |
 | `vendor-monitoring-review` | APO10 Managed Vendors, MEA01 Managed Performance and Conformance Monitoring | Catch changes in a vendor before the renewal or an incident does. |
+| `security-awareness-training-review` | APO07 Managed Human Resources, APO13 Managed Security | Show whether training changes what people do, and not only who attended. |
+| `asset-inventory-review` | BAI09 Managed Assets, BAI10 Managed Configuration | Make sure that other controls cover every asset that they should. |
+| `board-risk-reporting` | EDM05 Ensured Stakeholder Engagement, EDM03 Ensured Risk Optimization | Give directors the facts and the choices that only they can decide. |
 
 ## COBIT Workflow Themes
 

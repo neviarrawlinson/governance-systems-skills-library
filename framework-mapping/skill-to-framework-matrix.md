@@ -33,6 +33,11 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `internal-audit-planning` | Internal audit, independent review | Ongoing and separate evaluations of controls | Govern, Identify | MEA04, APO12 | Point audit time at the highest risks, and show the board what is not covered. |
 | `control-deficiency-evaluation` | Nonconformity and corrective action | Evaluating and communicating control deficiencies | Govern, Identify | MEA02, EDM03 | Give a control failure a severity that the facts support. |
 | `regulatory-change-assessment` | Legal, statutory, regulatory, and contractual requirements | Assessing changes that could affect internal control | Govern | MEA03, APO01 | Turn a new rule into dated work before its deadlines. |
+| `risk-assessment` | Risk assessment and treatment | Identifying and analyzing risks | Govern, Identify | APO12, EDM03 | Show which risks are above appetite before a system goes live. |
+| `ai-risk-assessment` | Risk assessment, secure development, supplier relationships | Identifying and analyzing risks, monitoring | Govern, Identify, Detect | APO12, EDM03, MEA03 | Base an AI decision on evidence of performance and on oversight that works. |
+| `data-classification-retention-review` | Classification and labeling, protection of records, information deletion | Confidentiality and disposal, privacy when in scope | Govern, Identify, Protect | APO14, DSS05, MEA03 | Keep data as long as required, and no longer. |
+| `vendor-contract-security-review` | Supplier agreements, cloud services, contractual requirements | Vendor risk and agreements | Govern | APO09, APO10 | Turn security needs into terms that can be enforced. |
+| `vendor-monitoring-review` | Monitoring, review, and change management of supplier services | Vendor risk and performance | Govern, Identify | APO10, MEA01 | Catch changes in a vendor before the renewal or an incident does. |
 
 ## Practical Interpretation
 
@@ -61,6 +66,10 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Vulnerability management | `vulnerability-management-review`, `policy-exception-review`, `control-testing-workpaper` |
 | Internal audit | `internal-audit-planning`, `control-testing-workpaper`, `control-deficiency-evaluation`, `audit-finding-remediation` |
 | Regulatory change | `regulatory-change-assessment`, `policy-writing-review`, `control-framework-mapping` |
+| Risk assessment | `risk-assessment`, `risk-register-builder` |
+| AI risk | `ai-governance-intake-review`, `ai-risk-assessment`, `privacy-impact-assessment` |
+| Data governance | `data-classification-retention-review`, `privacy-impact-assessment`, `policy-writing-review` |
+| Vendor life cycle | `third-party-risk-review`, `vendor-contract-security-review`, `vendor-monitoring-review` |
 
 ## How to Use This Matrix
 

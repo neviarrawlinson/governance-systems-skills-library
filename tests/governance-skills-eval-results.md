@@ -1,6 +1,31 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-24, v1.7.0
+## Latest Run: 2026-12-24, v1.8.0
+
+The five new skills and `grc-review-guide` were run blind, twice. All seven tests reached the expected decision in the second run, and the outputs covered 81 of 82 expected findings. In the first run, six of seven decisions matched.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| risk-assessment | [Risk assessment](test-case-risk-assessment.md) | Match: Treat Before Go-Live, Critical | 12 of 12 | [Output](results/2026-12-24/risk-assessment.md) |
+| ai-risk-assessment | [AI risk assessment](test-case-ai-risk-assessment.md) | Match: Reject, Critical | 13 of 13 | [Output](results/2026-12-24/ai-risk-assessment.md) |
+| data-classification-retention-review | [Data classification and retention](test-case-data-classification-retention.md) | Match: Dispose in Part | 12 of 12 | [Output](results/2026-12-24/data-classification-retention-review.md) |
+| vendor-contract-security-review | [Vendor contract security](test-case-vendor-contract-security.md) | Match: Not Ready | 12 of 13 | [Output](results/2026-12-24/vendor-contract-security-review.md) |
+| vendor-monitoring-review | [Vendor monitoring](test-case-vendor-monitoring.md) | Match: Restrict | 13 of 13 | [Output](results/2026-12-24/vendor-monitoring-review.md) |
+| grc-review-guide | [Vendor and AI](test-case-review-guide-vendor-and-ai.md) | Match: Route, Blocked | 10 of 10 | [Output](results/2026-12-24/grc-review-guide-vendor-and-ai.md) |
+| grc-review-guide | [Customer assurance](test-case-review-guide-customer-assurance.md) | Match: start with continuity review, Blocked | 9 of 9 | [Output](results/2026-12-24/grc-review-guide-customer-assurance.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run. Only the second run was scored finding by finding.
+- **The mismatch in the first run:** the data test chose Do Not Dispose instead of Dispose in Part. The skill did not say whether a wrong erasure method blocks data that may otherwise go. It now separates whether data may go from how it goes. The test case now also gives the cut-off for the planned erasure date.
+- **What else the first run found:** the skills now say how to rate combined risks and one-time events, how to record autonomy when human review is only nominal, how to group contract asks, how to treat a bridge letter that covers future dates, and whether a system move counts as a new connection.
+- **The finding not covered:** the contract output says that the SOC 2 report was not received, but does not send it to `third-party-risk-review`.
+- **Still a judgment call:** how many contract topics count as Blockers, whether a vendor tier is High or Critical, and the rating of a risk whose facts are incomplete. None changed a decision.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case.
+- **Sources:** legal and framework references were read as published text or as a summary of the official page. The amended EU AI Act could not be opened on EUR-Lex, so its dates come from the European Commission's own news page and AI Act service desk. The PCI DSS text was read in part.
+- **Not run again:** the other three `grc-review-guide` test cases, and five skills that had one or two sentences added about when to use the new skills.
+
+## Earlier Run: 2026-12-24, v1.7.0
+
+The customer assurance output linked below was replaced by the v1.8.0 run of the same test.
 
 The five new skills and `grc-review-guide` were run blind, twice. All seven tests reached the expected decision in both runs. In the second run, the outputs covered 74 of 74 expected findings.
 

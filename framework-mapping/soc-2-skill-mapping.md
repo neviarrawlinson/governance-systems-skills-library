@@ -31,6 +31,11 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `internal-audit-planning` | Ongoing and separate evaluations of controls | Point audit time at the highest risks, and show the board what is not covered. |
 | `control-deficiency-evaluation` | Evaluating and communicating control deficiencies | Give a control failure a severity that the facts support. |
 | `regulatory-change-assessment` | Assessing changes that could affect internal control | Turn a new rule into dated work before its deadlines. |
+| `risk-assessment` | Identifying and analyzing risks | Show which risks are above appetite before a system goes live. |
+| `ai-risk-assessment` | Identifying and analyzing risks, monitoring | Base an AI decision on evidence of performance and on oversight that works. |
+| `data-classification-retention-review` | Confidentiality and disposal, privacy when in scope | Keep data as long as required, and no longer. |
+| `vendor-contract-security-review` | Vendor risk and agreements | Turn security needs into terms that can be enforced. |
+| `vendor-monitoring-review` | Vendor risk and performance | Catch changes in a vendor before the renewal or an incident does. |
 
 ## SOC 2 Evidence Themes
 

@@ -31,6 +31,11 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `internal-audit-planning` | Internal audit, independent review | Point audit time at the highest risks, and show the board what is not covered. |
 | `control-deficiency-evaluation` | Nonconformity and corrective action | Give a control failure a severity that the facts support. |
 | `regulatory-change-assessment` | Legal, statutory, regulatory, and contractual requirements | Turn a new rule into dated work before its deadlines. |
+| `risk-assessment` | Risk assessment and treatment | Show which risks are above appetite before a system goes live. |
+| `ai-risk-assessment` | Risk assessment, secure development, supplier relationships | Base an AI decision on evidence of performance and on oversight that works. |
+| `data-classification-retention-review` | Classification and labeling, protection of records, information deletion | Keep data as long as required, and no longer. |
+| `vendor-contract-security-review` | Supplier agreements, cloud services, contractual requirements | Turn security needs into terms that can be enforced. |
+| `vendor-monitoring-review` | Monitoring, review, and change management of supplier services | Catch changes in a vendor before the renewal or an incident does. |
 
 ## Workflow-Based Mapping
 

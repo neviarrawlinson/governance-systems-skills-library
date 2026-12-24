@@ -21,7 +21,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 ## Review Criteria
 
 ### What Was Provided
-- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, or a set of metrics?
+- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, a contract, an approved vendor due for review, old data to delete, a planned system or project, or a set of metrics?
 - Which decision does the user need, by when, and for whom?
 - Has the event already happened? A deployed change no longer needs CAB readiness.
 
@@ -49,6 +49,10 @@ If the user asks for the reviews as well as the path, return this output first. 
 5. Report to leadership last, from the findings record. A summary cannot describe an item as closed or approved when the record says otherwise. The same applies to answers sent to a customer or an insurer. If those have a fixed deadline, start them in parallel, and hold only the answers that depend on an unfinished review.
 6. If an incident may have exposed data or disrupted a regulated service, start `breach-notification-assessment` at once. Its clocks may already be running. Do not make it wait for the RCA. For an outage with no exposed data and no regulated service, list it as If Needed, and ask whether a contract requires notice.
 7. A failed control goes to `control-deficiency-evaluation` when SOX or a SOC 2 report is involved. If the control has not been tested to a conclusion, `control-testing-workpaper` comes first. Do not name a severity here.
+8. Choose the vendor review by stage. A new vendor goes to `third-party-risk-review`. A draft contract goes to `vendor-contract-security-review`, in parallel, and the signature waits for both. It also waits for a privacy or AI review of the same purchase. An approved vendor goes to `vendor-monitoring-review`. If its use has grown beyond the approval, list `third-party-risk-review` after that as If Needed.
+9. An AI request starts with `ai-governance-intake-review`. The intake runs in parallel with the vendor review when its form is complete. Otherwise it waits for the missing facts. Add `ai-risk-assessment` after it when the output affects people, money, safety, or rights, or when the system can act on its own.
+10. "What could go wrong?" about a whole system or project goes to `risk-assessment`. One known issue goes to `risk-register-builder`. An existing register entry on the same system is an input to the assessment. If it is overdue, update it in parallel.
+11. An action that cannot be undone, such as erasing data or signing a contract, waits for its review. Other work on the same project can start before then. Name the action under Blocks and Conflicts, and give the date it was planned for.
 
 ## Carry-Forward Rules
 
@@ -63,12 +67,14 @@ If the user asks for the reviews as well as the path, return this output first. 
 
 Before any vendor, platform, integration, AI, or privacy review of a new connection, look for open findings on the systems it would connect to.
 
-- **Blocked:** A production system in the request has an unresolved finding or risk with High or Critical residual risk. The intake review may proceed In Parallel, but its recommendation cannot be better than Hold. The same limit applies to a privacy assessment of that connection. If both Blocked and Cannot Determine apply, use Blocked.
+- **Blocked:** A production system in the request has an unresolved finding or risk with High or Critical residual risk. The intake review may proceed In Parallel, but its recommendation cannot be better than Hold. The same limit applies to a privacy assessment or an AI risk assessment of that connection. A contract may be reviewed and negotiated, but not signed. If both Blocked and Cannot Determine apply, use Blocked.
 - **Clear:** No such finding exists in the records provided, and the systems are named.
 - **Cannot Determine:** The systems, the residual rating, or the finding status is missing. Treat this as Blocked until it is supplied.
 - **Not Applicable:** The request involves no new connection.
 
 A finding's severity is not its residual risk. If only a severity is recorded, write "Not rated" and give the severity in brackets.
+
+A move or upgrade of the affected system is not a new connection. Send the open risk to its assessment.
 
 State whether the new connection would add to the open weakness, such as another service account on a system where service accounts have no owners.
 

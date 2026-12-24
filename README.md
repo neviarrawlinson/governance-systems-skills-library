@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-25-teal)
+![Skills](https://img.shields.io/badge/skills-30-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -122,6 +122,11 @@ This is not a generic framework reference library. This project is workflow-cent
 - Planning internal audits around risk
 - Rating how serious a control failure is
 - Turning a new rule into dated actions
+- Rating the risks of a system or project before go-live
+- Testing whether an AI system or agent is safe enough to use
+- Classifying data and deciding when it can be destroyed
+- Checking the security terms in vendor contracts
+- Reviewing vendors after they are approved
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -164,9 +169,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.7.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.8.0)
 
-Current release: **v1.7.0 - Incident, Audit, and Regulatory Skills**
+Current release: **v1.8.0 - Risk, Data, and Vendor Skills**
 
 ## Getting Started
 
@@ -232,6 +237,11 @@ Current plugin-supported skill areas include:
 - Internal audit planning and scoping
 - Control deficiency evaluation
 - Regulatory change impact assessment
+- System and project risk assessment
+- AI risk and impact assessment
+- Data classification, retention, and disposal
+- Vendor contract security review
+- Ongoing vendor monitoring
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -306,10 +316,16 @@ Included test cases:
 - [Internal audit planning Test Case](tests/test-case-internal-audit-planning.md)
 - [Control deficiency evaluation Test Case](tests/test-case-control-deficiency.md)
 - [Regulatory change Test Case](tests/test-case-regulatory-change.md)
+- [Risk assessment Test Case](tests/test-case-risk-assessment.md)
+- [AI risk assessment Test Case](tests/test-case-ai-risk-assessment.md)
+- [Data classification and retention Test Case](tests/test-case-data-classification-retention.md)
+- [Vendor contract security Test Case](tests/test-case-vendor-contract-security.md)
+- [Vendor monitoring Test Case](tests/test-case-vendor-monitoring.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
 - [GRC Review Guide Incident Obligations Test Case](tests/test-case-review-guide-incident-obligations.md)
+- [GRC Review Guide Vendor and AI Test Case](tests/test-case-review-guide-vendor-and-ai.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -339,8 +355,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **25 Claude-compatible GRC skills** organized as reusable skill folders
-- **25 tested output examples** using realistic governance scenarios
+- **30 Claude-compatible GRC skills** organized as reusable skill folders
+- **30 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -379,6 +395,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `internal-audit-planning` | Internal Audit | Builds and reviews risk-based audit plans and scopes single audits, checking coverage, independence, hours, reliance, and board approval. |
 | `control-deficiency-evaluation` | Control Assurance | Evaluates how serious a control failure is, including SOX severity levels, IT general controls, combined deficiencies, and SOC 2 criteria. |
 | `regulatory-change-assessment` | Regulatory Compliance | Confirms the status, applicability, dates, and duties of a new or changed rule, compares them with current controls, and builds a dated plan. |
+| `risk-assessment` | Risk Governance | Rates the risks of a whole system, process, or project from evidence, compares them with risk appetite, and says what must be treated before go-live. |
+| `ai-risk-assessment` | AI Governance | Assesses one AI system or agent in depth with NIST AI RMF and ISO/IEC 42001, testing accuracy claims, results by group, human oversight, and permissions. |
+| `data-classification-retention-review` | Data Governance | Sets the sensitivity level of data, ties each retention period to a source and start event, and decides whether data can be destroyed now. |
+| `vendor-contract-security-review` | Third-Party Risk | Checks security, privacy, breach notice, audit, liability, and exit terms in a vendor contract, finds conflicts, and proposes wording. |
+| `vendor-monitoring-review` | Third-Party Risk | Reviews approved vendors by comparing approved use with current use, testing assurance evidence, incidents, and service levels, and protecting renewal dates. |
 
 ## Potential Use Cases
 
@@ -409,6 +430,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Planning next year's audits, or scoping one audit | `internal-audit-planning` |
 | Deciding whether a control failure is a material weakness | `control-deficiency-evaluation` |
 | Finding out what a new law or rule means for you | `regulatory-change-assessment` |
+| Deciding what could go wrong with a system or project before go-live | `risk-assessment` |
+| Deciding whether an AI system or agent is safe enough for its use | `ai-risk-assessment` |
+| Labeling data, or deciding whether old records can be deleted | `data-classification-retention-review` |
+| Checking whether a vendor contract protects you before signature | `vendor-contract-security-review` |
+| Deciding whether an approved vendor should continue or renew | `vendor-monitoring-review` |
 
 ## Tested Skill Output
 
@@ -439,6 +465,11 @@ The library includes tested output examples using realistic governance scenarios
 - [Internal audit planning Tested Output](tests/results/2026-12-24/internal-audit-planning.md)
 - [Control deficiency evaluation Tested Output](tests/results/2026-12-24/control-deficiency-evaluation.md)
 - [Regulatory change Tested Output](tests/results/2026-12-24/regulatory-change-assessment.md)
+- [Risk assessment Tested Output](tests/results/2026-12-24/risk-assessment.md)
+- [AI risk assessment Tested Output](tests/results/2026-12-24/ai-risk-assessment.md)
+- [Data classification and retention Tested Output](tests/results/2026-12-24/data-classification-retention-review.md)
+- [Vendor contract security Tested Output](tests/results/2026-12-24/vendor-contract-security-review.md)
+- [Vendor monitoring Tested Output](tests/results/2026-12-24/vendor-monitoring-review.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -612,7 +643,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 25 skills
+- Tested skill output examples for all 30 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

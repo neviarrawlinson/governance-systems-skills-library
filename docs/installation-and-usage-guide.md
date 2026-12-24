@@ -61,6 +61,11 @@ Use the skill that best matches the workflow you are trying to complete.
 | Plan or scope an internal audit | `internal-audit-planning` |
 | Rate how serious a control failure is | `control-deficiency-evaluation` |
 | Assess a new law, rule, or standard | `regulatory-change-assessment` |
+| Assess the risks of a system or project | `risk-assessment` |
+| Assess an AI system or agent in depth | `ai-risk-assessment` |
+| Classify data or check retention and disposal | `data-classification-retention-review` |
+| Review security terms in a vendor contract | `vendor-contract-security-review` |
+| Review a vendor that is already in use | `vendor-monitoring-review` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

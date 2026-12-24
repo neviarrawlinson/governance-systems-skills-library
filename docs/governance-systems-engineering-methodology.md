@@ -118,6 +118,11 @@ Each skill in this repository maps to a real governance workflow:
 | Internal audit planning and scoping | `internal-audit-planning` |
 | Control deficiency evaluation | `control-deficiency-evaluation` |
 | Regulatory change impact assessment | `regulatory-change-assessment` |
+| System and project risk assessment | `risk-assessment` |
+| AI risk and impact assessment | `ai-risk-assessment` |
+| Data classification, retention, and disposal | `data-classification-retention-review` |
+| Vendor contract security review | `vendor-contract-security-review` |
+| Ongoing vendor monitoring | `vendor-monitoring-review` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

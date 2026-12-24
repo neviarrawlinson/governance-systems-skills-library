@@ -36,6 +36,11 @@ This page provides a quick index of every tested output example in the Governanc
 | Internal audit planning | [Test case output](../tests/results/2026-12-24/internal-audit-planning.md) |
 | Control deficiency evaluation | [Test case output](../tests/results/2026-12-24/control-deficiency-evaluation.md) |
 | Regulatory change | [Test case output](../tests/results/2026-12-24/regulatory-change-assessment.md) |
+| Risk assessment | [Test case output](../tests/results/2026-12-24/risk-assessment.md) |
+| AI risk assessment | [Test case output](../tests/results/2026-12-24/ai-risk-assessment.md) |
+| Data classification and retention | [Test case output](../tests/results/2026-12-24/data-classification-retention-review.md) |
+| Vendor contract security | [Test case output](../tests/results/2026-12-24/vendor-contract-security-review.md) |
+| Vendor monitoring | [Test case output](../tests/results/2026-12-24/vendor-monitoring-review.md) |
 
 ## Why Tested Outputs Matter
 

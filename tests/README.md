@@ -45,10 +45,16 @@ The evaluation framework checks whether skill outputs:
 - [Internal audit planning Test Case](test-case-internal-audit-planning.md)
 - [Control deficiency evaluation Test Case](test-case-control-deficiency.md)
 - [Regulatory change Test Case](test-case-regulatory-change.md)
+- [Risk assessment Test Case](test-case-risk-assessment.md)
+- [AI risk assessment Test Case](test-case-ai-risk-assessment.md)
+- [Data classification and retention Test Case](test-case-data-classification-retention.md)
+- [Vendor contract security Test Case](test-case-vendor-contract-security.md)
+- [Vendor monitoring Test Case](test-case-vendor-monitoring.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
 - [GRC Review Guide Incident Obligations Test Case](test-case-review-guide-incident-obligations.md)
+- [GRC Review Guide Vendor and AI Test Case](test-case-review-guide-vendor-and-ai.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

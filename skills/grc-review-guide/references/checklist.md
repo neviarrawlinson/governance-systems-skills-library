@@ -9,6 +9,9 @@
 - [ ] Fixed external deadlines run in parallel.
 - [ ] Personal data in a vendor, AI, or change request has a privacy assessment in the path, or a reason why not.
 - [ ] An incident that may have exposed data has a notification assessment that starts now.
+- [ ] A new vendor, a contract, and an approved vendor each went to the right vendor review.
+- [ ] A high-impact AI use has an AI risk assessment after intake.
+- [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 
 ## Findings

@@ -31,6 +31,11 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `internal-audit-planning` | MEA04 Managed Assurance, APO12 Managed Risk | Point audit time at the highest risks, and show the board what is not covered. |
 | `control-deficiency-evaluation` | MEA02 Managed System of Internal Control, EDM03 Ensured Risk Optimization | Give a control failure a severity that the facts support. |
 | `regulatory-change-assessment` | MEA03 Managed Compliance with External Requirements, APO01 Managed I&T Management Framework | Turn a new rule into dated work before its deadlines. |
+| `risk-assessment` | APO12 Managed Risk, EDM03 Ensured Risk Optimization | Show which risks are above appetite before a system goes live. |
+| `ai-risk-assessment` | APO12 Managed Risk, EDM03 Ensured Risk Optimization, MEA03 Managed Compliance with External Requirements | Base an AI decision on evidence of performance and on oversight that works. |
+| `data-classification-retention-review` | APO14 Managed Data, DSS05 Managed Security Services, MEA03 Managed Compliance with External Requirements | Keep data as long as required, and no longer. |
+| `vendor-contract-security-review` | APO09 Managed Service Agreements, APO10 Managed Vendors | Turn security needs into terms that can be enforced. |
+| `vendor-monitoring-review` | APO10 Managed Vendors, MEA01 Managed Performance and Conformance Monitoring | Catch changes in a vendor before the renewal or an incident does. |
 
 ## COBIT Workflow Themes
 

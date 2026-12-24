@@ -41,6 +41,11 @@ vulnerability-management-review/
 internal-audit-planning/
 control-deficiency-evaluation/
 regulatory-change-assessment/
+risk-assessment/
+ai-risk-assessment/
+data-classification-retention-review/
+vendor-contract-security-review/
+vendor-monitoring-review/
 grc-review-guide/
 ```
 

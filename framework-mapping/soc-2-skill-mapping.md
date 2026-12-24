@@ -23,6 +23,9 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `user-access-review` | Logical access, least privilege, segregation of duties | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | Policies and procedures | Write policies that people can follow and auditors can test. |
 | `grc-review-guide` | Risk assessment, communication of control deficiencies | Choose the right review, and keep open findings visible from one review to the next. |
+| `business-continuity-review` | Availability, backup, recovery testing, disruption risk | Show whether a service can be recovered within the time and data loss the business accepts. |
+| `privacy-impact-assessment` | Privacy criteria, when in scope | Decide whether a use of personal data can go ahead, and what must change first. |
+| `security-questionnaire-response` | Communication with external parties | Give outside parties answers that are truthful and supported by evidence. |
 
 ## SOC 2 Evidence Themes
 

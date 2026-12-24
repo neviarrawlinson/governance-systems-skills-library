@@ -9,6 +9,8 @@ description: Reviews proposed AI tools, models, automations, copilots, data uses
 
 Use this skill to evaluate whether an AI use case is ready for governance review and whether the proposed use introduces data, compliance, security, operational, reputational, or human oversight risk.
 
+Use `privacy-impact-assessment` as well when the use case involves personal data, because this skill does not replace a privacy assessment.
+
 ## Review Criteria
 
 ### Use Case and Ownership

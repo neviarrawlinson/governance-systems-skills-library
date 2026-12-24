@@ -110,6 +110,9 @@ Each skill in this repository maps to a real governance workflow:
 | Audit finding and remediation tracking | `audit-finding-remediation` |
 | User access review and segregation of duties | `user-access-review` |
 | Policy writing and review | `policy-writing-review` |
+| Business continuity and disaster recovery review | `business-continuity-review` |
+| Privacy impact assessment | `privacy-impact-assessment` |
+| Security questionnaire response | `security-questionnaire-response` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

@@ -17,6 +17,9 @@
 | A request to depart from a policy for a time | `policy-exception-review` |
 | A policy, standard, or procedure to write or compare | `policy-writing-review` |
 | Controls to match to a framework | `control-framework-mapping` |
+| A continuity or recovery plan, a BIA, or a recovery test | `business-continuity-review` |
+| A new or changed use of personal data, or a PIA or DPIA to check | `privacy-impact-assessment` |
+| A questionnaire that a customer, partner, or insurer sent to you | `security-questionnaire-response` |
 | A vendor, SaaS tool, or integration | `third-party-risk-review` |
 | An AI tool, model, or AI-assisted workflow | `ai-governance-intake-review` |
 | Counts and trends for a period | `governance-metrics-summary` |
@@ -34,6 +37,10 @@
 | May we break the rule for now? | `policy-exception-review` | `policy-writing-review`, which changes the rule |
 | May this person keep conflicting access? | `policy-exception-review` | `user-access-review`, which finds the conflict |
 | Is a third-party AI tool acceptable? | `third-party-risk-review`, then `ai-governance-intake-review` | Either one alone |
+| Is personal data used fairly, and what could harm people? | `privacy-impact-assessment` | `third-party-risk-review`, which judges the vendor, or `ai-governance-intake-review`, which judges the AI use |
+| What do we answer to a customer's questionnaire? | `security-questionnaire-response` | `third-party-risk-review`, which judges answers from your vendors |
+| Can the service be recovered? | `business-continuity-review` | `rca-governance-analysis`, which explains an outage that happened |
+| Did the backup control operate all year? | `control-testing-workpaper` | `business-continuity-review`, which asks whether recovery would work |
 | How is the program doing? | `governance-metrics-summary` | `executive-grc-summary`, which explains named issues |
 
 ## Default Sequence
@@ -47,17 +54,20 @@ Use this order when several reviews apply and the material does not suggest anot
 | 3 | `change-governance-review` | A change request | Plan, approval, and evidence gaps |
 | 4 | `cab-readiness-check` | A change that awaits a CAB decision | Decision and conditions |
 | 5 | `rca-governance-analysis` | An incident | Cause, detection gap, and corrective actions |
-| 6 | `user-access-review` | A review period, a leaver, or a duty conflict | Access to remove, and review reliability |
-| 7 | `audit-evidence-request` | An auditor's request | Evidence list, owners, and due date |
-| 8 | `risk-register-builder` | A gap that leaves an exposure | Risk ID, ratings, owner, and due date |
-| 9 | `executive-grc-summary` | A leadership decision or update | Decisions made and actions assigned |
-| 10 | `policy-exception-review` | A rule that cannot be met for now | Conditions, controls, and end date |
-| 11 | `third-party-risk-review` | A new or renewed vendor, or an integration | Vendor gaps and residual risk |
-| 12 | `control-evidence-quality-check` | Evidence that is ready to send | Evidence gaps and submission status |
-| 13 | `control-testing-workpaper` | A control that needs a conclusion | Exceptions and conclusion |
-| 14 | `audit-finding-remediation` | A failed control or an issued finding | Finding, action plan, and closure status |
-| 15 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
-| 16 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
+| 6 | `business-continuity-review` | A recovery plan or test, or an outage that recovery did not handle | Recovery rating, and gaps against the targets |
+| 7 | `user-access-review` | A review period, a leaver, or a duty conflict | Access to remove, and review reliability |
+| 8 | `audit-evidence-request` | An auditor's request | Evidence list, owners, and due date |
+| 9 | `risk-register-builder` | A gap that leaves an exposure | Risk ID, ratings, owner, and due date |
+| 10 | `executive-grc-summary` | A leadership decision or update | Decisions made and actions assigned |
+| 11 | `policy-exception-review` | A rule that cannot be met for now | Conditions, controls, and end date |
+| 12 | `privacy-impact-assessment` | Personal data collected, reused, or shared in a new way | Required changes, and residual risk to people |
+| 13 | `third-party-risk-review` | A new or renewed vendor, or an integration | Vendor gaps and residual risk |
+| 14 | `control-evidence-quality-check` | Evidence that is ready to send | Evidence gaps and submission status |
+| 15 | `control-testing-workpaper` | A control that needs a conclusion | Exceptions and conclusion |
+| 16 | `audit-finding-remediation` | A failed control or an issued finding | Finding, action plan, and closure status |
+| 17 | `security-questionnaire-response` | A questionnaire from outside | Answers that are safe to send, and internal gaps |
+| 18 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
+| 19 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
 
 ## Loops Back
 
@@ -68,6 +78,10 @@ The sequence is not a straight line. Return to an earlier review when:
 - The same exception is requested again and again: go to `policy-writing-review`.
 - A finding is fixed: repeat `control-testing-workpaper`, then close it in `audit-finding-remediation`.
 - An access conflict must stay for now: go to `policy-exception-review`.
+- An RCA shows that recovery was slow or lost data: go to `business-continuity-review`.
+- A recovery target cannot be met: go to `risk-register-builder`, and to `change-governance-review` when the fix changes a system.
+- A questionnaire answer exposes a gap with no record: go to `audit-finding-remediation`.
+- A project changes after its privacy assessment: repeat `privacy-impact-assessment`.
 - A material fact changes after a leadership summary: update `executive-grc-summary`.
 
 ## Common Paths
@@ -80,4 +94,7 @@ The sequence is not a straight line. Return to an earlier review when:
 | Control test with exceptions | control test, then finding, then risk entry if exposure remains |
 | Periodic access review | access review, then exception for conflicts that stay, then evidence quality check |
 | New framework | framework mapping, then policy changes for gaps, then control test |
-| Third-party AI tool | new connection block, then vendor review, then AI intake |
+| Third-party AI tool | new connection block, then vendor review, then AI intake. Add a privacy assessment in parallel if it uses personal data. |
+| New vendor or feature that uses personal data | new connection block if it connects to a system, then privacy assessment and vendor review in parallel |
+| Outage with slow recovery or lost data | RCA, then continuity review, then risk entry |
+| Customer questionnaire | questionnaire response now, with evidence quality check or continuity review only for answers that depend on them |

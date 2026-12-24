@@ -25,6 +25,9 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `user-access-review` | Access rights, privileged access, segregation of duties | Logical access, least privilege, segregation of duties | Govern, Protect | DSS05, DSS06 | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | Information security policies, documented information | Policies and procedures | Govern | APO01, EDM01 | Write policies that people can follow and auditors can test. |
 | `grc-review-guide` | Risk treatment follow-up, continual improvement | Risk assessment, communication of control deficiencies | Govern, Identify | EDM03, APO12 | Choose the right review, and keep open findings visible from one review to the next. |
+| `business-continuity-review` | ICT readiness for business continuity, backup, redundancy | Availability, backup, recovery testing, disruption risk | Govern, Identify, Protect, Recover | DSS04, APO10 | Show whether a service can be recovered within the time and data loss the business accepts. |
+| `privacy-impact-assessment` | Privacy and protection of personal data | Privacy criteria, when in scope | Govern, Identify | APO12, APO14, MEA03 | Decide whether a use of personal data can go ahead, and what must change first. |
+| `security-questionnaire-response` | Contractual requirements, communication with external parties | Communication with external parties | Govern | APO08, APO09, MEA03 | Give outside parties answers that are truthful and supported by evidence. |
 
 ## Practical Interpretation
 
@@ -46,6 +49,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Control assurance | `control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `control-evidence-quality-check` |
 | Access governance | `user-access-review`, `policy-exception-review`, `control-testing-workpaper` |
 | Policy governance | `policy-writing-review`, `policy-exception-review`, `control-framework-mapping` |
+| Resilience and recovery | `business-continuity-review`, `rca-governance-analysis`, `third-party-risk-review` |
+| Privacy | `privacy-impact-assessment`, `third-party-risk-review`, `ai-governance-intake-review` |
+| Customer assurance | `security-questionnaire-response`, `control-evidence-quality-check` |
 
 ## How to Use This Matrix
 

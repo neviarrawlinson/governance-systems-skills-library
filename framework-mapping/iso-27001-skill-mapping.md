@@ -23,6 +23,9 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `user-access-review` | Access rights, privileged access, segregation of duties | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | Information security policies, documented information | Write policies that people can follow and auditors can test. |
 | `grc-review-guide` | Risk treatment follow-up, continual improvement | Choose the right review, and keep open findings visible from one review to the next. |
+| `business-continuity-review` | ICT readiness for business continuity, backup, redundancy | Show whether a service can be recovered within the time and data loss the business accepts. |
+| `privacy-impact-assessment` | Privacy and protection of personal data | Decide whether a use of personal data can go ahead, and what must change first. |
+| `security-questionnaire-response` | Contractual requirements, communication with external parties | Give outside parties answers that are truthful and supported by evidence. |
 
 ## Workflow-Based Mapping
 

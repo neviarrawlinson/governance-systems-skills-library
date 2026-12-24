@@ -22,10 +22,10 @@ Skills use different words for a decision. Use this table to decide what happens
 
 | Effect | Decisions that have it |
 |---|---|
-| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval |
-| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes |
-| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine |
-| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close |
+| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven |
+| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven |
+| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine, Unproven |
+| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close, Falls Short |
 | Send to someone with authority | Escalate |
 
 A condition is a finding. Carry it forward with an owner and a due date.
@@ -39,6 +39,9 @@ If a skill returns both a status and a decision, follow the decision. For exampl
 - A complete RCA does not prove that its corrective actions are done.
 - A CAB approval does not prove that the change was validated.
 - A vendor approval does not cover AI-specific terms.
+- A completed backup does not prove that the service can be recovered.
+- A vendor approval does not replace a privacy assessment, and a privacy assessment does not approve the vendor.
+- An answer sent to a customer does not prove the control. It is a claim that needs evidence.
 - An approved exception does not close the finding or risk behind it.
 
 ## Handoff Note Pattern

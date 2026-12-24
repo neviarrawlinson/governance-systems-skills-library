@@ -1,8 +1,28 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-23
+## Latest Run: 2026-12-24
 
-All 17 skills reached the expected decision. The outputs covered 139 of 141 expected findings.
+The three new skills and `grc-review-guide` were run blind, twice. All six tests reached the expected decision in both runs. In the second run, the outputs covered 57 of 57 expected findings.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| business-continuity-review | [Business continuity](test-case-business-continuity.md) | Match: Reject, Falls Short | 10 of 10 | [Output](results/2026-12-24/business-continuity-review.md) |
+| privacy-impact-assessment | [Privacy impact assessment](test-case-privacy-impact-assessment.md) | Match: Reject, High, pause the pilot | 11 of 11 | [Output](results/2026-12-24/privacy-impact-assessment.md) |
+| security-questionnaire-response | [Security questionnaire](test-case-security-questionnaire.md) | Match: Reject the draft | 10 of 10 | [Output](results/2026-12-24/security-questionnaire-response.md) |
+| grc-review-guide | [GRC review guide](test-case-review-guide.md) | Match: start with change review, Blocked | 9 of 9 | [Output](results/2026-12-24/grc-review-guide.md) |
+| grc-review-guide | [Carry forward](test-case-review-guide-carry-forward.md) | Match: start with finding remediation, Blocked | 8 of 8 | [Output](results/2026-12-24/grc-review-guide-carry-forward.md) |
+| grc-review-guide | [Customer assurance](test-case-review-guide-customer-assurance.md) | Match: start with continuity review, Blocked | 9 of 9 | [Output](results/2026-12-24/grc-review-guide-customer-assurance.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run.
+- **What the first run found:** the testers reached the right decisions, but reported unclear instructions. The skills now say where to put urgent items, how to rate a slow dependency, how to treat claimed safeguards, when a draft answer is untrue, which answers can go in a partial response, and how to number parallel reviews.
+- **Still a judgment call:** whether a discussion exercise counts as a yearly recovery test, whether a privacy trigger applies when the data is not described, and how many linked failures to record as separate findings. None changed a decision.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores.
+- **After the second run:** the California section of the privacy skill's legal reference was expanded from the official regulation text. The privacy test uses a GDPR scenario, so it was not run again.
+- **Not run again:** `third-party-risk-review`, `ai-governance-intake-review`, `audit-evidence-request`, and `control-framework-mapping`, which had small routing or reference additions on this date.
+
+## Earlier Run: 2026-12-23
+
+All 17 skills that existed on this date reached the expected decision. The outputs covered 139 of 141 expected findings.
 
 | Skill | Test Case | Decision | Findings Covered | Notes |
 |---|---|---|---:|---|
@@ -36,7 +56,7 @@ The outputs are in [results/2026-12-23](results/2026-12-23/).
 
 The 8 changed skills were run again. The other 3 were not changed, so their first run stands.
 
-## The Five Newest Skills
+## The Five Core Skills Added in v1.5.0
 
 `control-framework-mapping`, `control-testing-workpaper`, `audit-finding-remediation`, `user-access-review`, and `policy-writing-review` were run twice. The first run reached the expected decisions, but reported some unclear instructions, such as how to count accounts that a review left out. Those were clarified and all five skills were run again. The decisions and the findings covered were the same in both runs. The results and outputs shown are from the second run.
 

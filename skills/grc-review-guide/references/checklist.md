@@ -7,6 +7,7 @@
 - [ ] Each review in the path has a trigger from the material.
 - [ ] Reviews that the user asked for but that do not apply are listed as Not Needed, with the reason.
 - [ ] Fixed external deadlines run in parallel.
+- [ ] Personal data in a vendor, AI, or change request has a privacy assessment in the path, or a reason why not.
 
 ## Findings
 

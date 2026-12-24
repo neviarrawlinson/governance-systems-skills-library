@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -104,6 +104,24 @@
       "category": "Policy Governance",
       "maturity": "Advanced",
       "description": "Drafts and reviews policies, standards, and procedures for clear and testable requirements, scope, ownership, approval, exceptions, review dates, conflicts with other policies, and fit with actual practice. Use when writing a new policy, updating or simplifying an existing one, comparing policies for contradictions, or preparing a policy for approval, annual review, or audit."
+    },
+    {
+      "name": "business-continuity-review",
+      "category": "Resilience",
+      "maturity": "Advanced",
+      "description": "Reviews business continuity plans, disaster recovery plans, business impact analyses (BIA), backup strategies, and recovery test results by comparing recovery targets with what backups, dependencies, vendors, and tests can deliver. Use when reviewing or approving a BCP or DR plan, checking RTO and RPO targets, assessing a failover, restore, or tabletop test, or answering whether a service can really be recovered."
+    },
+    {
+      "name": "privacy-impact-assessment",
+      "category": "Privacy",
+      "maturity": "Advanced",
+      "description": "Screens, drafts, and reviews privacy impact assessments (PIA, DPIA, or privacy risk assessment) by comparing the stated purpose, notice, data collected, retention, sharing, and automated decisions, and by rating the risk to the people whose data is used. Use when a project, system, vendor, or feature will collect or reuse personal data, when asking whether a PIA or DPIA is needed, or when checking a completed one before approval."
+    },
+    {
+      "name": "security-questionnaire-response",
+      "category": "Customer Assurance",
+      "maturity": "Advanced",
+      "description": "Drafts and checks your organization's answers to security, privacy, and compliance questionnaires from customers, prospects, partners, or insurers, ties each answer to current evidence, and flags answers that are untrue, overstated, or a new commitment. Use when completing a SIG, CAIQ, HECVAT, RFP security section, cyber insurance application, or custom vendor questionnaire, building an answer library, or reviewing draft answers before they are sent."
     }
   ]
 }

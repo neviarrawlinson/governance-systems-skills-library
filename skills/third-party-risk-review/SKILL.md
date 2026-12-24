@@ -9,6 +9,8 @@ description: Reviews vendors, SaaS tools, service providers, integrations, and t
 
 Use this skill to evaluate third-party risk and produce a practical vendor review summary that is ready for procurement, security, compliance, legal, or leadership review.
 
+Use this skill to judge a vendor's answers. Use `security-questionnaire-response` to answer a questionnaire that someone sent to you. Use `privacy-impact-assessment` when the vendor will process personal data for a new purpose or in a risky way.
+
 ## Review Criteria
 
 ### Vendor Context

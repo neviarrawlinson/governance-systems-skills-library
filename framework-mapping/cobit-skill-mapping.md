@@ -23,6 +23,9 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `user-access-review` | DSS05 Managed Security Services, DSS06 Managed Business Process Controls | Find access to remove or change, and decide whether an access review is reliable. |
 | `policy-writing-review` | APO01 Managed I&T Management Framework, EDM01 Governance Framework | Write policies that people can follow and auditors can test. |
 | `grc-review-guide` | EDM03 Ensured Risk Optimization, APO12 Managed Risk | Choose the right review, and keep open findings visible from one review to the next. |
+| `business-continuity-review` | DSS04 Managed Continuity, APO10 Managed Vendors | Show whether a service can be recovered within the time and data loss the business accepts. |
+| `privacy-impact-assessment` | APO12 Managed Risk, APO14 Managed Data, MEA03 Managed Compliance with External Requirements | Decide whether a use of personal data can go ahead, and what must change first. |
+| `security-questionnaire-response` | APO08 Managed Relationships, APO09 Managed Service Agreements, MEA03 Managed Compliance with External Requirements | Give outside parties answers that are truthful and supported by evidence. |
 
 ## COBIT Workflow Themes
 

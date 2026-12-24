@@ -26,6 +26,9 @@ This test plan covers the following skills:
 - `audit-finding-remediation`
 - `user-access-review`
 - `policy-writing-review`
+- `business-continuity-review`
+- `privacy-impact-assessment`
+- `security-questionnaire-response`
 - `grc-review-guide`
 
 ## Evaluation Approach

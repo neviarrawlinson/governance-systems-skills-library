@@ -23,6 +23,9 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `user-access-review` | Yes |  | Yes |  |  |  |
 | `policy-writing-review` | Yes |  |  |  |  |  |
 | `grc-review-guide` | Yes | Yes |  |  |  |  |
+| `business-continuity-review` | Yes | Yes | Yes |  |  | Yes |
+| `privacy-impact-assessment` | Yes | Yes |  |  |  |  |
+| `security-questionnaire-response` | Yes |  |  |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -224,6 +227,40 @@ Governance value:
 
 Choose the right review, and keep open findings visible from one review to the next.
 
+### `business-continuity-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+- Protect
+- Recover
+
+Governance value:
+
+Show whether a service can be recovered within the time and data loss the business accepts.
+
+### `privacy-impact-assessment`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Decide whether a use of personal data can go ahead, and what must change first.
+
+### `security-questionnaire-response`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Give outside parties answers that are truthful and supported by evidence.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -235,6 +272,9 @@ Choose the right review, and keep open findings visible from one review to the n
 | Review a SaaS tool | `third-party-risk-review` |
 | Review an AI tool | `ai-governance-intake-review` |
 | Review a control exception | `policy-exception-review` |
+| Check recovery readiness | `business-continuity-review` |
+| Assess a use of personal data | `privacy-impact-assessment` |
+| Answer a customer questionnaire | `security-questionnaire-response` |
 
 ## Usage Note
 

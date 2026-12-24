@@ -11,7 +11,7 @@ Use this skill to decide whether an asset inventory is complete and accurate eno
 
 Many controls take their scope from the inventory. An asset that is missing from it is also missing from patching, scanning, backup, access review, and the figures that report on them.
 
-Use `vulnerability-management-review` for what to patch first and whether a patch figure is true. Use `data-classification-retention-review` to set data levels and decide what may be destroyed, `vendor-monitoring-review` for approved vendors, and `user-access-review` for accounts.
+Use `vulnerability-management-review` for what to patch first and whether a patch figure is true. Use `data-classification-retention-review` to set data levels and decide what may be destroyed, `vendor-monitoring-review` for approved vendors, `user-access-review` for accounts, and `physical-security-review` for the places where equipment is kept.
 
 ## Modes
 

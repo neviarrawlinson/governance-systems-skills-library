@@ -11,6 +11,8 @@ Use this skill to evaluate whether a technology change request is ready for gove
 
 This skill focuses on practical change governance. It identifies whether a change has enough information to proceed safely, whether key controls are missing, and what should be corrected before approval.
 
+Use `secure-software-development-review` to decide whether the software itself is safe to release.
+
 ## Output Discipline
 
 Do not include CSS, HTML, widget code, visualization markup, transition code, or interface artifacts in the response.

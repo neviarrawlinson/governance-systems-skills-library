@@ -45,6 +45,9 @@ This test plan covers the following skills:
 - `soc-report-review`
 - `incident-response-readiness-review`
 - `encryption-key-management-review`
+- `records-legal-hold-review`
+- `physical-security-review`
+- `secure-software-development-review`
 - `grc-review-guide`
 
 ## Evaluation Approach

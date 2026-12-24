@@ -47,6 +47,9 @@ This page provides a quick index of every tested output example in the Governanc
 | SOC report | [Test case output](../tests/results/2026-12-24/soc-report-review.md) |
 | Incident response readiness | [Test case output](../tests/results/2026-12-24/incident-response-readiness-review.md) |
 | Encryption and key management | [Test case output](../tests/results/2026-12-24/encryption-key-management-review.md) |
+| Records and legal hold | [Test case output](../tests/results/2026-12-24/records-legal-hold-review.md) |
+| Physical security | [Test case output](../tests/results/2026-12-24/physical-security-review.md) |
+| Secure software development | [Test case output](../tests/results/2026-12-24/secure-software-development-review.md) |
 
 ## Why Tested Outputs Matter
 

@@ -9,7 +9,7 @@ description: Classifies data and reviews how long it is kept and how it is destr
 
 Use this skill to decide how sensitive data is, how long it must and may be kept, and whether it can be destroyed now.
 
-Use `privacy-impact-assessment` to judge whether a use of personal data is fair and needed. Use `policy-writing-review` to write the policy itself, `policy-exception-review` to keep data past its period for a time, and `business-continuity-review` to judge whether backups would restore. Use `encryption-key-management-review` to judge whether encryption and key handling meet the level. Use `breach-notification-assessment` if data was already exposed or lost.
+Use `privacy-impact-assessment` to judge whether a use of personal data is fair and needed. Use `policy-writing-review` to write the policy itself, `policy-exception-review` to keep data past its period for a time, and `business-continuity-review` to judge whether backups would restore. Use `encryption-key-management-review` to judge whether encryption and key handling meet the level. Use `records-legal-hold-review` when a dispute starts, or to check whether a hold works or can end. Use `breach-notification-assessment` if data was already exposed or lost.
 
 This skill does not give legal advice. Records counsel confirms legal periods and holds.
 

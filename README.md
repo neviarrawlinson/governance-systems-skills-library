@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-36-teal)
+![Skills](https://img.shields.io/badge/skills-39-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -133,6 +133,9 @@ This is not a generic framework reference library. This project is workflow-cent
 - Deciding what a vendor SOC report really proves
 - Finding out whether an incident response plan would work
 - Checking encryption claims and who holds the keys
+- Preserving records when a dispute starts
+- Finding out who can really enter a server room
+- Deciding whether a software release is safe to ship
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -175,9 +178,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.10.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.11.0)
 
-Current release: **v1.10.0 - SOC Report, Incident, and Encryption Skills**
+Current release: **v1.11.0 - Records, Physical, and Software Security Skills**
 
 ## Getting Started
 
@@ -254,6 +257,9 @@ Current plugin-supported skill areas include:
 - SOC report review
 - Incident response readiness review
 - Encryption and key management review
+- Records and legal hold review
+- Physical security review
+- Secure software development review
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -339,6 +345,9 @@ Included test cases:
 - [SOC report Test Case](tests/test-case-soc-report-review.md)
 - [Incident response readiness Test Case](tests/test-case-incident-response-readiness.md)
 - [Encryption and key management Test Case](tests/test-case-encryption-key-management.md)
+- [Records and legal hold Test Case](tests/test-case-records-legal-hold.md)
+- [Physical security Test Case](tests/test-case-physical-security.md)
+- [Secure software development Test Case](tests/test-case-secure-software-development.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
@@ -346,6 +355,7 @@ Included test cases:
 - [GRC Review Guide Vendor and AI Test Case](tests/test-case-review-guide-vendor-and-ai.md)
 - [GRC Review Guide Board and Assets Test Case](tests/test-case-review-guide-board-and-assets.md)
 - [GRC Review Guide Key Exposure and Assurance Test Case](tests/test-case-review-guide-key-exposure.md)
+- [GRC Review Guide Dispute and Release Test Case](tests/test-case-review-guide-dispute-and-release.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -375,8 +385,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **36 Claude-compatible GRC skills** organized as reusable skill folders
-- **36 tested output examples** using realistic governance scenarios
+- **39 Claude-compatible GRC skills** organized as reusable skill folders
+- **39 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -426,6 +436,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `soc-report-review` | Third-Party Risk | Reads a vendor's SOC 1 or SOC 2 report and decides what it supports, for which need and dates, by checking scope, period, exceptions, expected customer controls, and carve-outs. |
 | `incident-response-readiness-review` | Incident Response | Checks whether an incident response plan would work under pressure, what an exercise proved, whether notice deadlines are right, and whether earlier findings came back. |
 | `encryption-key-management-review` | Data Protection | Checks which threats encryption stops, who can use or delete the keys, whether rotation, algorithms, and certificates hold up, and whether an encryption claim is true. |
+| `records-legal-hold-review` | Legal and Records | Decides whether records must be preserved for a dispute, checks whether a legal hold really stops deletion, finds what may be lost, and decides when a hold can end. |
+| `physical-security-review` | Physical Security | Compares who can enter a place with who needs to, checks doors, cameras, visitors, keys, and backup power, and tests claims about restricted access. |
+| `secure-software-development-review` | Software Security | Decides whether software that you build can be released, and checks claims about code review, scanning, open source parts, secrets, and signing against records. |
 
 ## Potential Use Cases
 
@@ -467,6 +480,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Deciding whether a vendor SOC report can be relied on | `soc-report-review` |
 | Checking an incident response plan, or reporting a tabletop exercise | `incident-response-readiness-review` |
 | Checking an encryption claim, or how keys and certificates are managed | `encryption-key-management-review` |
+| Responding to a legal claim, or checking whether a legal hold works | `records-legal-hold-review` |
+| Checking who can enter a site, or a claim about restricted access | `physical-security-review` |
+| Deciding on a software release, or checking a claim about secure coding | `secure-software-development-review` |
 
 ## Tested Skill Output
 
@@ -508,6 +524,9 @@ The library includes tested output examples using realistic governance scenarios
 - [SOC report Tested Output](tests/results/2026-12-24/soc-report-review.md)
 - [Incident response readiness Tested Output](tests/results/2026-12-24/incident-response-readiness-review.md)
 - [Encryption and key management Tested Output](tests/results/2026-12-24/encryption-key-management-review.md)
+- [Records and legal hold Tested Output](tests/results/2026-12-24/records-legal-hold-review.md)
+- [Physical security Tested Output](tests/results/2026-12-24/physical-security-review.md)
+- [Secure software development Tested Output](tests/results/2026-12-24/secure-software-development-review.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -681,7 +700,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 36 skills
+- Tested skill output examples for all 39 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

@@ -11,6 +11,8 @@ Use this skill to review RCA documentation through a governance lens.
 
 The goal is not only to confirm the technical cause. The goal is to determine whether the RCA explains what happened, why it happened, why controls did or did not prevent it, how it was detected, who owns corrective actions, and how recurrence will be reduced.
 
+Use `breach-notification-assessment` to decide who must be told about the incident. Do not wait for the RCA to finish, because notification deadlines may already be running.
+
 ## Review Categories
 
 1. Incident Summary

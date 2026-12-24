@@ -14,14 +14,14 @@ This skill does not perform the reviews or make their decisions. Each named skil
 ## Modes
 
 - **Route:** No review has been completed. Choose the path and the first review. List open risks and gaps from the records as findings. An expired exception is a fact behind a gap, and an audit request is a deadline in the path. Neither is a finding of its own.
-- **Carry Forward:** At least one review is complete. Record its findings, and pass them to the next review.
+- **Carry Forward:** At least one review is complete, whether or not a skill in this library did it. A finished control test counts. Record its findings, and pass them to the next review.
 
 If the user asks for the reviews as well as the path, return this output first. Then run the first review with its own skill and output format. Update the findings record after each review. If a named skill is not available, say so, and do not present your own work as that skill's result.
 
 ## Review Criteria
 
 ### What Was Provided
-- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, or a set of metrics?
+- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, or a set of metrics?
 - Which decision does the user need, by when, and for whom?
 - Has the event already happened? A deployed change no longer needs CAB readiness.
 
@@ -38,6 +38,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 ### Order
 - Which review produces facts that another review needs?
 - Which deadline cannot move, such as an auditor's due date?
+- Could a legal or contract notice period already be running because of an incident?
 
 ## Routing Rules
 
@@ -46,6 +47,8 @@ If the user asks for the reviews as well as the path, return this output first. 
 3. Run a review in parallel when it has a fixed external deadline, or when it can start without another review's result. Do not make it wait for unrelated reviews.
 4. A Hold, Reject, or Not Ready result stops the approval that depends on it. It does not stop risk entries, evidence collection, or reporting.
 5. Report to leadership last, from the findings record. A summary cannot describe an item as closed or approved when the record says otherwise. The same applies to answers sent to a customer or an insurer. If those have a fixed deadline, start them in parallel, and hold only the answers that depend on an unfinished review.
+6. If an incident may have exposed data or disrupted a regulated service, start `breach-notification-assessment` at once. Its clocks may already be running. Do not make it wait for the RCA. For an outage with no exposed data and no regulated service, list it as If Needed, and ask whether a contract requires notice.
+7. A failed control goes to `control-deficiency-evaluation` when SOX or a SOC 2 report is involved. If the control has not been tested to a conclusion, `control-testing-workpaper` comes first. Do not name a severity here.
 
 ## Carry-Forward Rules
 
@@ -86,7 +89,7 @@ New Connection Block: Blocked / Clear / Cannot Determine / Not Applicable
 |---|---|---|---|---|
 |  |  |  |  |  |
 
-Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. Reviews that can start at the same time share a number. Start With is the one that other results depend on, even when another has the nearer deadline. If a review must run again, add a second row and mark it "(repeat)".
+Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Start Now is for the Start With review only. Use In Parallel for others that can start or have already started. Accept the user's statement that a review is done, unless a record contradicts it. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. Reviews that can start at the same time share a number. Start With is the one that other results depend on, even when another has the nearer deadline. The exception is a possible notice period after an incident (rule 6), which comes first. If a review must run again, add a second row and mark it "(repeat)".
 
 ### Findings Carried Forward
 
@@ -115,7 +118,9 @@ Provide one clear next action and who should take it.
 - If the user asked a direct question, answer it in one or two sentences above the first heading.
 - If the same skill applies to one item and not to another, use two rows and name the item in each.
 - Record missing paperwork for a new request, such as vendor evidence, under Needs First or Missing Information. It is not a finding.
-- Keep the path short. Three reviews that matter are better than ten that might.
+- A leadership summary comes last, but an urgent matter goes to leadership at once.
+- A control ID can be the reference for a failed control. A reported figure that the records contradict goes under conflicts, and the condition behind it is the finding.
+- Keep the path short. Use If Needed, not a repeat row, for a review that might have to run again. Three reviews that matter are better than ten that might.
 - For a single follow-on review, keep every heading and use one line in each.
 - Do not invent findings, ratings, owners, dates, references, or completed reviews.
 - Observations that you make while routing are preliminary. Mark their source as "Observed in intake" with the ticket ID, and let the named skill confirm them.

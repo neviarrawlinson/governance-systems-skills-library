@@ -113,6 +113,11 @@ Each skill in this repository maps to a real governance workflow:
 | Business continuity and disaster recovery review | `business-continuity-review` |
 | Privacy impact assessment | `privacy-impact-assessment` |
 | Security questionnaire response | `security-questionnaire-response` |
+| Breach notification assessment | `breach-notification-assessment` |
+| Vulnerability and patch management review | `vulnerability-management-review` |
+| Internal audit planning and scoping | `internal-audit-planning` |
+| Control deficiency evaluation | `control-deficiency-evaluation` |
+| Regulatory change impact assessment | `regulatory-change-assessment` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

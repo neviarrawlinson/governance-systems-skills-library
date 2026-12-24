@@ -8,15 +8,20 @@
 | A CAB agenda, or a yes or no on a change that is due at CAB | `cab-readiness-check` |
 | A change that was already deployed and needs a record review | `change-governance-review`. Skip `cab-readiness-check`. |
 | An incident report, postmortem, or RCA | `rca-governance-analysis` |
+| An incident that may have exposed data, or a question about who must be told | `breach-notification-assessment` |
+| Scan results, overdue patches, or a patch compliance figure | `vulnerability-management-review` |
 | A request from an auditor | `audit-evidence-request` |
 | Evidence that is collected and about to be sent | `control-evidence-quality-check` |
 | A control to test, or sample results to document | `control-testing-workpaper` |
+| A failed control that needs a SOX or SOC 2 severity | `control-deficiency-evaluation` |
+| An audit plan, or one audit to scope | `internal-audit-planning` |
 | An audit finding to write, plan, track, or close | `audit-finding-remediation` |
 | An issue that needs a risk statement and rating | `risk-register-builder` |
 | A user listing, access recertification, or duty conflict | `user-access-review` |
 | A request to depart from a policy for a time | `policy-exception-review` |
 | A policy, standard, or procedure to write or compare | `policy-writing-review` |
 | Controls to match to a framework | `control-framework-mapping` |
+| A new or changed law, rule, standard, or regulator guidance | `regulatory-change-assessment` |
 | A continuity or recovery plan, a BIA, or a recovery test | `business-continuity-review` |
 | A new or changed use of personal data, or a PIA or DPIA to check | `privacy-impact-assessment` |
 | A questionnaire that a customer, partner, or insurer sent to you | `security-questionnaire-response` |
@@ -41,6 +46,11 @@
 | What do we answer to a customer's questionnaire? | `security-questionnaire-response` | `third-party-risk-review`, which judges answers from your vendors |
 | Can the service be recovered? | `business-continuity-review` | `rca-governance-analysis`, which explains an outage that happened |
 | Did the backup control operate all year? | `control-testing-workpaper` | `business-continuity-review`, which asks whether recovery would work |
+| Who must be told about the incident, and by when? | `breach-notification-assessment` | `rca-governance-analysis`, which explains the cause and takes longer |
+| How serious is the failed control for SOX or SOC 2? | `control-deficiency-evaluation` | `audit-finding-remediation`, which writes and tracks the finding |
+| What should we audit, and what will we leave out? | `internal-audit-planning` | `control-testing-workpaper`, which tests one control |
+| What do we patch first, and is the figure true? | `vulnerability-management-review` | `governance-metrics-summary`, which reports figures and does not verify them |
+| Does a new rule apply to us, and when? | `regulatory-change-assessment` | `control-framework-mapping`, which maps controls to a framework you already follow |
 | How is the program doing? | `governance-metrics-summary` | `executive-grc-summary`, which explains named issues |
 
 ## Default Sequence
@@ -49,25 +59,30 @@ Use this order when several reviews apply and the material does not suggest anot
 
 | Order | Skill | Trigger | Passes On |
 |---:|---|---|---|
-| 1 | `policy-writing-review` | No clear rule, or rules that conflict | The requirement that applies |
-| 2 | `control-framework-mapping` | A new framework, or an unclear control scope | Controls, requirements, and gaps |
-| 3 | `change-governance-review` | A change request | Plan, approval, and evidence gaps |
-| 4 | `cab-readiness-check` | A change that awaits a CAB decision | Decision and conditions |
-| 5 | `rca-governance-analysis` | An incident | Cause, detection gap, and corrective actions |
-| 6 | `business-continuity-review` | A recovery plan or test, or an outage that recovery did not handle | Recovery rating, and gaps against the targets |
-| 7 | `user-access-review` | A review period, a leaver, or a duty conflict | Access to remove, and review reliability |
-| 8 | `audit-evidence-request` | An auditor's request | Evidence list, owners, and due date |
-| 9 | `risk-register-builder` | A gap that leaves an exposure | Risk ID, ratings, owner, and due date |
-| 10 | `executive-grc-summary` | A leadership decision or update | Decisions made and actions assigned |
-| 11 | `policy-exception-review` | A rule that cannot be met for now | Conditions, controls, and end date |
-| 12 | `privacy-impact-assessment` | Personal data collected, reused, or shared in a new way | Required changes, and residual risk to people |
-| 13 | `third-party-risk-review` | A new or renewed vendor, or an integration | Vendor gaps and residual risk |
-| 14 | `control-evidence-quality-check` | Evidence that is ready to send | Evidence gaps and submission status |
-| 15 | `control-testing-workpaper` | A control that needs a conclusion | Exceptions and conclusion |
-| 16 | `audit-finding-remediation` | A failed control or an issued finding | Finding, action plan, and closure status |
-| 17 | `security-questionnaire-response` | A questionnaire from outside | Answers that are safe to send, and internal gaps |
-| 18 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
-| 19 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
+| 1 | `regulatory-change-assessment` | A new or changed rule | Duties, dates, and gaps |
+| 2 | `policy-writing-review` | No clear rule, or rules that conflict | The requirement that applies |
+| 3 | `control-framework-mapping` | A new framework, or an unclear control scope | Controls, requirements, and gaps |
+| 4 | `internal-audit-planning` | An audit plan or a new audit | Scope, exclusions, and resources |
+| 5 | `change-governance-review` | A change request | Plan, approval, and evidence gaps |
+| 6 | `cab-readiness-check` | A change that awaits a CAB decision | Decision and conditions |
+| 7 | `breach-notification-assessment` | An incident that may have exposed data or disrupted a regulated service | Notices, deadlines, and facts needed |
+| 8 | `rca-governance-analysis` | An incident | Cause, detection gap, and corrective actions |
+| 9 | `vulnerability-management-review` | Scan results, a patch figure, or an incident that used a known weakness | Ranked fixes, true status, and overdue items |
+| 10 | `business-continuity-review` | A recovery plan or test, or an outage that recovery did not handle | Recovery rating, and gaps against the targets |
+| 11 | `user-access-review` | A review period, a leaver, or a duty conflict | Access to remove, and review reliability |
+| 12 | `audit-evidence-request` | An auditor's request | Evidence list, owners, and due date |
+| 13 | `risk-register-builder` | A gap that leaves an exposure | Risk ID, ratings, owner, and due date |
+| 14 | `executive-grc-summary` | A leadership decision or update | Decisions made and actions assigned |
+| 15 | `policy-exception-review` | A rule that cannot be met for now | Conditions, controls, and end date |
+| 16 | `privacy-impact-assessment` | Personal data collected, reused, or shared in a new way | Required changes, and residual risk to people |
+| 17 | `third-party-risk-review` | A new or renewed vendor, or an integration | Vendor gaps and residual risk |
+| 18 | `control-evidence-quality-check` | Evidence that is ready to send | Evidence gaps and submission status |
+| 19 | `control-testing-workpaper` | A control that needs a conclusion | Exceptions and conclusion |
+| 20 | `control-deficiency-evaluation` | A failed control with a SOX or SOC 2 effect | Severity, and who must be told |
+| 21 | `audit-finding-remediation` | A failed control or an issued finding | Finding, action plan, and closure status |
+| 22 | `security-questionnaire-response` | A questionnaire from outside | Answers that are safe to send, and internal gaps |
+| 23 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
+| 24 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
 
 ## Loops Back
 
@@ -81,6 +96,10 @@ The sequence is not a straight line. Return to an earlier review when:
 - An RCA shows that recovery was slow or lost data: go to `business-continuity-review`.
 - A recovery target cannot be met: go to `risk-register-builder`, and to `change-governance-review` when the fix changes a system.
 - A questionnaire answer exposes a gap with no record: go to `audit-finding-remediation`.
+- An RCA or forensic report changes the facts about exposed data: repeat `breach-notification-assessment`.
+- An unpatched weakness must stay for now: go to `policy-exception-review`, and to `risk-register-builder`.
+- A new rule needs a new requirement: go to `policy-writing-review`.
+- A severe control failure, or a high risk with no coverage, changes the audit plan: go to `internal-audit-planning`.
 - A project changes after its privacy assessment: repeat `privacy-impact-assessment`.
 - A material fact changes after a leadership summary: update `executive-grc-summary`.
 
@@ -92,9 +111,14 @@ The sequence is not a straight line. Return to an earlier review when:
 | Failed change that caused an incident | change review of the record, then RCA, then risk entry, then leadership summary |
 | Audit request | evidence request, then evidence quality check |
 | Control test with exceptions | control test, then finding, then risk entry if exposure remains |
+| Failed control over financial reporting | control test if not finished, then deficiency evaluation, then finding and leadership summary |
 | Periodic access review | access review, then exception for conflicts that stay, then evidence quality check |
 | New framework | framework mapping, then policy changes for gaps, then control test |
+| New law or rule | regulatory change assessment, then policy changes and control mapping for the gaps |
+| Annual audit plan | current findings and risk ratings, then audit planning |
 | Third-party AI tool | new connection block, then vendor review, then AI intake. Add a privacy assessment in parallel if it uses personal data. |
 | New vendor or feature that uses personal data | new connection block if it connects to a system, then privacy assessment and vendor review in parallel |
 | Outage with slow recovery or lost data | RCA, then continuity review, then risk entry |
-| Customer questionnaire | questionnaire response now, with evidence quality check or continuity review only for answers that depend on them |
+| Incident that exposed data | breach notification now, with RCA in parallel, then risk entry, then leadership summary |
+| Incident through a known weakness | the incident path above, with vulnerability review in parallel |
+| Customer questionnaire | questionnaire response in parallel now. Evidence quality check or continuity review only for answers that depend on them. That review is still Start With when an answer waits for it. |

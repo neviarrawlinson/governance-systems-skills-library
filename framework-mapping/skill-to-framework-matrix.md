@@ -28,6 +28,11 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `business-continuity-review` | ICT readiness for business continuity, backup, redundancy | Availability, backup, recovery testing, disruption risk | Govern, Identify, Protect, Recover | DSS04, APO10 | Show whether a service can be recovered within the time and data loss the business accepts. |
 | `privacy-impact-assessment` | Privacy and protection of personal data | Privacy criteria, when in scope | Govern, Identify | APO12, APO14, MEA03 | Decide whether a use of personal data can go ahead, and what must change first. |
 | `security-questionnaire-response` | Contractual requirements, communication with external parties | Communication with external parties | Govern | APO08, APO09, MEA03 | Give outside parties answers that are truthful and supported by evidence. |
+| `breach-notification-assessment` | Contact with authorities, incident response, privacy | Incident response, communication with external parties, privacy when in scope | Govern, Respond | DSS02, MEA03 | Tell the right people about an incident before each deadline. |
+| `vulnerability-management-review` | Management of technical vulnerabilities, asset inventory | Vulnerability detection and monitoring | Govern, Identify, Protect | DSS05, APO12 | Fix the most dangerous weaknesses first, and report results that are true. |
+| `internal-audit-planning` | Internal audit, independent review | Ongoing and separate evaluations of controls | Govern, Identify | MEA04, APO12 | Point audit time at the highest risks, and show the board what is not covered. |
+| `control-deficiency-evaluation` | Nonconformity and corrective action | Evaluating and communicating control deficiencies | Govern, Identify | MEA02, EDM03 | Give a control failure a severity that the facts support. |
+| `regulatory-change-assessment` | Legal, statutory, regulatory, and contractual requirements | Assessing changes that could affect internal control | Govern | MEA03, APO01 | Turn a new rule into dated work before its deadlines. |
 
 ## Practical Interpretation
 
@@ -52,6 +57,10 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Resilience and recovery | `business-continuity-review`, `rca-governance-analysis`, `third-party-risk-review` |
 | Privacy | `privacy-impact-assessment`, `third-party-risk-review`, `ai-governance-intake-review` |
 | Customer assurance | `security-questionnaire-response`, `control-evidence-quality-check` |
+| Incident obligations | `breach-notification-assessment`, `rca-governance-analysis`, `privacy-impact-assessment` |
+| Vulnerability management | `vulnerability-management-review`, `policy-exception-review`, `control-testing-workpaper` |
+| Internal audit | `internal-audit-planning`, `control-testing-workpaper`, `control-deficiency-evaluation`, `audit-finding-remediation` |
+| Regulatory change | `regulatory-change-assessment`, `policy-writing-review`, `control-framework-mapping` |
 
 ## How to Use This Matrix
 

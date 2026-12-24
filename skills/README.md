@@ -26,6 +26,11 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `business-continuity-review` | Resilience | Reviews continuity and disaster recovery plans and tests, compares recovery targets with what backups, dependencies, and vendors can deliver, and rates what is proven. |
 | `privacy-impact-assessment` | Privacy | Screens, drafts, and reviews privacy impact assessments, compares each data use with its purpose and notice, and rates the risk to people. |
 | `security-questionnaire-response` | Customer Assurance | Drafts and checks answers to customer, partner, and insurer questionnaires, ties each answer to evidence, and stops untrue answers before they are sent. |
+| `breach-notification-assessment` | Incident Governance | Assesses whether an incident triggers notices to regulators, people, customers, or insurers, when each clock started, and when each notice is due. |
+| `vulnerability-management-review` | Vulnerability Management | Ranks vulnerabilities by exposure and known exploitation, and checks whether patch compliance figures are supported by the records. |
+| `internal-audit-planning` | Internal Audit | Builds and reviews risk-based audit plans and scopes single audits, checking coverage, independence, hours, reliance, and board approval. |
+| `control-deficiency-evaluation` | Control Assurance | Evaluates how serious a control failure is, including SOX severity levels, IT general controls, combined deficiencies, and SOC 2 criteria. |
+| `regulatory-change-assessment` | Regulatory Compliance | Confirms the status, applicability, dates, and duties of a new or changed rule, compares them with current controls, and builds a dated plan. |
 
 ## Skill folder standard
 

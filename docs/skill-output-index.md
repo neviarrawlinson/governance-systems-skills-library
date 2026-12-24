@@ -31,6 +31,11 @@ This page provides a quick index of every tested output example in the Governanc
 | Business continuity | [Test case output](../tests/results/2026-12-24/business-continuity-review.md) |
 | Privacy impact assessment | [Test case output](../tests/results/2026-12-24/privacy-impact-assessment.md) |
 | Security questionnaire | [Test case output](../tests/results/2026-12-24/security-questionnaire-response.md) |
+| Breach notification | [Test case output](../tests/results/2026-12-24/breach-notification-assessment.md) |
+| Vulnerability management | [Test case output](../tests/results/2026-12-24/vulnerability-management-review.md) |
+| Internal audit planning | [Test case output](../tests/results/2026-12-24/internal-audit-planning.md) |
+| Control deficiency evaluation | [Test case output](../tests/results/2026-12-24/control-deficiency-evaluation.md) |
+| Regulatory change | [Test case output](../tests/results/2026-12-24/regulatory-change-assessment.md) |
 
 ## Why Tested Outputs Matter
 

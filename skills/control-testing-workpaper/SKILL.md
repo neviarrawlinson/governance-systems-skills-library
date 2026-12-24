@@ -9,7 +9,7 @@ description: Plans control tests and drafts audit workpapers for design and oper
 
 Use this skill to plan a control test, or to turn completed test results into a workpaper that another reviewer could follow and repeat.
 
-This skill reaches a conclusion about the control. To check whether a package of evidence is ready to send to an auditor, use `control-evidence-quality-check`. To write up and track a failure, use `audit-finding-remediation`.
+This skill reaches a conclusion about the control. To check whether a package of evidence is ready to send to an auditor, use `control-evidence-quality-check`. To write up and track a failure, use `audit-finding-remediation`. To decide how serious a failure is for SOX or SOC 2, use `control-deficiency-evaluation`. To choose what to audit, use `internal-audit-planning`.
 
 ## Modes
 

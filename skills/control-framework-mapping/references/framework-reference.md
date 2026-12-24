@@ -26,12 +26,14 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Monitoring for anomalies | CC7.2 | A.8.16 | DE.CM-01, DE.CM-03, DE.CM-09 | SI-4, AU-6 | DSS05 |
 | Evaluating events | CC7.3 | A.5.25 | DE.AE-02, RS.MA-02 | IR-4 | DSS02 |
 | Incident response | CC7.4 | A.5.24, A.5.26 | RS.MA-01 | IR-4, IR-8 | DSS02 |
+| Notifying outside parties of incidents | CC7.4, CC2.3 | A.5.5, A.5.26 | RS.CO-02 | IR-6 | DSS02, MEA03 |
 | Learning from incidents | CC7.5 | A.5.27 | ID.IM-03 | IR-4 | DSS03 |
 | Backup | A1.2 | A.8.13 | PR.DS-11 | CP-9 | DSS04 |
 | Recovery testing | A1.3 | A.5.30 | ID.IM-02 | CP-4 | DSS04 |
 | Continuity and recovery plans | CC9.1, CC7.5 | A.5.29, A.5.30 | ID.IM-04 | CP-2 | DSS04 |
 | Vendor risk | CC9.2 | A.5.19, A.5.20, A.5.22 | GV.SC-07 | SA-9, SR-6 | APO10 |
 | Privacy impact assessment | Privacy criteria (P series) | A.5.34 | GV.OC-03 | RA-8 | APO12, MEA03 |
+| Legal and regulatory requirements | CC3.4 | A.5.31 | GV.OC-03 | "-1" control in each family | MEA03 |
 | Control monitoring and evaluation | CC4.1 | Clause 9.2, A.5.35, A.5.36 | ID.IM-01 | CA-2, CA-7 | MEA01, MEA02 |
 | Reporting and fixing deficiencies | CC4.2 | Clause 10.2 | ID.IM-01, ID.RA-06 | CA-5 | MEA02 |
 

@@ -126,6 +126,9 @@ Each skill in this repository maps to a real governance workflow:
 | Security awareness training review | `security-awareness-training-review` |
 | Asset inventory review | `asset-inventory-review` |
 | Board risk reporting | `board-risk-reporting` |
+| SOC report review | `soc-report-review` |
+| Incident response readiness review | `incident-response-readiness-review` |
+| Encryption and key management review | `encryption-key-management-review` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

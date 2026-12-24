@@ -12,7 +12,7 @@ NAME_RE = re.compile(r"^[a-z0-9-]{1,64}$")
 LINK_RE = re.compile(r"\]\(([^)#\s]+)")
 TICKET_RE = re.compile(r"\b([A-Z]{2,8})-\d{3,}\b")
 FICTIONAL_PREFIXES = {"CHG", "INC", "RISK", "EXC", "VND", "AUD", "FND", "CTL", "POL"}
-STANDARD_PREFIXES = {"ISO", "NIST", "SP", "SOC", "SSAE", "ISAE"}
+STANDARD_PREFIXES = {"ISO", "NIST", "SP", "SOC", "SSAE", "ISAE", "AES", "SHA", "RSA", "FIPS"}
 REQUIRED_FILES = ["README.md", "examples/sample-input.md", "examples/sample-output.md"]
 
 

@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-33-teal)
+![Skills](https://img.shields.io/badge/skills-36-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -130,6 +130,9 @@ This is not a generic framework reference library. This project is workflow-cent
 - Checking whether security training reaches people and changes behavior
 - Testing whether an asset inventory can be relied on
 - Giving a board a true and short account of risk
+- Deciding what a vendor SOC report really proves
+- Finding out whether an incident response plan would work
+- Checking encryption claims and who holds the keys
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -172,9 +175,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.9.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.10.0)
 
-Current release: **v1.9.0 - Training, Asset, and Board Skills**
+Current release: **v1.10.0 - SOC Report, Incident, and Encryption Skills**
 
 ## Getting Started
 
@@ -248,6 +251,9 @@ Current plugin-supported skill areas include:
 - Security awareness training review
 - Asset inventory review
 - Board risk reporting
+- SOC report review
+- Incident response readiness review
+- Encryption and key management review
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -330,12 +336,16 @@ Included test cases:
 - [Security awareness training Test Case](tests/test-case-security-awareness-training.md)
 - [Asset inventory Test Case](tests/test-case-asset-inventory.md)
 - [Board risk reporting Test Case](tests/test-case-board-risk-reporting.md)
+- [SOC report Test Case](tests/test-case-soc-report-review.md)
+- [Incident response readiness Test Case](tests/test-case-incident-response-readiness.md)
+- [Encryption and key management Test Case](tests/test-case-encryption-key-management.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
 - [GRC Review Guide Incident Obligations Test Case](tests/test-case-review-guide-incident-obligations.md)
 - [GRC Review Guide Vendor and AI Test Case](tests/test-case-review-guide-vendor-and-ai.md)
 - [GRC Review Guide Board and Assets Test Case](tests/test-case-review-guide-board-and-assets.md)
+- [GRC Review Guide Key Exposure and Assurance Test Case](tests/test-case-review-guide-key-exposure.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -365,8 +375,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **33 Claude-compatible GRC skills** organized as reusable skill folders
-- **33 tested output examples** using realistic governance scenarios
+- **36 Claude-compatible GRC skills** organized as reusable skill folders
+- **36 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -413,6 +423,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `security-awareness-training-review` | Security Awareness | Checks who should be trained against who was, tests completion and phishing claims, matches content to incidents and roles, and separates attendance from changed behavior. |
 | `asset-inventory-review` | Asset Management | Compares an asset inventory with independent sources in both directions, measures coverage, and decides whether patching, audits, and filings can rely on it. |
 | `board-risk-reporting` | Executive Reporting | Drafts and checks board risk papers by tracing each figure to a record, showing risks above appetite, and stating the decision that directors must make. |
+| `soc-report-review` | Third-Party Risk | Reads a vendor's SOC 1 or SOC 2 report and decides what it supports, for which need and dates, by checking scope, period, exceptions, expected customer controls, and carve-outs. |
+| `incident-response-readiness-review` | Incident Response | Checks whether an incident response plan would work under pressure, what an exercise proved, whether notice deadlines are right, and whether earlier findings came back. |
+| `encryption-key-management-review` | Data Protection | Checks which threats encryption stops, who can use or delete the keys, whether rotation, algorithms, and certificates hold up, and whether an encryption claim is true. |
 
 ## Potential Use Cases
 
@@ -451,6 +464,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Reporting training completion or phishing results, or planning next year's program | `security-awareness-training-review` |
 | Deciding whether an asset inventory is complete enough to rely on | `asset-inventory-review` |
 | Writing or checking a risk paper for a board or committee | `board-risk-reporting` |
+| Deciding whether a vendor SOC report can be relied on | `soc-report-review` |
+| Checking an incident response plan, or reporting a tabletop exercise | `incident-response-readiness-review` |
+| Checking an encryption claim, or how keys and certificates are managed | `encryption-key-management-review` |
 
 ## Tested Skill Output
 
@@ -489,6 +505,9 @@ The library includes tested output examples using realistic governance scenarios
 - [Security awareness training Tested Output](tests/results/2026-12-24/security-awareness-training-review.md)
 - [Asset inventory Tested Output](tests/results/2026-12-24/asset-inventory-review.md)
 - [Board risk reporting Tested Output](tests/results/2026-12-24/board-risk-reporting.md)
+- [SOC report Tested Output](tests/results/2026-12-24/soc-report-review.md)
+- [Incident response readiness Tested Output](tests/results/2026-12-24/incident-response-readiness-review.md)
+- [Encryption and key management Tested Output](tests/results/2026-12-24/encryption-key-management-review.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -662,7 +681,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 33 skills
+- Tested skill output examples for all 36 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

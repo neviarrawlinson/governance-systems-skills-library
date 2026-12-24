@@ -11,7 +11,7 @@ Use this skill to decide whether a service can be recovered within the time and 
 
 A plan states an intention. A test shows a capability. Keep the two apart in every conclusion.
 
-Use `rca-governance-analysis` for an outage that already happened. Use `control-testing-workpaper` to test a backup or recovery control over a full audit period.
+Use `rca-governance-analysis` for an outage that already happened. Use `incident-response-readiness-review` for a cyber incident response plan, or for an exercise about who decides and who is told. Use `control-testing-workpaper` to test a backup or recovery control over a full audit period.
 
 ## Modes
 

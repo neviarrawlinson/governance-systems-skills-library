@@ -39,6 +39,9 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `security-awareness-training-review` | APO07 Managed Human Resources, APO13 Managed Security | Show whether training changes what people do, and not only who attended. |
 | `asset-inventory-review` | BAI09 Managed Assets, BAI10 Managed Configuration | Make sure that other controls cover every asset that they should. |
 | `board-risk-reporting` | EDM05 Ensured Stakeholder Engagement, EDM03 Ensured Risk Optimization | Give directors the facts and the choices that only they can decide. |
+| `soc-report-review` | APO10 Managed Vendors, MEA04 Managed Assurance | Know what a report proves before anyone relies on it. |
+| `incident-response-readiness-review` | DSS02 Managed Service Requests and Incidents, DSS04 Managed Continuity | Find out before an incident who can decide, and what does not work. |
+| `encryption-key-management-review` | DSS05 Managed Security Services, APO13 Managed Security | Make sure that whoever takes the data does not also get the key. |
 
 ## COBIT Workflow Themes
 

@@ -26,6 +26,7 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Monitoring for anomalies | CC7.2 | A.8.16 | DE.CM-01, DE.CM-03, DE.CM-09 | SI-4, AU-6 | DSS05 |
 | Evaluating events | CC7.3 | A.5.25 | DE.AE-02, RS.MA-02 | IR-4 | DSS02 |
 | Incident response | CC7.4 | A.5.24, A.5.26 | RS.MA-01 | IR-4, IR-8 | DSS02 |
+| Incident response exercises | CC7.4, CC7.5 | A.5.24, A.5.27 | ID.IM-02, ID.IM-04 | IR-3, CP-4 | DSS02, DSS04 |
 | Notifying outside parties of incidents | CC7.4, CC2.3 | A.5.5, A.5.26 | RS.CO-02 | IR-6 | DSS02, MEA03 |
 | Learning from incidents | CC7.5 | A.5.27 | ID.IM-03 | IR-4 | DSS03 |
 | Backup | A1.2 | A.8.13 | PR.DS-11 | CP-9 | DSS04 |
@@ -37,6 +38,8 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Retention and disposal | C1.2, CC6.5 | A.5.33, A.7.14, A.8.10 | ID.AM-08 | SI-12, MP-6 | APO14, DSS05 |
 | Awareness and training | CC1.4, CC2.2 | Clause 7.3, A.6.3 | PR.AT-01, PR.AT-02 | AT-2, AT-3, AT-4 | APO07 |
 | Asset inventory | CC6.1 | A.5.9, A.5.11 | ID.AM-01, ID.AM-02, ID.AM-08 | CM-8, PM-5 | BAI09, BAI10 |
+| Encryption at rest and in transit | CC6.1, CC6.7 | A.8.24 | PR.DS-01, PR.DS-02 | SC-8, SC-13, SC-28 | DSS05 |
+| Key and certificate management | CC6.1 | A.8.24 | PR.DS-01, PR.DS-02 | SC-12, SC-17 | DSS05 |
 | Board oversight and reporting | CC1.2, CC2.2 | Clauses 5.1, 9.3 | GV.OV-01, GV.RM-05, GV.RR-01 | PM-6, PM-9 | EDM03, EDM05 |
 | Privacy impact assessment | Privacy criteria (P series) | A.5.34 | GV.OC-03 | RA-8 | APO12, MEA03 |
 | Legal and regulatory requirements | CC3.4 | A.5.31 | GV.OC-03 | "-1" control in each family | MEA03 |

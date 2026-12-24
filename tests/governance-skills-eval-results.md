@@ -1,6 +1,25 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-24, v1.9.0
+## Latest Run: 2026-12-24, v1.10.0
+
+The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 52 of 53 expected findings.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| soc-report-review | [SOC report](test-case-soc-report-review.md) | Match: Do Not Rely for year end | 14 of 14 | [Output](results/2026-12-24/soc-report-review.md) |
+| incident-response-readiness-review | [Incident response readiness](test-case-incident-response-readiness.md) | Match: Not Ready | 15 of 15 | [Output](results/2026-12-24/incident-response-readiness-review.md) |
+| encryption-key-management-review | [Encryption and key management](test-case-encryption-key-management.md) | Match: Not Adequate, do not send | 13 of 14 | [Output](results/2026-12-24/encryption-key-management-review.md) |
+| grc-review-guide | [Key exposure and assurance](test-case-review-guide-key-exposure.md) | Match: start with breach notification, Blocked | 10 of 10 | [Output](results/2026-12-24/grc-review-guide-key-exposure.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run. Only the second run was scored finding by finding.
+- **The finding not fully covered:** the encryption output gives true wording for the insurer, but does not say that a false answer could affect cover, or that the clinic can ask for more time.
+- **What the first run found:** the decisions were right, but some instructions were unclear. The skills now say how to judge two reports at once, how to rate common gaps in a response plan, when a claim is true only in part, and how to show a review that waits for only part of another.
+- **After the second run:** small clarifications were made to the three new skills, mostly default ratings. One expected result was reworded: the encryption test said that every part of the draft claim is false or not proven, and it now says that no part can be sent as written, because two parts are true for some data. These tests were not run again.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case.
+- **Sources:** NIST SP 800-53 and CSF 2.0 references were checked against NIST's published catalogs. NIST IR 8547, SP 800-61 Rev. 3, PCAOB AS 2601, and the HIPAA, FTC, and New York rules were read as published text or as a summary of it. AICPA standards, PCI DSS, DORA, and certificate lifetimes came from published guides. The SP 800-57 key periods and the bank, SEC, and GDPR notice clocks were not checked again in this round. ISO, SOC 2, and COBIT references were not checked against the licensed text.
+- **Not run again:** the other `grc-review-guide` test cases, and seven skills that had a sentence or reference rows added.
+
+## Earlier Run: 2026-12-24, v1.9.0
 
 The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 50 of 51 expected findings.
 

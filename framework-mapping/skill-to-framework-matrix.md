@@ -41,6 +41,9 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `security-awareness-training-review` | Awareness, education, and training, competence | Competence and internal communication | Govern, Protect | APO07, APO13 | Show whether training changes what people do, and not only who attended. |
 | `asset-inventory-review` | Inventory of assets, return of assets, secure disposal | Asset inventory for logical access | Identify, Protect | BAI09, BAI10 | Make sure that other controls cover every asset that they should. |
 | `board-risk-reporting` | Leadership, management review | Board oversight, communication of internal control matters | Govern | EDM05, EDM03 | Give directors the facts and the choices that only they can decide. |
+| `soc-report-review` | Monitoring and review of supplier services | Vendor risk | Govern | APO10, MEA04 | Know what a report proves before anyone relies on it. |
+| `incident-response-readiness-review` | Incident planning, response, learning, and evidence | Evaluating, responding to, and recovering from incidents | Identify, Respond, Recover | DSS02, DSS04 | Find out before an incident who can decide, and what does not work. |
+| `encryption-key-management-review` | Use of cryptography | Encryption, keys, and data in transit | Protect | DSS05, APO13 | Make sure that whoever takes the data does not also get the key. |
 
 ## Practical Interpretation
 
@@ -76,6 +79,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Security awareness | `security-awareness-training-review`, `control-testing-workpaper` |
 | Asset management | `asset-inventory-review`, `vulnerability-management-review` |
 | Board oversight | `board-risk-reporting`, `governance-metrics-summary`, `executive-grc-summary` |
+| Vendor assurance | `soc-report-review`, `vendor-monitoring-review`, `third-party-risk-review` |
+| Incident readiness | `incident-response-readiness-review`, `business-continuity-review`, `breach-notification-assessment` |
+| Encryption and keys | `encryption-key-management-review`, `data-classification-retention-review` |
 
 ## How to Use This Matrix
 

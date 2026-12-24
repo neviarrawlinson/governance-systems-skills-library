@@ -21,7 +21,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 ## Review Criteria
 
 ### What Was Provided
-- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, a contract, an approved vendor due for review, old data to delete, a planned system or project, an asset list, training or phishing results, a board paper, or a set of metrics?
+- What is each item: a change, an incident, evidence, a control, a finding, an exception, a vendor, an AI tool, an access listing, a policy, a recovery plan or test, a use of personal data, a questionnaire from outside, a list of vulnerabilities, a new law or rule, an audit plan, a contract, an approved vendor due for review, old data to delete, a planned system or project, an asset list, training or phishing results, a board paper, a SOC report, an incident response plan or exercise, an encryption claim or a key, or a set of metrics?
 - Which decision does the user need, by when, and for whom?
 - Has the event already happened? A deployed change no longer needs CAB readiness.
 
@@ -54,8 +54,11 @@ If the user asks for the reviews as well as the path, return this output first. 
 10. "What could go wrong?" about a whole system or project goes to `risk-assessment`. One known issue goes to `risk-register-builder`. An existing register entry on the same system is an input to the assessment. If it is overdue, update it in parallel.
 11. An action that cannot be undone, such as erasing data or signing a contract, waits for its review. Other work on the same project can start before then. Name the action under Blocks and Conflicts, and give the date it was planned for.
 12. A figure or a scope that depends on an asset list nobody has tested waits for `asset-inventory-review`. Examples are a patch percentage, an audit population, and a statement to a regulator. The review that uses the figure comes next.
-13. A report for a board or a board committee goes to `board-risk-reporting`, not `executive-grc-summary`. It follows rule 5 and comes last. If papers are due before a review ends, the paper goes out with what is known, and says what is still being checked. If directors do not know about a Critical risk, or about an incident that stopped a main service, exposed sensitive data, or may be material, it goes to the chair at once. Other incidents and High risks go in the paper.
+13. A report for a board or a board committee goes to `board-risk-reporting`, not `executive-grc-summary`. It follows rule 5 and comes last. If papers are due before a review ends, the paper goes out with what is known, and says what is still being checked. If directors do not know about a Critical risk, or about an incident that stopped a main service, exposed sensitive data, or may be material, it goes to the chair at once. Other incidents and High risks go in the paper. If exposure of sensitive data is possible but not confirmed, tell the executive in charge today, and let that person decide about the chair. With no board paper in the request, leave this skill out.
 14. An incident that began with a person's mistake or a fake message goes to `rca-governance-analysis` first or in parallel. Add `security-awareness-training-review` when training is offered as the cause, the fix, or a figure to report. If no mailbox or data was reached, list `breach-notification-assessment` as If Needed, for a contract or insurance notice. This is not the notice period in rule 6, so it does not come first.
+15. A SOC report goes to `soc-report-review` when a decision rests on it, such as a renewal, a new vendor, or a SOX assessment. Mark the vendor review In Parallel if its other parts can start now, and write what waits for the report under Needs First. If the report is one item in a routine vendor review and nobody relies on it for more, `vendor-monitoring-review` is enough.
+16. An access key, encryption key, or password that was exposed together with a way to reach the data is a possible incident. Start `breach-notification-assessment` at once under rule 6, and name replacing the key as an action today that waits for no review. Add `encryption-key-management-review` in parallel. A claim about encryption that nobody has checked waits for that review.
+17. An incident response plan or an exercise goes to `incident-response-readiness-review`. An incident that is under way never does. After a real incident, that review follows the RCA, and only if the response itself was slow or confused.
 
 ## Carry-Forward Rules
 
@@ -130,6 +133,8 @@ Provide one clear next action and who should take it.
 - A leadership summary or a board paper comes last, but an urgent matter goes to leadership at once.
 - A control ID can be the reference for a failed control. A reported figure that the records contradict, or that nobody has checked, goes under conflicts, and the condition behind it is the finding.
 - Keep the path short. Use If Needed, not a repeat row, for a review that might have to run again. Three reviews that matter are better than ten that might.
+- When many items start together, order the rows by urgency, and say in one sentence which two or three matter most today.
+- Leave out `executive-grc-summary` unless the user or a rule asks for a leadership update. If it may be needed, use If Needed.
 - For a single follow-on review, keep every heading and use one line in each.
 - Do not invent findings, ratings, owners, dates, references, or completed reviews.
 - Observations that you make while routing are preliminary. Mark their source as "Observed in intake" with the ticket ID, and let the named skill confirm them.

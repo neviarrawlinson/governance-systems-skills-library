@@ -27,7 +27,7 @@
 | A questionnaire that a customer, partner, or insurer sent to you | `security-questionnaire-response` |
 | A vendor, SaaS tool, or integration | `third-party-risk-review` |
 | An AI tool, model, or AI-assisted workflow | `ai-governance-intake-review` |
-| An approved vendor that is due for review or renewal, or a new SOC report from one | `vendor-monitoring-review` |
+| An approved vendor that is due for review or renewal | `vendor-monitoring-review` |
 | A contract, DPA, or BAA with a vendor | `vendor-contract-security-review` |
 | An AI system that affects people, money, safety, or rights, or that acts on its own | `ai-governance-intake-review` for a new request, then `ai-risk-assessment` |
 | A system or project before a decision, with the question "what could go wrong?" | `risk-assessment` |
@@ -35,6 +35,10 @@
 | An asset inventory or CMDB, a claim that it is complete, or unknown devices | `asset-inventory-review` |
 | Training completion, phishing test results, or a training plan | `security-awareness-training-review` |
 | A paper or deck for a board or board committee | `board-risk-reporting` |
+| A SOC 1 or SOC 2 report or a bridge letter, and the question "can we rely on it?" | `soc-report-review` |
+| An incident response plan or playbook, or a tabletop exercise to plan or report | `incident-response-readiness-review` |
+| A claim about encryption, a key management design, key rotation, or certificates | `encryption-key-management-review` |
+| A key or password that was exposed | `breach-notification-assessment` now, with `encryption-key-management-review` in parallel |
 | Counts and trends for a period | `governance-metrics-summary` |
 | A leadership update on specific issues | `executive-grc-summary` |
 
@@ -67,6 +71,9 @@
 | Do we know what we have? | `asset-inventory-review` | `vulnerability-management-review`, which ranks and verifies fixes on known assets |
 | Does our training work? | `security-awareness-training-review` | `control-testing-workpaper`, which tests whether the training control operated |
 | What do we tell the board? | `board-risk-reporting` | `executive-grc-summary`, which updates management |
+| What does this SOC report prove? | `soc-report-review` | `vendor-monitoring-review`, which decides whether to keep the vendor |
+| Would our incident plan work? | `incident-response-readiness-review` | `business-continuity-review`, which asks whether the service can be recovered in time |
+| Is our data really encrypted? | `encryption-key-management-review` | `data-classification-retention-review`, which says what level of protection the data needs |
 | How is the program doing? | `governance-metrics-summary` | `executive-grc-summary`, which explains named issues |
 
 ## Default Sequence
@@ -81,32 +88,35 @@ Use this order when several reviews apply and the material does not suggest anot
 | 4 | `asset-inventory-review` | An asset list that another review relies on, or unknown assets | Coverage, missing assets, and what the list can support |
 | 5 | `internal-audit-planning` | An audit plan or a new audit | Scope, exclusions, and resources |
 | 6 | `data-classification-retention-review` | Data to label, keep, or destroy | Levels, periods, holds, and what may go |
-| 7 | `risk-assessment` | A decision about a system or project | Rated risks, and what must be treated first |
-| 8 | `change-governance-review` | A change request | Plan, approval, and evidence gaps |
-| 9 | `cab-readiness-check` | A change that awaits a CAB decision | Decision and conditions |
-| 10 | `breach-notification-assessment` | An incident that may have exposed data or disrupted a regulated service | Notices, deadlines, and facts needed |
-| 11 | `rca-governance-analysis` | An incident | Cause, detection gap, and corrective actions |
-| 12 | `vulnerability-management-review` | Scan results, a patch figure, or an incident that used a known weakness | Ranked fixes, true status, and overdue items |
-| 13 | `business-continuity-review` | A recovery plan or test, or an outage that recovery did not handle | Recovery rating, and gaps against the targets |
-| 14 | `user-access-review` | A review period, a leaver, or a duty conflict | Access to remove, and review reliability |
-| 15 | `security-awareness-training-review` | Training or phishing results, a training plan, or a fraud that began with a message | True completion, untrained roles, and claims that can be used |
-| 16 | `audit-evidence-request` | An auditor's request | Evidence list, owners, and due date |
-| 17 | `risk-register-builder` | A gap that leaves an exposure | Risk ID, ratings, owner, and due date |
-| 18 | `executive-grc-summary` | A leadership decision or update | Decisions made and actions assigned |
-| 19 | `policy-exception-review` | A rule that cannot be met for now | Conditions, controls, and end date |
-| 20 | `privacy-impact-assessment` | Personal data collected, reused, or shared in a new way | Required changes, and residual risk to people |
-| 21 | `third-party-risk-review` | A new or renewed vendor, or an integration | Vendor gaps and residual risk |
-| 22 | `vendor-contract-security-review` | A contract to sign, change, or renew | Missing terms and wording |
-| 23 | `vendor-monitoring-review` | An approved vendor, a renewal, or a new report | Changes since approval, open issues, and notice dates |
-| 24 | `control-evidence-quality-check` | Evidence that is ready to send | Evidence gaps and submission status |
-| 25 | `control-testing-workpaper` | A control that needs a conclusion | Exceptions and conclusion |
-| 26 | `control-deficiency-evaluation` | A failed control with a SOX or SOC 2 effect | Severity, and who must be told |
-| 27 | `audit-finding-remediation` | A failed control or an issued finding | Finding, action plan, and closure status |
-| 28 | `security-questionnaire-response` | A questionnaire from outside | Answers that are safe to send, and internal gaps |
-| 29 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
-| 30 | `board-risk-reporting` | A paper for a board or committee | Decisions made, risks accepted, and new commitments |
-| 31 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
-| 32 | `ai-risk-assessment` | An AI use with a high impact, or an agent that acts alone | Evidence gaps, impacts on people, and stop conditions |
+| 7 | `encryption-key-management-review` | An encryption claim, a key design, or an exposed key | True and false claims, keys to replace, and gaps
+| 8 | `risk-assessment` | A decision about a system or project | Rated risks, and what must be treated first |
+| 9 | `change-governance-review` | A change request | Plan, approval, and evidence gaps |
+| 10 | `cab-readiness-check` | A change that awaits a CAB decision | Decision and conditions |
+| 11 | `breach-notification-assessment` | An incident that may have exposed data or disrupted a regulated service | Notices, deadlines, and facts needed |
+| 12 | `rca-governance-analysis` | An incident | Cause, detection gap, and corrective actions |
+| 13 | `vulnerability-management-review` | Scan results, a patch figure, or an incident that used a known weakness | Ranked fixes, true status, and overdue items |
+| 14 | `incident-response-readiness-review` | A response plan or an exercise, or an incident where the response was slow | Stopgaps, repeat findings, and what may be said about testing
+| 15 | `business-continuity-review` | A recovery plan or test, or an outage that recovery did not handle | Recovery rating, and gaps against the targets |
+| 16 | `user-access-review` | A review period, a leaver, or a duty conflict | Access to remove, and review reliability |
+| 17 | `security-awareness-training-review` | Training or phishing results, a training plan, or a fraud that began with a message | True completion, untrained roles, and claims that can be used |
+| 18 | `audit-evidence-request` | An auditor's request | Evidence list, owners, and due date |
+| 19 | `risk-register-builder` | A gap that leaves an exposure | Risk ID, ratings, owner, and due date |
+| 20 | `executive-grc-summary` | A leadership decision or update | Decisions made and actions assigned |
+| 21 | `policy-exception-review` | A rule that cannot be met for now | Conditions, controls, and end date |
+| 22 | `privacy-impact-assessment` | Personal data collected, reused, or shared in a new way | Required changes, and residual risk to people |
+| 23 | `soc-report-review` | A SOC report that a decision rests on | Needs and dates supported, and controls that you must run
+| 24 | `third-party-risk-review` | A new or renewed vendor, or an integration | Vendor gaps and residual risk |
+| 25 | `vendor-contract-security-review` | A contract to sign, change, or renew | Missing terms and wording |
+| 26 | `vendor-monitoring-review` | An approved vendor, a renewal, or a new report | Changes since approval, open issues, and notice dates |
+| 27 | `control-evidence-quality-check` | Evidence that is ready to send | Evidence gaps and submission status |
+| 28 | `control-testing-workpaper` | A control that needs a conclusion | Exceptions and conclusion |
+| 29 | `control-deficiency-evaluation` | A failed control with a SOX or SOC 2 effect | Severity, and who must be told |
+| 30 | `audit-finding-remediation` | A failed control or an issued finding | Finding, action plan, and closure status |
+| 31 | `security-questionnaire-response` | A questionnaire from outside | Answers that are safe to send, and internal gaps |
+| 32 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
+| 33 | `board-risk-reporting` | A paper for a board or committee | Decisions made, risks accepted, and new commitments |
+| 34 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
+| 35 | `ai-risk-assessment` | An AI use with a high impact, or an agent that acts alone | Evidence gaps, impacts on people, and stop conditions |
 
 ## Loops Back
 
@@ -135,6 +145,10 @@ The sequence is not a straight line. Return to an earlier review when:
 - A listed device that held sensitive data cannot be found: go to `breach-notification-assessment`.
 - Training did not cover a role that caused a loss: go to `rca-governance-analysis` for the process control as well.
 - The board sets or changes its risk limit: repeat `risk-assessment` or update `risk-register-builder` for risks near the limit.
+- A SOC report does not support a need: go to `vendor-monitoring-review` for the vendor, and to `control-deficiency-evaluation` if SOX relies on it and a gap is confirmed.
+- An exercise finds that recovery is unproven: go to `business-continuity-review`.
+- A system cannot be encrypted yet: go to `policy-exception-review`, and to `risk-register-builder`.
+- A key change could stop a system: go to `change-governance-review`. Use the emergency path if the key is exposed.
 - A material fact changes after a leadership summary or a board paper: update `executive-grc-summary` or `board-risk-reporting`.
 
 ## Common Paths
@@ -153,11 +167,14 @@ The sequence is not a straight line. Return to an earlier review when:
 | Third-party AI tool | new connection block, then vendor review, then AI intake. Add a privacy assessment in parallel if it uses personal data. Add an AI risk assessment after intake if the impact is high or it acts alone. |
 | New vendor with a contract to sign | new connection block, then vendor review and contract review in parallel, then signature |
 | Vendor renewal | vendor monitoring before the notice date, then contract review if terms must change |
+| Vendor renewal that rests on a SOC report | SOC report review, then vendor monitoring before the notice date |
 | New system or migration | risk assessment, then change review, then CAB readiness. Add a data review in parallel if old data will be moved or deleted. The deletion waits for it, and the risk assessment does not. |
 | New vendor or feature that uses personal data | new connection block if it connects to a system, then privacy assessment and vendor review in parallel |
 | Outage with slow recovery or lost data | RCA, then continuity review, then risk entry |
 | Incident that exposed data | breach notification now, with RCA in parallel, then risk entry, then leadership summary |
 | Incident through a known weakness | the incident path above, with vulnerability review in parallel |
+| Exposed key or password | replace the key and start breach notification now, with encryption review and RCA in parallel |
+| Claim that the response plan was tested | incident response readiness review, then the statement or the board paper |
 | Board or committee paper | reviews that its figures depend on, then board risk reporting before the papers are due |
 | Patch or scan figure with an untested asset list | asset inventory review, then vulnerability review |
 | Fraud that began with a fake message | RCA, with training review in parallel, then risk entry. Breach notification now if a mailbox or data was reached. |

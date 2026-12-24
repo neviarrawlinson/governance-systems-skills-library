@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v1.6.0 - Continuity, Privacy, and Security Questionnaire Skills
+
 ### Added
 
 - Added the `business-continuity-review` skill.

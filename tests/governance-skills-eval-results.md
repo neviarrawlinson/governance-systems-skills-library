@@ -17,6 +17,7 @@ The three new skills and `grc-review-guide` were run blind, twice. All six tests
 - **What the first run found:** the testers reached the right decisions, but reported unclear instructions. The skills now say where to put urgent items, how to rate a slow dependency, how to treat claimed safeguards, when a draft answer is untrue, which answers can go in a partial response, and how to number parallel reviews.
 - **Still a judgment call:** whether a discussion exercise counts as a yearly recovery test, whether a privacy trigger applies when the data is not described, and how many linked failures to record as separate findings. None changed a decision.
 - **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores.
+- **After the second run:** the California section of the privacy skill's legal reference was expanded from the official regulation text. The privacy test uses a GDPR scenario, so it was not run again.
 - **Not run again:** `third-party-risk-review`, `ai-governance-intake-review`, `audit-evidence-request`, and `control-framework-mapping`, which had small routing or reference additions on this date.
 
 ## Earlier Run: 2026-12-23

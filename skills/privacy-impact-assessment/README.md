@@ -26,7 +26,7 @@ A decision, a check of each data field against the purpose and notice, risks to 
 
 ## Limits
 
-This skill supports a privacy professional. It does not replace legal advice, and it does not decide which laws apply. Legal references were checked in December 2026.
+This skill supports a privacy professional. It does not replace legal advice, and it does not decide which laws apply. Legal references were checked in December 2026. The California section was checked against the state agency's regulation text.
 
 ## Data handling
 

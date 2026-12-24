@@ -37,12 +37,17 @@ A material change to an assessed project needs a new screen.
 
 ## California (CCPA Regulations)
 
-These rules took effect on January 1, 2026, for businesses that the CCPA covers.
+California Code of Regulations, title 11, sections 7150 to 7157. Checked against the state privacy agency's text effective October 29, 2026. The risk assessment rules apply from January 1, 2026, to businesses that the CCPA covers.
 
-- **When, section 7150:** before selling or sharing personal information; processing sensitive personal information, with limited exceptions for employment administration; using automated technology for a significant decision; certain profiling of workers, applicants, or students, or based on presence in a sensitive location; and using personal information to train certain decision, recognition, or profiling technology.
-- **Content, section 7152:** the specific purpose, categories of data, how the processing operates, benefits, negative impacts, safeguards, whether the business will go ahead, who contributed, and who reviewed and approved it.
-- **Timing:** before the processing starts. For processing that began before 2026 and continues, by December 31, 2027. Review at least every three years, and update within 45 calendar days of a material change.
-- **Submission:** summary information and an attestation go to the state privacy agency. For assessments done in 2026 and 2027, this is due by April 1, 2028.
+- **When, section 7150:** before selling or sharing personal information; processing sensitive personal information, with a limited exception for administering employee and contractor pay, benefits, and similar duties; using automated technology for a significant decision; inferring traits of an applicant, student, employee, or contractor from systematic observation; inferring traits from a person's presence in a sensitive location; and using personal information to train technology for significant decisions, identity verification, or physical or biological identification or profiling.
+- **Two definitions, section 7001:** sensitive personal information includes the personal information of consumers that the business knows are under 16, precise geolocation, and health information. A significant decision means one about financial or lending services, housing, education, employment or contracting, or healthcare services.
+- **Who, section 7151:** employees whose duties include the processing must take part.
+- **Content, section 7152:** a specific purpose; categories of data and the minimum needed; how the processing operates, including retention, number of people, disclosures, and recipients; specific benefits; negative impacts and their causes; safeguards; whether the business will go ahead; who contributed; and who reviewed and approved it, and when. Generic purposes such as "to improve our services" are not accepted. An approver must have authority to take part in the decision to start.
+- **Goal, section 7154:** to restrict or prohibit the processing if the risks to privacy outweigh the benefits.
+- **Timing, section 7155:** before the processing starts. For processing that began before January 1, 2026, and continues, by December 31, 2027. Review at least every three years. After a material change, update as soon as feasible and within 45 calendar days.
+- **Retention, section 7155:** keep every version while the processing continues, or for five years after completion, whichever is later.
+- **Reuse, section 7156:** one assessment may cover similar activities with similar risks. An assessment made for another law can be used if the missing items are added.
+- **Submission, section 7157:** a member of executive management submits summary information and an attestation to the agency. For assessments done in 2026 and 2027, this is due by April 1, 2028. After that, it is due by April 1 of the following year. The agency or the Attorney General can also require the full report within 30 calendar days.
 
 ## Other US Rules
 

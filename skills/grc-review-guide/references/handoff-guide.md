@@ -12,7 +12,7 @@
 | Owner | A named person or role, or "Not provided". |
 | Due | The date as recorded. Add "overdue" and the number of days if it has passed. |
 | Status | Open, In Progress, Ready for Validation, Risk Accepted, or Closed. Use "Recorded as Closed, carried as Open" when the closure has no validated evidence. |
-| Goes To | The next skill that must consider it. |
+| Goes To | The next skill that must consider it. List more than one only if they start together. |
 
 Keep related records linked: incident to change, risk to incident, exception to risk, and evidence to control.
 
@@ -22,14 +22,16 @@ Skills use different words for a decision. Use this table to decide what happens
 
 | Effect | Decisions that have it |
 |---|---|
-| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven, No Notice on Current Facts, Controlled, Report, No Action, Control Deficiency, Criterion Met |
-| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven, Prepare Notices, Partly Controlled, Report with Corrections, Plan, Monitor |
+| Proceed | Ready, Approve, Accept, Reliable, Effective, Ready to Use, Ready for Approval, Ready to Send, Proven, No Notice on Current Facts, Controlled, Report, No Action, Control Deficiency, Criterion Met, Continue, Dispose |
+| Proceed with tracked conditions | Ready with Conditions, Approve with Conditions, Conditionally Approve, Reliable with Exceptions, Effective with Exceptions, Usable with Corrections, Ready with Changes, Ready with Corrections, Partly Proven, Prepare Notices, Partly Controlled, Report with Corrections, Plan, Monitor, Treat by Date, Continue with Actions, Dispose in Part |
 | Act now, with a deadline | Notify Now, Act Now |
-| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine, Unproven, Cannot Conclude, Criterion at Risk |
-| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close, Falls Short, Not Controlled, Do Not Report |
+| Stop until supplied | Hold, Not Ready, Not Concluded, Not Assessed, Return for Revision, Cannot Determine, Unproven, Cannot Conclude, Criterion at Risk, Treat Before Go-Live, Do Not Dispose, Restrict |
+| Stop and redesign | Reject, Not Effective, Not Reliable, Decline, Do Not Close, Falls Short, Not Controlled, Do Not Report, Redesign, Exit |
 | Send to someone with authority | Escalate, Significant Deficiency, Material Weakness, Criterion Not Met |
 
 A condition is a finding. Carry it forward with an owner and a due date.
+
+For Restrict, the current service continues. Only growth, or the data or access that is limited, stops. For Dispose in Part, only the sets that are named may go.
 
 If a skill returns both a status and a decision, follow the decision. For example, Not Ready with Reject means stop and redesign.
 
@@ -44,6 +46,11 @@ If a skill returns both a status and a decision, follow the decision. For exampl
 - A closed patch ticket does not prove that the weakness is gone.
 - A severity rating does not fix the control.
 - An approved audit plan does not mean that every high risk is covered.
+- A completed risk assessment does not mean that the risks were treated or accepted.
+- An AI intake approval does not show that the model performs well.
+- A signed contract does not show that the vendor does what it says.
+- A clean SOC opinion does not mean that there were no exceptions.
+- A retention period that has ended does not permit deletion while a legal hold applies.
 - A completed backup does not prove that the service can be recovered.
 - A vendor approval does not replace a privacy assessment, and a privacy assessment does not approve the vendor.
 - An answer sent to a customer does not prove the control. It is a claim that needs evidence.

@@ -32,6 +32,9 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Recovery testing | A1.3 | A.5.30 | ID.IM-02 | CP-4 | DSS04 |
 | Continuity and recovery plans | CC9.1, CC7.5 | A.5.29, A.5.30 | ID.IM-04 | CP-2 | DSS04 |
 | Vendor risk | CC9.2 | A.5.19, A.5.20, A.5.22 | GV.SC-07 | SA-9, SR-6 | APO10 |
+| Security terms in vendor contracts | CC9.2 | A.5.20, A.5.23 | GV.SC-05 | SA-4, SA-9, SR-8 | APO09, APO10 |
+| Data classification | C1.1 | A.5.12, A.5.13 | ID.AM-05, ID.AM-07 | RA-2 | APO14 |
+| Retention and disposal | C1.2, CC6.5 | A.5.33, A.7.14, A.8.10 | ID.AM-08 | SI-12, MP-6 | APO14, DSS05 |
 | Privacy impact assessment | Privacy criteria (P series) | A.5.34 | GV.OC-03 | RA-8 | APO12, MEA03 |
 | Legal and regulatory requirements | CC3.4 | A.5.31 | GV.OC-03 | "-1" control in each family | MEA03 |
 | Control monitoring and evaluation | CC4.1 | Clause 9.2, A.5.35, A.5.36 | ID.IM-01 | CA-2, CA-7 | MEA01, MEA02 |
@@ -39,7 +42,7 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 
 The NIST SP 800-53 numbers were checked against NIST's published Release 5.2.0 catalog. The grouping by theme is this library's own judgment.
 
-A1 criteria apply only when Availability is in the SOC 2 scope.
+A1 criteria apply only when Availability is in the SOC 2 scope. C1 criteria apply only when Confidentiality is.
 
 ## Old to New References
 

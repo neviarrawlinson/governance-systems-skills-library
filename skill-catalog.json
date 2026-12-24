@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -152,6 +152,36 @@
       "category": "Regulatory Compliance",
       "maturity": "Advanced",
       "description": "Assesses what a new or changed law, regulation, standard, or regulator guidance means for an organization by confirming its legal status, whether it applies, each effective and compliance date, and the gaps in current controls, then builds a dated action plan. Use when a new rule, amendment, or law firm alert arrives, when checking a claim that a rule does not apply, or when planning to comply by a deadline."
+    },
+    {
+      "name": "risk-assessment",
+      "category": "Risk Governance",
+      "maturity": "Advanced",
+      "description": "Performs and reviews a risk assessment for a whole system, process, project, or change in the business by setting scope, building risk scenarios, rating inherent and residual risk from evidence, comparing the result with risk appetite, and choosing treatment. Use when asked what could go wrong with a system or project, when preparing a security risk assessment or risk analysis before go-live, or when checking a completed one for missed scenarios, credited controls that do not work, averaged scores, or acceptance by the wrong person."
+    },
+    {
+      "name": "ai-risk-assessment",
+      "category": "AI Governance",
+      "maturity": "Advanced",
+      "description": "Performs and reviews an in-depth risk and impact assessment of one AI system, model, or agent using NIST AI RMF and ISO/IEC 42001, testing accuracy claims, results by group, human oversight, agent permissions, prompt injection, vendor model changes, and monitoring. Use when an AI use case affects people, money, safety, or legal rights, when an AI system or agent acts on its own, when asked for an AI RMF or ISO 42001 risk or impact assessment, or when checking one before approval."
+    },
+    {
+      "name": "data-classification-retention-review",
+      "category": "Data Governance",
+      "maturity": "Advanced",
+      "description": "Classifies data and reviews how long it is kept and how it is destroyed, by finding the most sensitive element, tying each retention period to a rule and a start event, checking legal holds, and following copies into backups, exports, and vendors. Use when labeling a dataset or system, writing or checking a retention schedule, deciding whether old records can be deleted, reviewing a disposal request or certificate, or when someone proposes to keep everything."
+    },
+    {
+      "name": "vendor-contract-security-review",
+      "category": "Third-Party Risk",
+      "maturity": "Advanced",
+      "description": "Reviews the security, privacy, audit, breach notice, subcontractor, AI, liability, and exit terms in a vendor contract, compares them with the data and duties involved, finds conflicts between documents, and proposes wording. Use when checking an MSA, SaaS terms, DPA, BAA, security addendum, or order form before signature or renewal, when asking whether a vendor's breach notice or audit clause is good enough, or when a vendor's email promise differs from the contract."
+    },
+    {
+      "name": "vendor-monitoring-review",
+      "category": "Third-Party Risk",
+      "maturity": "Advanced",
+      "description": "Reviews vendors that are already approved and in use, by comparing what was approved with what happens today, checking SOC report coverage and exceptions, bridge letters, incidents, service levels, open conditions, subcontractor changes, access, and renewal dates. Use when a periodic or annual vendor review or a renewal decision is due, a new SOC 2 report or a vendor incident arrives, the way a vendor is used has changed, or someone asks whether a vendor monitoring program covers the right vendors."
     }
   ]
 }

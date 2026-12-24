@@ -31,6 +31,11 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `internal-audit-planning` | Yes | Yes |  |  |  |  |
 | `control-deficiency-evaluation` | Yes | Yes |  |  |  |  |
 | `regulatory-change-assessment` | Yes |  |  |  |  |  |
+| `risk-assessment` | Yes | Yes |  |  |  |  |
+| `ai-risk-assessment` | Yes | Yes |  | Yes |  |  |
+| `data-classification-retention-review` | Yes | Yes | Yes |  |  |  |
+| `vendor-contract-security-review` | Yes |  |  |  |  |  |
+| `vendor-monitoring-review` | Yes | Yes |  |  |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -321,6 +326,62 @@ Governance value:
 
 Turn a new rule into dated work before its deadlines.
 
+### `risk-assessment`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Show which risks are above appetite before a system goes live.
+
+### `ai-risk-assessment`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+- Detect
+
+Governance value:
+
+Base an AI decision on evidence of performance and on oversight that works.
+
+### `data-classification-retention-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+- Protect
+
+Governance value:
+
+Keep data as long as required, and no longer.
+
+### `vendor-contract-security-review`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Turn security needs into terms that can be enforced.
+
+### `vendor-monitoring-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Catch changes in a vendor before the renewal or an incident does.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -340,6 +401,11 @@ Turn a new rule into dated work before its deadlines.
 | Plan or scope an internal audit | `internal-audit-planning` |
 | Rate how serious a control failure is | `control-deficiency-evaluation` |
 | Assess a new law, rule, or standard | `regulatory-change-assessment` |
+| Assess the risks of a system or project | `risk-assessment` |
+| Assess an AI system or agent in depth | `ai-risk-assessment` |
+| Classify data or check retention and disposal | `data-classification-retention-review` |
+| Review security terms in a vendor contract | `vendor-contract-security-review` |
+| Review a vendor that is already in use | `vendor-monitoring-review` |
 
 ## Usage Note
 

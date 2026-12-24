@@ -13,7 +13,7 @@ Rate the harm to people, not to the organization. A fine or bad publicity is a b
 
 This skill does not give legal advice. It identifies which legal questions the privacy officer or counsel must answer, and states the facts they need.
 
-Use `third-party-risk-review` for the vendor's security and contract as a whole. Use `ai-governance-intake-review` for model quality, oversight, and AI terms. A project may need all three. Use `breach-notification-assessment` when personal data has already been exposed.
+Use `third-party-risk-review` for the vendor's security and contract as a whole. Use `ai-governance-intake-review` for an AI request, and `ai-risk-assessment` for model quality and oversight in depth. A project may need several of these. Use `data-classification-retention-review` to set retention periods or to decide whether data can be destroyed. Use `breach-notification-assessment` when personal data has already been exposed.
 
 ## Modes
 

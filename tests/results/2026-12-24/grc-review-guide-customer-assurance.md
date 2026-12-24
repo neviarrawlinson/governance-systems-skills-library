@@ -1,75 +1,87 @@
-You need four reviews now: a continuity review of the Booking Platform first, with the Tern Hotels questionnaire, the privacy assessment, and the VND-171 vendor review in parallel. A risk entry update follows. Do not send "Yes, tested and proven" for question 41, and do not run a vendor risk review for the questionnaire: Tern Hotels is your customer, not your vendor.
+Start with `business-continuity-review` for the Booking Platform. Start the Tern Hotels questionnaire, and the privacy and vendor reviews for VND-171, at the same time. Tern Hotels does not need a vendor risk review: it is your customer, and you are the one answering.
+
+Do not send "Yes, tested and proven" for question 41. The records say the opposite.
 
 ### Route Summary
 
-Mode: Carry Forward
-Start With: `business-continuity-review`
-Primary Reason: INC-4102 took 9 hours to recover against a 4-hour RTO. Question 41, the RISK-255 update, and the VND-171 block all depend on whether the platform can be recovered in time.
-New Connection Block: **Blocked** (VND-171 connects to the Booking Platform, which has RISK-255 open at High residual risk)
+Mode: Carry Forward  
+Start With: `business-continuity-review`  
+Primary Reason: Recovery took 9 hours against a 4-hour RTO (INC-4102). Question 41 and the next update to RISK-255 both depend on what this review concludes about recovery.  
+New Connection Block: **Blocked** (VND-171 connects to the Booking Platform, which has an open High residual risk, RISK-255)
 
 ### Review Path
 
 | Order | Skill | Why It Applies | Needs First | Status |
 |---|---|---|---|---|
-| - | `rca-governance-analysis` (INC-4102) | The outage RCA is complete and approved for closure. This does not prove that its corrective actions are done. | - | Done |
-| 1 | `business-continuity-review` (Booking Platform) | Recovery missed the RTO by 5 hours. | Recovery plan, INC-4102 recovery timeline, any recovery test records | Start Now |
-| 1 | `security-questionnaire-response` (Tern Hotels) | 60 questions are due November 13, 2026, in 4 days. | Nothing to start. Hold question 41, and any other answer on Booking Platform recovery, for the continuity review. | In Parallel |
-| 1 | `privacy-impact-assessment` (VND-171) | Guest names, email addresses, and stay history would go to a new vendor for a new purpose, loyalty scoring. | Purpose, data fields, and how scores are used. Result cannot be better than Hold while blocked. | In Parallel |
-| 1 | `third-party-risk-review` (VND-171) | A new analytics vendor would receive guest data. | Vendor name and security evidence. Recommendation cannot be better than Hold while blocked. | In Parallel |
-| 2 | `risk-register-builder` (RISK-255) | The existing risk must reflect the outage and the continuity result. Update it; do not open a duplicate. | Continuity review result | Waiting |
-| - | `breach-notification-assessment` (INC-4102) | No exposed data or regulated service is recorded. Start it at once if a customer contract, including Tern Hotels', requires outage notice, or if either fact changes. | Contract terms and the list of affected customers | If Needed |
-| - | `ai-governance-intake-review` (VND-171) | Applies only if the loyalty scoring uses AI or a model. | How the scoring works | If Needed |
-| - | `third-party-risk-review` (Tern Hotels) | Suggested by Sales. That skill judges your vendors' answers. Here you are the one answering, so `security-questionnaire-response` applies. | - | Not Needed |
+| - | `rca-governance-analysis` (INC-4102) | The outage was reviewed and the RCA approved for closure | Nothing | Done |
+| 1 | `business-continuity-review` (Booking Platform) | Recovery missed its target by 5 hours | Recovery plan, any test records, INC-4102 timeline | Start Now |
+| 1 | `security-questionnaire-response` (Tern Hotels) | Customer questionnaire, fixed due date of November 13, 2026 (4 days) | Nothing for the other questions, unless one also relies on recovery. Question 41 waits for the continuity review. | In Parallel |
+| 1 | `privacy-impact-assessment` (VND-171) | Guest names, emails, and stay history would be shared with a new vendor and used for scoring | Purpose, data fields, notice given to guests. Result cannot be better than Hold while blocked. | In Parallel |
+| 1 | `third-party-risk-review` (VND-171) | New analytics vendor | Vendor name and security evidence. Result cannot be better than Hold while blocked. | In Parallel |
+| 2 | `risk-register-builder` (RISK-255) | The existing entry must reflect the continuity result. Update it; do not open a new risk. | Continuity review result | Waiting |
+| - | `vendor-contract-security-review` (VND-171) | Applies when there is a draft contract or data processing terms. Signature waits for this, the vendor review, and the privacy assessment. | Draft contract | If Needed |
+| - | `ai-governance-intake-review` (VND-171) | Applies if the loyalty scoring uses AI or a model. If the score affects guests' prices or benefits, `ai-risk-assessment` may follow. | How the score is produced | If Needed |
+| - | `breach-notification-assessment` (INC-4102) | No exposed data or regulated service is recorded. Applies if a customer contract requires notice of an outage, or if those facts change. | Contract notice terms | If Needed |
+| - | `third-party-risk-review` (Tern Hotels) | Suggested by Sales. That review judges your vendors; Tern Hotels is a customer. | Nothing | Not Needed |
 
 ### Findings Carried Forward
 
 | Ref | Finding | Source | System | Residual Risk | Owner | Due | Status | Goes To |
 |---|---|---|---|---|---|---|---|---|
-| RISK-255 | The Booking Platform cannot be recovered within its target. INC-4102 supports this: 9 hours actual against a 4-hour RTO. | Risk register; INC-4102 | Booking Platform (production) | High | Platform Director | January 15, 2027 | Open | `business-continuity-review`, then `security-questionnaire-response`, `privacy-impact-assessment`, `third-party-risk-review`, and `risk-register-builder` |
+| RISK-255 | The Booking Platform cannot be recovered within its 4-hour target. Recovery took 9 hours on October 21, 2026. | Risk register; linked to INC-4102 | Booking Platform (production) | High | Platform Director | January 15, 2027 (not overdue) | Open | `business-continuity-review`, `security-questionnaire-response`, `privacy-impact-assessment`, `third-party-risk-review` |
 
-Closing INC-4102 does not close RISK-255.
+INC-4102 being approved for closure does not close RISK-255. It also does not show that the RCA's corrective actions are done. The missing privacy assessment and vendor evidence are paperwork for a new request, not findings.
 
 ### Blocks and Conflicts
 
 **Cannot be approved yet**
 
-- **Question 41 as drafted.** It is lifted when the continuity review confirms, from a recovery test or other evidence, that recovery within 4 hours is achievable. If the review does not finish by November 13, send the interim wording below.
-- **VND-171, sending guest data from the Booking Platform.** The block is lifted in one of two ways:
-  - *By a fix:* RISK-255 is closed with validated evidence, or its residual risk is lowered below High on a confirmed fact.
-  - *By acceptance:* an authorized person accepts RISK-255 in writing, and the acceptance is current and specifically covers this new connection.
+- **VND-171 connection, contract signature, and any transfer of real guest data.** Data that has been sent cannot be reliably recalled, so the transfer must also wait for the privacy and vendor reviews. Planned date: not provided.
+  - **Lifted by a fix:** RISK-255 is closed with validated evidence, such as a recovery test within 4 hours, or its residual risk is lowered below High on a confirmed fact.
+  - **Lifted by acceptance:** an authorized person accepts RISK-255 in writing, and the acceptance is current and specifically covers this connection.
+  - Lifting the block does not approve the request. The reviews must still be completed.
+  - **What may continue:** both reviews, contract negotiation, and work that does not touch the Booking Platform, such as a pilot with synthetic data.
+- **Effect on the open weakness:** nothing provided shows that the connection would lengthen recovery. It could add one more data feed to restore and check after an outage. The continuity review should confirm this.
+- **Question 41.** Hold this answer only. It is released when the continuity review gives a supported answer, or when the interim wording below is approved.
 
-  Lifting the block does not approve the request. The privacy and vendor reviews must still reach an acceptable result. Work with synthetic data that does not touch the Booking Platform may continue.
-- **Does VND-171 add to the open weakness?** Possibly. A new data feed could be one more dependency to restore in an outage. The continuity review should confirm this once the integration design is known.
+**Records that conflict**
 
-**Records that contradict each other**
+- Sales drafted "Yes, tested and proven." INC-4102 shows 9 hours against 4, and RISK-255 says the target cannot be met. No recovery test was provided.
 
-- Sales' draft says "Yes, tested and proven." RISK-255 says the platform cannot be recovered within its target, and INC-4102 took more than twice the RTO. No recovery test was provided.
+**Interim wording for question 41** (usable today, once the Platform Director confirms the facts and the release is approved)
 
-**Interim wording for question 41** (usable today, after approval by the Platform Director and whoever approves customer statements)
+> Not at present. In a production outage on October 21, 2026, recovery of the Booking Platform took 9 hours against our 4-hour recovery time objective. The gap is recorded as an open risk with a named owner. We are reviewing our recovery capability and can share the result when that review is complete.
 
-> "Not at this time. Our recovery time objective for the Booking Platform is 4 hours, and we cannot currently confirm recovery within that objective. This is a tracked risk with an assigned owner, and a recovery review is in progress. We will update this answer when the review is complete."
-
-Check first that the continuity review has started and that 4 hours is the RTO stated to Tern Hotels. Answers elsewhere in the questionnaire about recovery, availability, or incidents must agree with this one.
+Do not promise a fix date. January 15, 2027 is the due date of the risk entry, not a confirmed date for meeting the RTO.
 
 ### Handoff Note
 
-From: intake, following the completed RCA for INC-4102. To: `business-continuity-review`.
-References: INC-4102, RISK-255, VND-171, Tern Hotels questionnaire (question 41).
-Established: The production Booking Platform had an outage on October 21, 2026, caused by a failed storage volume. Recovery took 9 hours against a 4-hour RTO. The RCA is complete and approved for closure.
-Open: RISK-255, the platform cannot be recovered within its target; residual risk High; owner Platform Director; due January 15, 2027.
-Block: VND-171 is Blocked by RISK-255. It lifts on validated closure, a confirmed reduction below High, or a written, authorized, current acceptance that covers the new connection.
-Question to answer: Can the Booking Platform be recovered within 4 hours today, and what evidence shows it? If not, what gaps caused the extra 5 hours, and what must be fixed and tested? Give a preliminary answer on question 41 before November 13, 2026.
+```text
+From: intake, with the completed RCA for INC-4102. To: business-continuity-review.
+References: INC-4102, RISK-255, Tern Hotels questionnaire (question 41), VND-171.
+Established: The Booking Platform (production) had an outage on October 21, 2026,
+  caused by a failed storage volume. Recovery took 9 hours. The RTO is 4 hours.
+  The RCA is complete and approved for closure.
+Open: RISK-255, the platform cannot be recovered within its target. Residual risk
+  High. Owner: Platform Director. Due: January 15, 2027.
+  No recovery plan, recovery test, or corrective action status was provided.
+Block: Blocked for VND-171. Lifted when RISK-255 is closed with validated evidence,
+  lowered below High on a confirmed fact, or accepted in writing by an authorized
+  person for this connection.
+Question to answer: Can the Booking Platform be recovered within 4 hours today, and
+  what evidence shows it? If not, what must change? An answer is needed before
+  November 13, 2026 for question 41. If it is not ready, the interim wording is used.
+```
 
 ### Missing Information
 
-- **Recovery tests:** any record of a Booking Platform recovery test, with its date and result. Sales should supply the basis for "tested and proven."
-- **RCA corrective actions:** what they are, who owns them, and whether any has been validated.
-- **Outage details:** whether data was lost or exposed, whether a regulated service was disrupted, and which customers were affected.
-- **Contract terms:** whether Tern Hotels or other customers are owed outage notice or a committed recovery time.
-- **Detection:** whether monitoring or users found the outage first. If users did, a separate monitoring finding (SOC 2 CC7.2) is needed.
-- **VND-171:** vendor name, integration design, and whether the scoring uses AI.
-- **Risk acceptance:** whether any written acceptance of RISK-255 exists.
+- Any recovery test for the Booking Platform, with its date and result. This could change question 41 and the rating.
+- Whether the RCA's corrective actions are done, and whether data was lost.
+- Who detected the outage. If users reported it before monitoring did, a separate monitoring finding (SOC 2 CC7.2) is needed.
+- The RTO stated to Tern Hotels, and whether its contract or others require notice of an outage.
+- Whether any written acceptance of RISK-255 exists.
+- VND-171: vendor name, how the score is produced and used, whether a contract is drafted, and the planned start date.
 
 ### Recommended Next Action
 
-The Platform Director should start the `business-continuity-review` today, November 9, and give the questionnaire owner a preliminary answer on question 41 by November 12 (recommended date). Until then, Sales should not send the drafted answer.
+The Platform Director should start the `business-continuity-review` today, with the recovery plan, test records, and INC-4102 timeline (recommended owner and date). Sales should withdraw the draft answer to question 41 now.

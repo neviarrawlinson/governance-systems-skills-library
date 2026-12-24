@@ -31,6 +31,11 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `internal-audit-planning` | Internal Audit | Builds and reviews risk-based audit plans and scopes single audits, checking coverage, independence, hours, reliance, and board approval. |
 | `control-deficiency-evaluation` | Control Assurance | Evaluates how serious a control failure is, including SOX severity levels, IT general controls, combined deficiencies, and SOC 2 criteria. |
 | `regulatory-change-assessment` | Regulatory Compliance | Confirms the status, applicability, dates, and duties of a new or changed rule, compares them with current controls, and builds a dated plan. |
+| `risk-assessment` | Risk Governance | Rates the risks of a whole system, process, or project from evidence, compares them with risk appetite, and says what must be treated before go-live. |
+| `ai-risk-assessment` | AI Governance | Assesses one AI system or agent in depth with NIST AI RMF and ISO/IEC 42001, testing accuracy claims, results by group, human oversight, and permissions. |
+| `data-classification-retention-review` | Data Governance | Sets the sensitivity level of data, ties each retention period to a source and start event, and decides whether data can be destroyed now. |
+| `vendor-contract-security-review` | Third-Party Risk | Checks security, privacy, breach notice, audit, liability, and exit terms in a vendor contract, finds conflicts, and proposes wording. |
+| `vendor-monitoring-review` | Third-Party Risk | Reviews approved vendors by comparing approved use with current use, testing assurance evidence, incidents, and service levels, and protecting renewal dates. |
 
 ## Skill folder standard
 

@@ -11,6 +11,8 @@ Use this skill to produce a policy that people can follow, that an auditor can t
 
 Use `policy-exception-review` for a request to depart from a policy. Use `control-framework-mapping` to map policy requirements to frameworks in detail.
 
+Use `data-classification-retention-review` to set or check the periods in a retention schedule.
+
 ## Modes
 
 - **Draft:** Write a new document from the user's facts. Use placeholders for what is missing.

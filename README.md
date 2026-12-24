@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-30-teal)
+![Skills](https://img.shields.io/badge/skills-33-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -127,6 +127,9 @@ This is not a generic framework reference library. This project is workflow-cent
 - Classifying data and deciding when it can be destroyed
 - Checking the security terms in vendor contracts
 - Reviewing vendors after they are approved
+- Checking whether security training reaches people and changes behavior
+- Testing whether an asset inventory can be relied on
+- Giving a board a true and short account of risk
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -169,9 +172,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.8.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.9.0)
 
-Current release: **v1.8.0 - Risk, Data, and Vendor Skills**
+Current release: **v1.9.0 - Training, Asset, and Board Skills**
 
 ## Getting Started
 
@@ -242,6 +245,9 @@ Current plugin-supported skill areas include:
 - Data classification, retention, and disposal
 - Vendor contract security review
 - Ongoing vendor monitoring
+- Security awareness training review
+- Asset inventory review
+- Board risk reporting
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -321,11 +327,15 @@ Included test cases:
 - [Data classification and retention Test Case](tests/test-case-data-classification-retention.md)
 - [Vendor contract security Test Case](tests/test-case-vendor-contract-security.md)
 - [Vendor monitoring Test Case](tests/test-case-vendor-monitoring.md)
+- [Security awareness training Test Case](tests/test-case-security-awareness-training.md)
+- [Asset inventory Test Case](tests/test-case-asset-inventory.md)
+- [Board risk reporting Test Case](tests/test-case-board-risk-reporting.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
 - [GRC Review Guide Incident Obligations Test Case](tests/test-case-review-guide-incident-obligations.md)
 - [GRC Review Guide Vendor and AI Test Case](tests/test-case-review-guide-vendor-and-ai.md)
+- [GRC Review Guide Board and Assets Test Case](tests/test-case-review-guide-board-and-assets.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -355,8 +365,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **30 Claude-compatible GRC skills** organized as reusable skill folders
-- **30 tested output examples** using realistic governance scenarios
+- **33 Claude-compatible GRC skills** organized as reusable skill folders
+- **33 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -400,6 +410,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `data-classification-retention-review` | Data Governance | Sets the sensitivity level of data, ties each retention period to a source and start event, and decides whether data can be destroyed now. |
 | `vendor-contract-security-review` | Third-Party Risk | Checks security, privacy, breach notice, audit, liability, and exit terms in a vendor contract, finds conflicts, and proposes wording. |
 | `vendor-monitoring-review` | Third-Party Risk | Reviews approved vendors by comparing approved use with current use, testing assurance evidence, incidents, and service levels, and protecting renewal dates. |
+| `security-awareness-training-review` | Security Awareness | Checks who should be trained against who was, tests completion and phishing claims, matches content to incidents and roles, and separates attendance from changed behavior. |
+| `asset-inventory-review` | Asset Management | Compares an asset inventory with independent sources in both directions, measures coverage, and decides whether patching, audits, and filings can rely on it. |
+| `board-risk-reporting` | Executive Reporting | Drafts and checks board risk papers by tracing each figure to a record, showing risks above appetite, and stating the decision that directors must make. |
 
 ## Potential Use Cases
 
@@ -435,6 +448,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Labeling data, or deciding whether old records can be deleted | `data-classification-retention-review` |
 | Checking whether a vendor contract protects you before signature | `vendor-contract-security-review` |
 | Deciding whether an approved vendor should continue or renew | `vendor-monitoring-review` |
+| Reporting training completion or phishing results, or planning next year's program | `security-awareness-training-review` |
+| Deciding whether an asset inventory is complete enough to rely on | `asset-inventory-review` |
+| Writing or checking a risk paper for a board or committee | `board-risk-reporting` |
 
 ## Tested Skill Output
 
@@ -470,6 +486,9 @@ The library includes tested output examples using realistic governance scenarios
 - [Data classification and retention Tested Output](tests/results/2026-12-24/data-classification-retention-review.md)
 - [Vendor contract security Tested Output](tests/results/2026-12-24/vendor-contract-security-review.md)
 - [Vendor monitoring Tested Output](tests/results/2026-12-24/vendor-monitoring-review.md)
+- [Security awareness training Tested Output](tests/results/2026-12-24/security-awareness-training-review.md)
+- [Asset inventory Tested Output](tests/results/2026-12-24/asset-inventory-review.md)
+- [Board risk reporting Tested Output](tests/results/2026-12-24/board-risk-reporting.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -643,7 +662,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 30 skills
+- Tested skill output examples for all 33 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

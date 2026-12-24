@@ -66,6 +66,9 @@ Use the skill that best matches the workflow you are trying to complete.
 | Classify data or check retention and disposal | `data-classification-retention-review` |
 | Review security terms in a vendor contract | `vendor-contract-security-review` |
 | Review a vendor that is already in use | `vendor-monitoring-review` |
+| Check or plan security awareness training | `security-awareness-training-review` |
+| Check whether an asset inventory is complete | `asset-inventory-review` |
+| Write or check a risk report for the board | `board-risk-reporting` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

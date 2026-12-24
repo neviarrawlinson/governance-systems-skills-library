@@ -36,6 +36,9 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `data-classification-retention-review` | Data Governance | Sets the sensitivity level of data, ties each retention period to a source and start event, and decides whether data can be destroyed now. |
 | `vendor-contract-security-review` | Third-Party Risk | Checks security, privacy, breach notice, audit, liability, and exit terms in a vendor contract, finds conflicts, and proposes wording. |
 | `vendor-monitoring-review` | Third-Party Risk | Reviews approved vendors by comparing approved use with current use, testing assurance evidence, incidents, and service levels, and protecting renewal dates. |
+| `security-awareness-training-review` | Security Awareness | Checks who should be trained against who was, tests completion and phishing claims, matches content to incidents and roles, and separates attendance from changed behavior. |
+| `asset-inventory-review` | Asset Management | Compares an asset inventory with independent sources in both directions, measures coverage, and decides whether patching, audits, and filings can rely on it. |
+| `board-risk-reporting` | Executive Reporting | Drafts and checks board risk papers by tracing each figure to a record, showing risks above appetite, and stating the decision that directors must make. |
 
 ## Skill folder standard
 

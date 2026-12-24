@@ -50,11 +50,15 @@ The evaluation framework checks whether skill outputs:
 - [Data classification and retention Test Case](test-case-data-classification-retention.md)
 - [Vendor contract security Test Case](test-case-vendor-contract-security.md)
 - [Vendor monitoring Test Case](test-case-vendor-monitoring.md)
+- [Security awareness training Test Case](test-case-security-awareness-training.md)
+- [Asset inventory Test Case](test-case-asset-inventory.md)
+- [Board risk reporting Test Case](test-case-board-risk-reporting.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
 - [GRC Review Guide Incident Obligations Test Case](test-case-review-guide-incident-obligations.md)
 - [GRC Review Guide Vendor and AI Test Case](test-case-review-guide-vendor-and-ai.md)
+- [GRC Review Guide Board and Assets Test Case](test-case-review-guide-board-and-assets.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

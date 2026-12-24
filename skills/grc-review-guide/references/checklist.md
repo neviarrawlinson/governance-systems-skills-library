@@ -11,6 +11,8 @@
 - [ ] An incident that may have exposed data has a notification assessment that starts now.
 - [ ] A new vendor, a contract, and an approved vendor each went to the right vendor review.
 - [ ] A high-impact AI use has an AI risk assessment after intake.
+- [ ] A figure that depends on an untested asset list waits for the asset review.
+- [ ] A paper for a board goes to `board-risk-reporting`, and works back from the date that papers are due.
 - [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 

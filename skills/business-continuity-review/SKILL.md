@@ -63,6 +63,8 @@ Rate each service:
 
 If more than one applies, use the one lowest in this list. State the facts behind the others.
 
+A dependency's own recovery target counts as design evidence. If a disaster would take the dependency down too, and its target is longer than the service's RTO, the service Falls Short. If you do not know whether steps run in sequence or at the same time, show both totals, rate on the shorter one, and say what the longer one would change.
+
 ## Decision Standards
 
 - **Approve:** Every critical service is Proven, and any remaining risk is accepted by someone with authority.
@@ -75,7 +77,7 @@ If both Hold and Reject apply, use Reject and list the missing items as well.
 
 A target may be relaxed only by the business owner, on the basis of the BIA. Do not recommend changing a target only because the design misses it.
 
-Rate overall risk with the organization's scale. If none is provided, use Critical when a critical service Falls Short on MTD or has no recoverable backup, High when it Falls Short on RTO or RPO or is Unproven, Medium when it is Partly Proven, and Low when it is Proven. If a service is not stated to be critical, say which assumption you used.
+Rate overall risk with the organization's scale. If none is provided, use Critical when a critical service Falls Short on MTD or has no recoverable backup, High when it Falls Short on RTO or RPO or is Unproven, or when backups are not known to be separate from production, Medium when it is Partly Proven, and Low when it is Proven. If a service is not stated to be critical, say which assumption you used.
 
 ## Required Output Format
 
@@ -85,6 +87,7 @@ Service:
 Mode: Plan Review / Test Review / Both  
 Recovery Capability: Proven / Partly Proven / Unproven / Falls Short  
 Overall Risk: Low / Medium / High / Critical  
+Urgent Items:  
 Recommended Decision: Approve / Conditionally Approve / Hold / Reject / Escalate  
 Primary Reason:
 
@@ -131,8 +134,9 @@ Provide one clear next action and who should take it.
 - For several services, give each one its own rows and rating, and base the decision on the weakest critical service.
 - Do not invent targets, test results, recovery times, vendor commitments, owners, or approvals.
 - Write "Not provided" for a missing value, and do not estimate it from industry averages.
-- Treat an isolated backup problem as urgent. Report it first, and do not wait for the plan review to finish.
+- If production and its backups could be destroyed together, treat that as urgent. List it under Urgent Items, and do not make it wait for the plan review or for the Recommended Next Action.
 - Leave passwords, home phone numbers, and exact site security details out of the output.
+- If the user asked a direct question, answer it in one or two sentences above the first heading.
 - Label recommended owners and dates as recommendations, not facts.
 
 ## Reference Files

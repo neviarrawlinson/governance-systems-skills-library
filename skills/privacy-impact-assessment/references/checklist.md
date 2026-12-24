@@ -32,5 +32,5 @@
 
 - [ ] The DPO or privacy officer's advice is recorded, or listed as missing.
 - [ ] The approver is independent of the project and can stop it.
-- [ ] High residual risk is escalated, with regulator consultation raised where GDPR may apply.
+- [ ] A High risk that a design change could remove is a Reject. One that stays High after every reasonable safeguard is an Escalate, with regulator consultation raised where GDPR may apply.
 - [ ] No legal conclusion is presented as settled.

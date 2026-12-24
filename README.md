@@ -324,7 +324,7 @@ These mappings are intended to show practical alignment, not to replace formal a
 ## Project Highlights
 
 - **20 Claude-compatible GRC skills** organized as reusable skill folders
-- **Output examples for all 20 skills** using realistic governance scenarios
+- **20 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -404,10 +404,10 @@ The library includes tested output examples using realistic governance scenarios
 - [Audit finding and remediation Tested Output](tests/results/2026-12-23/audit-finding-remediation.md)
 - [User access review Tested Output](tests/results/2026-12-23/user-access-review.md)
 - [Policy writing and review Tested Output](tests/results/2026-12-23/policy-writing-review.md)
-- [GRC review guide Tested Output](tests/results/2026-12-23/grc-review-guide.md)
-- [Business continuity Example Output, not yet blind tested](tests/results/2026-12-24/business-continuity-review.md)
-- [Privacy impact assessment Example Output, not yet blind tested](tests/results/2026-12-24/privacy-impact-assessment.md)
-- [Security questionnaire Example Output, not yet blind tested](tests/results/2026-12-24/security-questionnaire-response.md)
+- [GRC review guide Tested Output](tests/results/2026-12-24/grc-review-guide.md)
+- [Business continuity Tested Output](tests/results/2026-12-24/business-continuity-review.md)
+- [Privacy impact assessment Tested Output](tests/results/2026-12-24/privacy-impact-assessment.md)
+- [Security questionnaire Tested Output](tests/results/2026-12-24/security-questionnaire-response.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -581,7 +581,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Skill output examples for all 20 skills. The three newest have not had a blind test run yet.
+- Tested skill output examples for all 20 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

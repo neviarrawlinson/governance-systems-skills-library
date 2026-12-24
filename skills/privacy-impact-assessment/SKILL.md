@@ -70,7 +70,7 @@ If the user does not say which, use Review when an assessment is provided. Other
 
 If both Hold and Reject apply, use Reject and list the missing items as well.
 
-If processing has already started, state this first. Recommend a pause for the part that causes the High risk, or for all of it when the parts cannot be separated. Ask privacy counsel what must happen with the data already collected. An assessment that is finished later does not repair the earlier period.
+If processing has already started, say so in one or two sentences above the first heading. Include any effect that people feel now, such as a blocked booking, and who should review it. Recommend a pause for the part that causes the High risk, or for all of it when the parts cannot be separated. Ask privacy counsel what must happen with the data already collected. An assessment that is finished later does not repair the earlier period.
 
 ## Required Output Format
 
@@ -90,15 +90,19 @@ Primary Reason:
 |---|---|---|
 |  |  |  |
 
+Use Yes, No, or Cannot Determine.
+
 ### Data and Purpose Check
 
 | Data | Source | Purpose | Needed? | Matches Notice? | Shared With | Retention |
 |---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |
 
-### Contradictions
+Include data that the project creates, such as scores. If only part of the notice was provided, write "Not shown" for the uses it does not cover.
 
-List each statement in the material that disagrees with another. Give both versions. Write "None found" if there are none.
+### Contradictions and Governance Gaps
+
+List each statement in the material that disagrees with another, and give both versions. Then list governance gaps, such as missing advice or an approver who owns the project. Write "None found" if there are none.
 
 ### Risks to People
 
@@ -111,6 +115,8 @@ List each statement in the material that disagrees with another. Give both versi
 | Change | Risk It Reduces | Before Launch? | Owner / Reviewer |
 |---|---|---|---|
 |  |  |  |  |
+
+End with two lines: "Expected residual risk after these changes", as a forecast, and "Information still missing".
 
 ### Questions for Privacy Counsel or the DPO
 
@@ -129,7 +135,8 @@ Provide one clear next action and who should take it.
 - Do not invent data fields, legal bases, notices, consent, approvals, or advice from a DPO.
 - Do not state that a use is lawful or unlawful. State which requirement appears to apply and what conflicts with it.
 - Which laws apply depends on facts such as location, size, and sector. If these are missing, say "may apply" and ask.
-- Planned safeguards do not lower the current residual risk. Give the expected rating after the change separately.
+- Planned safeguards do not lower the current residual risk. A safeguard that is claimed without evidence does not lower it either. Record it as claimed.
+- If a risk affects adults and children, rate the more serious case.
 - When a contract and an assessment disagree, use the version that is worse for people until it is resolved.
 - Ask for descriptions of data, not real records. If real personal data is provided, do not repeat it.
 - Label recommended owners and dates as recommendations, not facts.

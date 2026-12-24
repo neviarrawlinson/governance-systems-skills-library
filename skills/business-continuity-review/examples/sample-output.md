@@ -6,6 +6,7 @@ Service: Order Desk
 Mode: Both  
 Recovery Capability: Partly Proven  
 Overall Risk: Medium  
+Urgent Items: None  
 Recommended Decision: Conditionally Approve. First condition: confirm an owner and a deadline for each gap below.  
 Primary Reason: The test restored the service for real users within the targets, but it did not measure detection and declaration time, and it left out label printing.
 

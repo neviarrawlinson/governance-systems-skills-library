@@ -1,19 +1,25 @@
 # Governance Skills Evaluation Results
 
-## Author Check: 2026-12-24
+## Latest Run: 2026-12-24
 
-Three new skills and a third `grc-review-guide` test were checked. **These were not blind runs.** The Claude session that wrote the skills and the expected findings also wrote these outputs, so the results show what the instructions are meant to produce. They do not show how reliably a new session follows them. They are not included in the totals below, and are not scored.
+The three new skills and `grc-review-guide` were run blind, twice. All six tests reached the expected decision in both runs. In the second run, the outputs covered 57 of 57 expected findings.
 
-| Skill | Test Case | Expected Decision | Output |
-|---|---|---|---|
-| business-continuity-review | [Business continuity](test-case-business-continuity.md) | Reject, Falls Short | [Output](results/2026-12-24/business-continuity-review.md) |
-| privacy-impact-assessment | [Privacy impact assessment](test-case-privacy-impact-assessment.md) | Reject, High risk to people, pause the pilot | [Output](results/2026-12-24/privacy-impact-assessment.md) |
-| security-questionnaire-response | [Security questionnaire](test-case-security-questionnaire.md) | Reject the draft, provide truthful answers | [Output](results/2026-12-24/security-questionnaire-response.md) |
-| grc-review-guide | [GRC review guide, customer assurance](test-case-review-guide-customer-assurance.md) | Start with continuity review, connection Blocked | [Output](results/2026-12-24/grc-review-guide-customer-assurance.md) |
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| business-continuity-review | [Business continuity](test-case-business-continuity.md) | Match: Reject, Falls Short | 10 of 10 | [Output](results/2026-12-24/business-continuity-review.md) |
+| privacy-impact-assessment | [Privacy impact assessment](test-case-privacy-impact-assessment.md) | Match: Reject, High, pause the pilot | 11 of 11 | [Output](results/2026-12-24/privacy-impact-assessment.md) |
+| security-questionnaire-response | [Security questionnaire](test-case-security-questionnaire.md) | Match: Reject the draft | 10 of 10 | [Output](results/2026-12-24/security-questionnaire-response.md) |
+| grc-review-guide | [GRC review guide](test-case-review-guide.md) | Match: start with change review, Blocked | 9 of 9 | [Output](results/2026-12-24/grc-review-guide.md) |
+| grc-review-guide | [Carry forward](test-case-review-guide-carry-forward.md) | Match: start with finding remediation, Blocked | 8 of 8 | [Output](results/2026-12-24/grc-review-guide-carry-forward.md) |
+| grc-review-guide | [Customer assurance](test-case-review-guide-customer-assurance.md) | Match: start with continuity review, Blocked | 9 of 9 | [Output](results/2026-12-24/grc-review-guide-customer-assurance.md) |
 
-`grc-review-guide`, `third-party-risk-review`, `ai-governance-intake-review`, `audit-evidence-request`, and `control-framework-mapping` had small routing or reference additions on this date. Their earlier tests were not run again.
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run.
+- **What the first run found:** the testers reached the right decisions, but reported unclear instructions. The skills now say where to put urgent items, how to rate a slow dependency, how to treat claimed safeguards, when a draft answer is untrue, which answers can go in a partial response, and how to number parallel reviews.
+- **Still a judgment call:** whether a discussion exercise counts as a yearly recovery test, whether a privacy trigger applies when the data is not described, and how many linked failures to record as separate findings. None changed a decision.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores.
+- **Not run again:** `third-party-risk-review`, `ai-governance-intake-review`, `audit-evidence-request`, and `control-framework-mapping`, which had small routing or reference additions on this date.
 
-## Last Blind Run: 2026-12-23
+## Earlier Run: 2026-12-23
 
 All 17 skills that existed on this date reached the expected decision. The outputs covered 139 of 141 expected findings.
 

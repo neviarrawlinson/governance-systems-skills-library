@@ -1,57 +1,80 @@
-**Do not send this draft.** Four of the Yes or No answers are contradicted by your own records. The replacements below are truthful, and most can still go out tomorrow. A fix planned for later does not make an answer true today.
+We can't say yes to all of these: your records contradict five of the draft answers, and a plan to fix something before go-live does not make a Yes true today. You can still send something tomorrow: replacements for questions 1, 2, 4, and 7 are ready for Security to approve, and the rest can follow.
 
 ### Response Summary
 
-Requester and Purpose: Ardent Freight, purchase due diligence  
+Requester and Purpose: Ardent Freight, customer security questionnaire for a purchase. NDA signed. Whether the answers will be attached to the contract is not stated.  
 Product or Service in Scope: Quillstone Reporting  
-Mode: Both  
+Mode: Both (seven drafts checked, one blank answer written)  
 Due: November 4, 2026  
-Answer Count: Supported 1 / Qualified 4 / Gap 1 / Commitment 1 / Not Applicable 0 / Needs Owner 1 (total 8)  
+Answer Count: Supported 1 / Qualified 3 / Gap 2 / Commitment 1 / Not Applicable 0 / Needs Owner 1 (total 8)  
 Release Decision: **Reject**  
-Primary Reason: The draft says No to a question about incidents, but a customer data incident took place in March 2026. Answers 1, 4, and 7 are also untrue.
+Primary Reason: Answers 1, 2, 4, 6, and 7 are untrue as written. Also missing: confirmation of backup encryption (3), and approvals for the breach notice term (5), the incident wording (6), and the disaster recovery answer (8).
 
 ### Answers
 
+Send only the Proposed Answer column, and only after the approvals below. The other columns are internal.
+
 | # | Question | Proposed Answer | Status | Draft Check | Evidence | Reason |
 |---|---|---|---|---|---|---|
-| 1 | MFA for all production access? | Partially. MFA is enforced for all employees. It is not yet enforced for contractor VPN access to production. | Qualified | **Untrue** | Sign-in report, October 2026 | FND-2026-031 is open. "All" is not true. Security should approve the wording, because it describes a weakness. |
-| 2 | Current SOC 2 Type II report? | We have a SOC 2 Type II report for July 1, 2025 to June 30, 2026, covering the Security criteria. Quillstone Reporting was not in the scope of that report. | Qualified | Correct | SOC 2 report | SOC 2 is a report, not a certification. The product being bought is out of scope, and the period ended four months ago. |
-| 3 | All data encrypted at rest, including backups? | [Awaiting confirmation from the cloud platform owner] | Needs Owner | Correct | Cloud settings, October 2026 | The production database uses 256-bit AES. Nothing covers backups. Also confirm that this database serves Quillstone Reporting. |
-| 4 | Penetration test every 12 months? | No. Our most recent penetration test was on September 22, 2025. | Gap | **Untrue** | Penetration test record | The test is more than 13 months old, and no other is scheduled. Do not attach the full report. |
-| 5 | Breach notice within 24 hours? | Our standard agreement provides for notice within 72 hours. We can discuss a different period as part of the contract. | Commitment | Correct | Standard contract | 24 hours is a new promise. Legal must approve this answer. |
-| 6 | Customer data incident in the past 24 months? | [Awaiting approved wording from Security and Legal] | Supported | **Untrue** | INC-2044, March 2026 | One customer could see another's files for 6 hours. The honest answer is Yes. |
-| 7 | Data stored only in the United States? | No. Our service is hosted in the United States. Our support ticket tool is hosted in Ireland, and can hold files that you attach to a support request. | Qualified | **Untrue** | Subprocessor list | "Only" is not true |
-| 8 | Disaster recovery tested every year? | Partially. We held a discussion-based recovery exercise in February 2026. It did not include a technical restore or failover test. | Qualified | Correct (was blank) | Exercise record, February 2026 | The 2025 answer to this customer said "twice a year". The records provided do not support it. |
+| 1 | Is MFA enforced for all access to production? | Partially. MFA is enforced for employees. It is not currently enforced for contractor remote access to production. | Qualified | **Untrue** | Sign-in report, October 2026; FND-2026-031 (open) | One exception makes "all" untrue. If another control protects contractor access, Security can add it. None is on record. |
+| 2 | Do you have a current SOC 2 Type II report? | No, not for Quillstone Reporting. We have a SOC 2 Type II report for July 1, 2025 to June 30, 2026, covering the Security criteria, but Quillstone Reporting is outside its scope. | Gap | **Untrue** | SOC 2 Type II report, scope section | The report does not cover the product being bought, and its period has ended. SOC 2 is also a report, not a certification. No other independent assurance for Reporting was provided. |
+| 3 | Is all customer data encrypted at rest, including backups? | [Awaiting confirmation from Cloud Infrastructure Lead] | Needs Owner | **Correct** | Cloud settings, October 2026 (production database only) | The production database is encrypted with 256-bit AES. Nothing shows whether backups or other stores, such as files, are encrypted. The record does not disprove the Yes, but does not support it. |
+| 4 | Do you perform a penetration test at least every 12 months? | No. Our most recent penetration test was on September 22, 2025, which is more than 12 months ago. | Gap | **Untrue** | Penetration test record, September 22, 2025 | The test is over 13 months old and the next is not scheduled. Do not say one is planned. The record does not say whether the test covered Reporting. The full report must not be attached without Security's approval. |
+| 5 | Will you notify us of a breach within 24 hours? | [Awaiting approval from Legal] Our standard contract provides for breach notice within 72 hours. | Commitment | **Correct** | Standard contract, breach notice term | A Yes would promise more than the standard contract. Legal must approve any change to 24 hours. Remove the bracketed text once approved. |
+| 6 | Have you had a security incident affecting customer data in the past 24 months? | [Awaiting approved wording from Security and Legal] | Supported | **Untrue** | INC-2044, March 2026 (closed) | One customer could see another customer's files for 6 hours. That fits the question and falls within 24 months. "Closed" does not make the answer No. The facts are established, but the wording is not approved. |
+| 7 | Is our data stored only in the United States? | No. Our hosting is in the United States. Our support ticket tool is in Ireland and can hold attachments that customers send to support. | Qualified | **Untrue** | Subprocessor list | The Ireland location makes "only" untrue. |
+| 8 | Do you test your disaster recovery plan every year? | Partially. We held a tabletop disaster recovery exercise in February 2026. We do not have a restore or failover test on record. | Qualified | **Correct** (blank) | Tabletop exercise record, February 2026 | One discussion exercise does not show recovery works, or that testing happens every year. The 2025 answer to Ardent, "twice a year", has no support in these records. |
 
 ### Internal Only: Issues to Fix
 
 | Issue | Questions Affected | Required Action | Owner / Reviewer |
 |---|---|---|---|
-| Contractor VPN has no MFA (FND-2026-031) | 1 | Agree on a fix date. Share a date with the customer only if the owner approves it. | Finding owner: Not provided |
-| No penetration test is scheduled | 4 | Schedule one, with Quillstone Reporting in scope | Recommended: Security |
-| No restore or failover test on record | 8 | Plan a test. Use `business-continuity-review` to assess the result. | Recommended: Infrastructure |
-| The 2025 recovery answer may have been wrong | 8 | Look for evidence. Legal decides how to correct it with the customer. | Recommended: Security and Legal |
-| Quillstone Reporting is outside the SOC 2 scope | 2 | Decide what other assurance to offer | Recommended: Compliance |
-| The incident answer was drafted as No | 6 | Check whether the same answer went to other customers | Recommended: Security and Legal |
+| Contractor VPN access to production has no MFA (FND-2026-031) | 1 | Enforce MFA, then update the answer with evidence | Security |
+| Reporting is outside the SOC 2 scope, and the period has ended | 2 | Decide whether to add Reporting to the next examination. A bridge letter would not fix the scope gap. | Compliance Lead / Security |
+| Backup encryption is not confirmed | 3 | Provide current backup settings, and confirm all other places Reporting stores customer data | Cloud Infrastructure Lead / Security |
+| Penetration test is overdue | 4 | Schedule a test that covers Reporting | Security |
+| Draft promises 24-hour breach notice | 5 | Approve the 72-hour wording, or negotiate a different term | Legal |
+| Draft denies a recorded incident | 6 | Agree on the facts and wording. Confirm whether Reporting or Ardent was affected, and whether any required notices were sent. | Security and Legal |
+| Support attachments can be held in Ireland | 7 | Check that the contract and any data location terms match this answer | Legal / Security |
+| No restore or failover test on record | 8 | Schedule one and keep the results | Cloud Infrastructure Lead |
+| The 2025 answer, "twice a year", appears to be wrong | 8 | Look for evidence behind it, then decide how to tell Ardent. Do not change it silently. Compare the other 2025 answers too. | Security and Legal |
 
 ### Approvals Needed
 
-- Security and Legal: the wording of answer 6. Also check that the affected customers were told as their contracts require.
-- Legal: answer 5, and how to handle the conflict in answer 8.
-- Security: the wording of answers 1 and 4, and any document that is shared.
+| Approval | Who Gives It | Answers Waiting |
+|---|---|---|
+| Corrected wording | Security | 1, 2, 4, 7 |
+| Backup encryption facts, then the wording | Cloud Infrastructure Lead, then Security | 3 |
+| Breach notice term, and the wording | Legal and Security | 5 |
+| Incident wording | Security and Legal | 6 |
+| Disaster recovery wording, and how to correct the 2025 answer | Security and Legal | 8 |
+| Whole response, if it will be attached to the contract | Legal | All |
+
+**What can go tomorrow:** answers 1, 2, 4, and 7, once Security approves them. Add 5 and 8 only if their reviewers also approve in time. Hold 3 and 6 until the bracketed text is replaced with approved wording. If the answers will be attached to the contract, Legal must clear them first.
 
 ### Documents to Share
 
 | Document | Share? | Condition |
 |---|---|---|
-| SOC 2 Type II report | Yes, after approval | Under the signed NDA. Say clearly that the product is out of scope. |
-| Full penetration test report | **No** | Offer a summary if Security approves |
-| Subprocessor list | Yes, after approval | Confirm that it is current |
+| SOC 2 Type II report | Only if Ardent asks | The NDA is signed. Use the approved sharing method, and state that Reporting is out of scope. |
+| Full penetration test report | No | Remove the attachment. Security's approval is required. |
+| Penetration test summary or tester's letter | Possibly | Security confirms that one exists, what it covers, and that it can be shared. State the test date. |
+| FND-2026-031 and INC-2044 records | No | Needs approval from Security and Legal |
 
 ### Cover Note
 
-> Thank you for your questions about Quillstone Reporting. We have attached the answers that we have confirmed. We are still confirming some answers, including questions 3 and 6, and will send them separately. We are happy to discuss any answer with your security team.
+For use once Security approves answers 1, 2, 4, and 7. Update the numbers if more are approved.
+
+> Hello,
+>
+> Attached are our responses to questions 1, 2, 4, and 7 of your security questionnaire for Quillstone Reporting. Where a control is only partly in place, or our independent report does not cover this product, the answer says so.
+>
+> Questions 3, 5, 6, and 8 are still under internal review. We will send those answers once they are confirmed.
+>
+> If any of these topics is a requirement for your review, please let us know so that we can discuss it.
+>
+> Quillstone Software
 
 ### Recommended Next Action
 
-The Sales owner should stop the draft from going out, and ask Security and Legal today for the wording of question 6. Then send the approved answers tomorrow as a partial response.
+The Sales lead should send the replacement answers for 1, 2, 4, and 7 to Security for approval today, and send questions 5, 6, and 8 to Security and Legal in the same message.

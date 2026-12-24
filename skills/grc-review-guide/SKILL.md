@@ -60,7 +60,7 @@ If the user asks for the reviews as well as the path, return this output first. 
 
 Before any vendor, platform, integration, AI, or privacy review of a new connection, look for open findings on the systems it would connect to.
 
-- **Blocked:** A production system in the request has an unresolved finding or risk with High or Critical residual risk. The intake review may proceed In Parallel, but its recommendation cannot be better than Hold. If both Blocked and Cannot Determine apply, use Blocked.
+- **Blocked:** A production system in the request has an unresolved finding or risk with High or Critical residual risk. The intake review may proceed In Parallel, but its recommendation cannot be better than Hold. The same limit applies to a privacy assessment of that connection. If both Blocked and Cannot Determine apply, use Blocked.
 - **Clear:** No such finding exists in the records provided, and the systems are named.
 - **Cannot Determine:** The systems, the residual rating, or the finding status is missing. Treat this as Blocked until it is supplied.
 - **Not Applicable:** The request involves no new connection.
@@ -69,7 +69,7 @@ A finding's severity is not its residual risk. If only a severity is recorded, w
 
 State whether the new connection would add to the open weakness, such as another service account on a system where service accounts have no owners.
 
-A fix lifts the block when the finding is closed with validated evidence, or its residual risk is lowered below High on a confirmed fact. When several findings are open on the system, each one must be closed, rated below High, or covered by an acceptance. Risk acceptance lifts it only when an authorized person accepted the risk in writing, the acceptance is current, and it covers the new connection. A general acceptance made before the connection was proposed does not. Work that does not touch the affected system, such as a pilot with synthetic data, may continue.
+A fix lifts the block when the finding is closed with validated evidence, or its residual risk is lowered below High on a confirmed fact. An open finding on the system that is not rated gives Cannot Determine, so it holds the block too. When several findings are open on the system, each one must be closed, rated below High, or covered by an acceptance. Risk acceptance lifts it only when an authorized person accepted the risk in writing, the acceptance is current, and it covers the new connection. A general acceptance made before the connection was proposed does not. Work that does not touch the affected system, such as a pilot with synthetic data, may continue.
 
 ## Required Output Format
 
@@ -86,7 +86,7 @@ New Connection Block: Blocked / Clear / Cannot Determine / Not Applicable
 |---|---|---|---|---|
 |  |  |  |  |  |
 
-Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. If a review must run again, add a second row and mark it "(repeat)".
+Use these statuses: Done, Start Now, In Parallel, Waiting, If Needed, or Not Needed. Put "-" in Order for Done, If Needed, and Not Needed, and number the rest by when they can start. Reviews that can start at the same time share a number. Start With is the one that other results depend on, even when another has the nearer deadline. If a review must run again, add a second row and mark it "(repeat)".
 
 ### Findings Carried Forward
 
@@ -112,6 +112,9 @@ Provide one clear next action and who should take it.
 
 ## Operating Guidance
 
+- If the user asked a direct question, answer it in one or two sentences above the first heading.
+- If the same skill applies to one item and not to another, use two rows and name the item in each.
+- Record missing paperwork for a new request, such as vendor evidence, under Needs First or Missing Information. It is not a finding.
 - Keep the path short. Three reviews that matter are better than ten that might.
 - For a single follow-on review, keep every heading and use one line in each.
 - Do not invent findings, ratings, owners, dates, references, or completed reviews.

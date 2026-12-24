@@ -30,9 +30,10 @@ One trigger from the first list is enough for a full assessment.
 | Appointment time and clinic name | Scheduling system | Remind the patient | Yes | Yes | Texting vendor | 30 days |
 | Type of treatment | Scheduling system | None stated | **No** | Not clearly. The form mentions appointments, not treatment details. | Texting vendor | 30 days |
 
-### Contradictions
+### Contradictions and Governance Gaps
 
-None found between documents. The treatment type does not fit the stated purpose, which is only to remind.
+- Contradictions: None found between documents. The treatment type does not fit the stated purpose, which is only to remind.
+- Governance gap: The privacy officer has not been consulted, and no approver is named.
 
 ### Risks to People
 
@@ -42,8 +43,6 @@ None found between documents. The treatment type does not fit the stated purpose
 | A text goes to an old or wrong number | Patients who changed numbers | Medium | Medium | Medium | None described | Medium |
 | The vendor exposes or reuses messages | All patients | Medium | Low | Low | Contract ban on own use, and 30-day deletion | Low |
 
-Expected after the changes below: Low.
-
 ### Required Changes
 
 | Change | Risk It Reduces | Before Launch? | Owner / Reviewer |
@@ -52,6 +51,9 @@ Expected after the changes below: Low.
 | Confirm the mobile number at each visit | Texts to the wrong person | Yes | Recommended: clinic managers |
 | Record the privacy officer's advice | Approval without required review | Yes | Privacy officer |
 | Test that STOP works and stays in effect | Loss of control | Yes | Recommended: project lead |
+
+Expected residual risk after these changes: Low. This is a forecast.  
+Information still missing: the privacy officer's advice, the approver, and how mobile numbers are kept current.
 
 ### Questions for Privacy Counsel or the DPO
 

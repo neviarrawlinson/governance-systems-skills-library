@@ -80,4 +80,4 @@ Checked in December 2026. Ask counsel which ones apply. State law differs.
 | NIST SP 800-53 Rev. 5 | AU-11 audit record retention, SI-12 information management and retention |
 | SOC 2 | C1.1 when Confidentiality is in scope |
 
-The Sedona guide and the antitrust and SEC items come from published summaries, not the full text.
+The Sedona guide comes from published summaries, not the full text. The antitrust item comes from the agencies' own announcement, and the SEC proposal from the Federal Register. ISO and SOC 2 references come from published guides.

@@ -78,7 +78,7 @@ Checked in December 2026. Ask counsel which rules apply.
 | PCI DSS v4.0.1 | Requirement 12.8.4: monitor providers' compliance at least once every 12 months |
 | FTC Safeguards Rule | 16 CFR 314.4(f)(3): reassess providers periodically, based on risk |
 | New York, 23 NYCRR 500.11 | Periodic assessment of providers, based on risk |
-| HIPAA | A signed agreement is required. A pattern of violations that you know of calls for action, 45 CFR 164.504(e)(1). |
+| HIPAA | A signed agreement is required. If you know of a pattern of activity by the vendor that is a material breach of it, take reasonable steps to end the breach. If they fail, end the contract, if feasible. 45 CFR 164.504(e)(1)(ii). A vendor has the same duty over its subcontractors, (e)(1)(iii). |
 | CCPA regulations | Section 7051(c): a business that never enforces its contract or tests the vendor may lose a defense |
 | US banks and credit unions | The 2023 interagency guidance covers ongoing monitoring. A replacement was proposed in September 2026 and was not final in December. |
 | EU, DORA | Articles 28 to 30: register of ICT contracts, concentration risk, exit plans, and monitoring rights |

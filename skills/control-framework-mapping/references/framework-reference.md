@@ -51,7 +51,7 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Control monitoring and evaluation | CC4.1 | Clause 9.2, A.5.35, A.5.36 | ID.IM-01 | CA-2, CA-7 | MEA01, MEA02 |
 | Reporting and fixing deficiencies | CC4.2 | Clause 10.2 | ID.IM-01, ID.RA-06 | CA-5 | MEA02 |
 
-The NIST SP 800-53 numbers were checked against NIST's published Release 5.2.0 catalog. The grouping by theme is this library's own judgment.
+The NIST SP 800-53 numbers were checked against NIST's published Release 5.2.0 catalog. The CSF 2.0 numbers were checked against NIST's published catalog too. The SOC 2, ISO, and COBIT numbers were not checked against the licensed texts. The grouping by theme is this library's own judgment.
 
 A1 criteria apply only when Availability is in the SOC 2 scope. C1 criteria apply only when Confidentiality is.
 

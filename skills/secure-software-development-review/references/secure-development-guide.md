@@ -66,6 +66,6 @@ Checked in December 2026. Ask counsel which rules apply.
 | ISO/IEC 27001:2022 Annex A | A.8.4 access to source code, A.8.25 to A.8.31 secure development, testing, outsourced work, and separate environments, A.8.32 change management, A.8.33 test information |
 | SOC 2 | CC8.1 changes, CC7.1 detection of new weaknesses, CC6.8 unauthorized software |
 
-PCI DSS, ISO, SOC 2, SLSA, and Cyber Resilience Act references come from published guides, not the official text.
+ISO and SOC 2 references come from published guides, not the licensed text. The others were checked against the official text in December 2026.
 
 An actively exploited weakness starts the EU clock. A weakness that was only found by your own test does not, unless there is reliable evidence that someone used it.

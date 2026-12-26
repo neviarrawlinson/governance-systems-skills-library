@@ -69,11 +69,11 @@ Checked in December 2026. Ask counsel which rules apply.
 | SOC 2 | CC1.4 and CC2.2 |
 | PCI DSS v4.0.1 | 12.6.2 review the program at least every 12 months. 12.6.3 train at hire and at least every 12 months. 12.6.3.1 include phishing and social engineering. 12.6.3.2 include acceptable use. |
 | HIPAA Security Rule, 45 CFR 164.308(a)(5) | A program for all workforce members, including management. No fixed interval. |
-| HIPAA Privacy Rule, 45 CFR 164.530(b) | Train the workforce for their functions. New members within a reasonable time. Document it. |
+| HIPAA Privacy Rule, 45 CFR 164.530(b) | Train the workforce for their functions. New members within a reasonable time. When a policy changes materially, also train the people it affects within a reasonable time. Document it. A final rule published November 19, 2026, needs compliance by July 19, 2027, so check whether your policies must change. |
 | FTC Safeguards Rule, 16 CFR 314.4(e) | Awareness training for staff, updated for the risks in the risk assessment, and ongoing training for security staff |
 | New York, 23 NYCRR 500.14(a)(3) | At least yearly for all personnel. Must include social engineering and reflect the risk assessment. |
 | EU, NIS2 Article 20(2) | Members of management bodies must be trained. Regular training for employees is encouraged. National law sets the detail. |
 | EU, DORA Article 5(4) | Members of the management body keep their knowledge of ICT risk current, with regular training |
-| EU AI Act Article 4 | Amended by Regulation (EU) 2026/1744, in force since July 2026. Providers and deployers take measures to support AI literacy. No set level per person is guaranteed. Read from published guides, not from the Official Journal. |
+| EU AI Act Article 4 | Amended by Regulation (EU) 2026/1744, in force since July 2026. Providers and deployers take measures to support AI literacy. No set level per person is guaranteed. |
 
 "Workforce" under HIPAA includes contractors, trainees, and volunteers whose work is under the organization's direct control, whether or not it pays them.

@@ -101,4 +101,4 @@ Checked in December 2026. Ask counsel which rules apply.
 | ISO/IEC 27001:2022 Annex A | A.5.24 planning, A.5.26 response, A.5.27 learning, A.5.28 collection of evidence |
 | SOC 2 | CC7.3 evaluate events, CC7.4 respond, CC7.5 recover |
 
-PCI DSS, DORA, ISO, and SOC 2 references come from published guides, not the official text.
+ISO and SOC 2 references come from published guides, not the licensed text. The others were checked against the official text in December 2026. The July 2027 date for the HIPAA proposal comes from legal summaries.

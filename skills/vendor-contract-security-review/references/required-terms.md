@@ -18,6 +18,8 @@ Applies when a vendor creates, receives, maintains, or transmits protected healt
 
 A separate rule, 45 CFR 164.410, sets the vendor's outer limit for telling the covered entity about a breach: without unreasonable delay, and no later than 60 days after discovery. A contract can and usually should be shorter. The covered entity's own deadlines to patients and HHS, and state breach laws, are listed in `breach-notification-assessment`. If that skill is not at hand, leave them to counsel.
 
+**Rule change to check:** HHS published a final rule that amends the HIPAA Privacy Rule on November 19, 2026. It takes effect on January 19, 2027, and compliance is due by July 19, 2027. It does not change the contract terms in 164.504(e), but it changes uses, disclosures, and access rights that a contract may describe. A contract in place before November 19, 2026, and not renewed or modified from January 19 to July 19, 2027, has more time: until it is renewed or modified on or after July 19, 2027, or until January 18, 2028, whichever is first. Ask counsel whether your contracts need new wording.
+
 ## GDPR, Article 28
 
 Applies when a processor handles personal data for a controller. The contract must set out the subject, duration, nature, and purpose, the type of data, and the people concerned. The processor must:

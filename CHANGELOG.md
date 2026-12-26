@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Changed
+
+- Ran the ten skills reworded in v1.11.1 blind again. All reached the expected decision. Results are in `tests/`.
+- `vendor-contract-security-review` now sends a claimed but missing security report to `third-party-risk-review`, and asks whether the vendor may de-identify the data.
+
 ## v1.11.1 - Reference Accuracy Check
 
 ### Fixed

@@ -1,6 +1,31 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-24, v1.11.0
+## Latest Run: 2026-12-26, After the Reference Check
+
+The ten skills whose guides were reworded in v1.11.1 were run blind again, each with its own test case. All ten reached the expected decision. The first outputs covered 122 of 125 expected findings. One skill was then fixed and run again, which brings the total to 124 of 125.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| vulnerability-management-review | [Vulnerability management](test-case-vulnerability-management.md) | Match: Not Controlled, Do Not Report | 10 of 10 | [Output](results/2026-12-26/vulnerability-management-review.md) |
+| breach-notification-assessment | [Breach notification](test-case-breach-notification.md) | Match: Notify Now | 12 of 12 | [Output](results/2026-12-26/breach-notification-assessment.md) |
+| vendor-monitoring-review | [Vendor monitoring](test-case-vendor-monitoring.md) | Match: Restrict | 13 of 13 | [Output](results/2026-12-26/vendor-monitoring-review.md) |
+| encryption-key-management-review | [Encryption and key management](test-case-encryption-key-management.md) | Match: Not Adequate, do not send | 13 of 14 | [Output](results/2026-12-26/encryption-key-management-review.md) |
+| data-classification-retention-review | [Data classification and retention](test-case-data-classification-retention.md) | Match: Dispose in Part | 12 of 12 | [Output](results/2026-12-26/data-classification-retention-review.md) |
+| vendor-contract-security-review | [Vendor contract security](test-case-vendor-contract-security.md) | Match: Not Ready | 13 of 13 (11 of 13 before the fix) | [Output](results/2026-12-26/vendor-contract-security-review.md) |
+| security-awareness-training-review | [Security awareness training](test-case-security-awareness-training.md) | Match: Not Effective | 13 of 13 | [Output](results/2026-12-26/security-awareness-training-review.md) |
+| privacy-impact-assessment | [Privacy impact assessment](test-case-privacy-impact-assessment.md) | Match: Reject, High, pause the pilot | 11 of 11 | [Output](results/2026-12-26/privacy-impact-assessment.md) |
+| ai-risk-assessment | [AI risk assessment](test-case-ai-risk-assessment.md) | Match: Reject, Critical | 13 of 13 | [Output](results/2026-12-26/ai-risk-assessment.md) |
+| asset-inventory-review | [Asset inventory](test-case-asset-inventory.md) | Match: Not Reliable | 14 of 14 | [Output](results/2026-12-26/asset-inventory-review.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The prompts and expected findings were not changed.
+- **The two gaps in the contract output:** it did not say that judging the missing SOC 2 report belongs to the vendor review, and it did not say that removing identities from health data is itself a use that needs permission. The first of these was also missed in the v1.8.0 run. The skill now asks both questions. The output shown is from the run after the fix.
+- **The finding not fully covered:** the encryption output says that the FIPS 140-2 certificate is historical and avoids the claim, but does not say that it is accepted only for existing federal systems.
+- **Unclear instructions that remain:** the testers noted places where a skill leaves a choice open, such as how to date a notice that depends on another notice, and how to rate an asset type that is missing from an inventory. They did not change a decision. These were not fixed in this round.
+- **Date difference:** the contract test is set in September 2026, before the HIPAA rule of November 19, 2026, that the guide now mentions. Both runs noticed this and did not rely on the rule.
+- **Limits:** the same Claude session edited the guides and scored the outputs. A person has not reviewed the scores. Each skill has one test case.
+- **Not run again:** the five skills where only a source note changed, and all `grc-review-guide` test cases.
+
+## Earlier Run: 2026-12-24, v1.11.0
 
 The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 56 of 56 expected findings.
 

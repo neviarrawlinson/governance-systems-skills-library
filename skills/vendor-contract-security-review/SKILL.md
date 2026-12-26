@@ -27,6 +27,7 @@ This skill does not give legal advice and does not review price or general comme
 ### Security
 - Is there a specific duty, such as named controls or a standard? "Industry standard" and "commercially reasonable" are hard to enforce alone.
 - Must the vendor keep a SOC 2 or ISO 27001 report current and share it?
+- Has the vendor claimed a report or certificate without giving it? Ask for it, and say that judging it belongs to `third-party-risk-review`. A contract clause does not replace that review.
 
 ### Incident Notice
 - What event triggers notice, and what starts the clock? "After confirmation" lets the vendor decide when the clock starts.
@@ -35,6 +36,7 @@ This skill does not give legal advice and does not review price or general comme
 
 ### Data Use
 - May the vendor use the data for its own purposes, such as analytics or AI training? Look at definitions such as "Usage Data" and "Aggregated Data".
+- May the vendor remove identities from the data and keep the result? For HIPAA data, that step is itself a use, so the BAA must permit it. Ask for the method, and send the question to counsel.
 - Where is the data, and may that change?
 
 ### Subcontractors

@@ -95,14 +95,14 @@ Checked in December 2026. Ask counsel which rules apply.
 |---|---|
 | HIPAA Security Rule | Encryption at rest, 45 CFR 164.312(a)(2)(iv), and in transit, 164.312(e)(2)(ii). Both are "addressable": do it, or document why not and use a fair alternative. A 2025 proposal would make encryption required. It is not final, and is projected for July 2027. |
 | HIPAA breach rules | Notice duties apply to "unsecured" health information. If the key was exposed too, the encryption may not count. Notice is due without unreasonable delay, and within 60 days of discovery, so an old exposure may already be late. Ask counsel today. |
-| New York, 23 NYCRR 500.15 | Encrypt nonpublic information in transit over external networks and at rest, to industry standards. At rest only, the CISO may approve another control in writing, reviewed at least yearly. |
-| FTC Safeguards Rule, 16 CFR 314.4(c)(3) | Encrypt customer information in transit over external networks and at rest, or use other controls approved by the Qualified Individual |
+| New York, 23 NYCRR 500.15 | Encrypt nonpublic information in transit over external networks and at rest, to industry standards. At rest only, and only where encryption is infeasible, the CISO may approve another control in writing, reviewed at least yearly. |
+| FTC Safeguards Rule, 16 CFR 314.4(c)(3) | Encrypt customer information in transit over external networks and at rest. Where that is infeasible, use other controls that the Qualified Individual reviews and approves. |
 | GDPR Article 32 | Names encryption as an example of a suitable measure, based on risk |
 | PCI DSS v4.0.1 | 3.5.1 make stored card numbers unreadable. 3.5.1.2 disk encryption alone is not enough except on removable media. 3.6 and 3.7 protect and manage keys. 4.2.1 strong cryptography on open networks. 4.2.1.1 inventory of trusted keys and certificates. 12.3.3 review cipher suites and protocols at least every 12 months. |
-| EU, Delegated Regulation 2024/1774 under DORA | Article 7: manage keys through their life, replace lost or exposed keys, and keep a register of certificates |
+| EU, Delegated Regulation 2024/1774 under DORA | Article 7: manage keys through their life, replace lost or exposed keys, and keep a register of certificates, at least for assets that support critical or important functions |
 | NIST SP 800-53 Rev. 5 | SC-8 in transit, SC-12 key management, SC-12(1) availability if keys are lost, SC-13 cryptography, SC-17 certificates, SC-28 at rest |
 | NIST CSF 2.0 | PR.DS-01 data at rest, PR.DS-02 data in transit, PR.DS-11 backups |
 | ISO/IEC 27001:2022 Annex A | A.8.24 use of cryptography |
 | SOC 2 | CC6.1 encryption and keys, CC6.7 data in transit |
 
-PCI DSS, DORA, ISO, and SOC 2 references come from published guides, not the official text.
+ISO and SOC 2 references come from published guides, not the licensed text. The others were checked against the official text in December 2026. The July 2027 date for the HIPAA proposal comes from legal summaries.

@@ -12,14 +12,14 @@ Checked in December 2026. This is a starting list, not a complete one. Laws and 
 | HIPAA, 45 CFR 164.404, people | Covered entities | Breach of unsecured protected health information | Known, or would have been known with reasonable diligence | Without unreasonable delay, and within 60 calendar days |
 | HIPAA, 164.406, media | Covered entities | More than 500 residents of one state or jurisdiction | Same | Same |
 | HIPAA, 164.408, HHS | Covered entities | Any breach | Same | 500 or more people: at the same time as notice to people. Fewer: within 60 days after the calendar year ends. |
-| HIPAA, 164.410, covered entity | Business associates | Same | Known to the business associate | Without unreasonable delay, and within 60 calendar days |
+| HIPAA, 164.410, covered entity | Business associates | Same | Known to the business associate, or would have been known with reasonable diligence | Without unreasonable delay, and within 60 calendar days |
 | SEC Form 8-K, Item 1.05 | US public companies | A cybersecurity incident that the company determines is material | The materiality determination, which must be made without unreasonable delay | 4 business days |
 | SEC Regulation S-P | Broker-dealers, funding portals, investment companies, registered advisers, transfer agents | Unauthorized access to sensitive customer information, unless an investigation finds that substantial harm is not reasonably likely | Awareness that access occurred or is reasonably likely | People: 30 days. Service providers tell the firm within 72 hours. |
 | FTC Safeguards Rule, 16 CFR 314.4(j) | Non-bank financial institutions under FTC authority | Unencrypted information of 500 or more consumers acquired without authorization | Discovery, by any employee, officer, or agent other than the person who caused it | FTC: 30 days |
 | Bank regulators, such as 12 CFR 304.23 | Banking organizations | An incident that materially disrupts, or is reasonably likely to disrupt, services or operations | The bank's determination | 36 hours |
 | Bank service providers, such as 12 CFR 304.24 | Service providers to banks | Disruption of covered services for 4 or more hours, or reasonably likely | The provider's determination | As soon as possible |
 | New York DFS, 23 NYCRR 500.17 | DFS covered entities | A reportable cybersecurity incident, including at a service provider | The determination that it occurred | 72 hours. An extortion payment: 24 hours, and a written explanation within 30 days. |
-| New York General Business Law 899-aa | Owners of New York residents' private information | Unauthorized access or acquisition | Discovery | People: 30 days. The attorney general and state agencies are also notified. |
+| New York General Business Law 899-aa | Owners of New York residents' private information | Unauthorized access or acquisition | Discovery | People: 30 days. The attorney general and state agencies are also notified. A HIPAA covered entity that must notify HHS also tells the attorney general within 5 business days of doing so. |
 | New York 899-aa(3) | Holders of data for an owner | Same | Discovery | Owner: immediately, and within 30 days |
 | California Civil Code 1798.82 | Owners of California residents' personal information | Acquisition of unencrypted data, or encrypted data with its key | Discovery or notification of the breach | People: 30 calendar days, with exceptions for law enforcement needs and for finding the scope and restoring the system. More than 500 residents: attorney general within 15 calendar days of notifying people. |
 | California 1798.82(b) | Holders of data for an owner | Same | Discovery | Owner: immediately |
@@ -74,7 +74,7 @@ A delay applies only to the duties whose own rule allows it. It does not pause a
 
 ## Where These Were Checked
 
-The federal rules, New York law, GDPR, and SEC form were checked against published text of the rules. The California timing was checked against law firm summaries of SB 446, because the state's site was not reachable. The CIRCIA and EU items come from news and legal summaries.
+The federal rules, New York law, California Civil Code, GDPR, and SEC form were checked against published text of the rules in December 2026. For CIRCIA, no final rule was found in the Federal Register, and the White House review comes from news summaries. The Council's EU position was confirmed in its published text for the high risk threshold. The 96 hours come from legal summaries.
 
 ## Control References
 

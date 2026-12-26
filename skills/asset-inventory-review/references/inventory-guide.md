@@ -83,4 +83,4 @@ Checked in December 2026. Ask counsel which rules apply.
 | New York, 23 NYCRR 500.17(b) | By April 15 each year, certify material compliance for the prior calendar year, or acknowledge in writing what was not met. It is signed by the highest-ranking executive and the CISO. |
 | FTC Safeguards Rule, 16 CFR 314.4(c)(2) | Identify and manage data, personnel, devices, systems, and facilities by importance |
 | HIPAA Security Rule | No inventory rule by name today. The risk analysis must cover all electronic health information, which needs one. A January 2025 proposal would require an inventory and a network map, updated at least every 12 months. It is not final. |
-| EU, DORA Article 8 | Identify, classify, and document ICT assets and functions. Review at least yearly. Assess legacy systems at least yearly. |
+| EU, DORA Article 8 | Identify, classify, and document ICT assets and functions. Review at least yearly. Assess legacy systems at least yearly, except in microenterprises. |

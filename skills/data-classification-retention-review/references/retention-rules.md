@@ -18,7 +18,8 @@ If a minimum and a maximum both apply, keep the data for the minimum and then de
 |---|---|---|
 | HIPAA policies, procedures, and required documentation | 6 years from creation or from the last effective date, whichever is later | 45 CFR 164.316(b)(2)(i) and 164.530(j). This is not a period for medical records. State law usually sets those. |
 | Payroll records | At least 3 years from the last entry | 29 CFR 516.5 (FLSA) |
-| Records that explain pay rates, such as job evaluations and wage tables | At least 2 years | 29 CFR 516.6, and EEOC guidance |
+| Wage rate tables | At least 2 years from their last effective date | 29 CFR 516.6(a)(2) |
+| Job evaluations, and other records that explain a pay difference between sexes | At least 2 years | 29 CFR 1620.32(c) |
 | Personnel and hiring records, private employers | 1 year from the record or the action. For someone dismissed, 1 year from the dismissal. | 29 CFR 1602.14 |
 | Personnel records related to a discrimination charge | Until final disposition of the charge or the lawsuit, including appeals | 29 CFR 1602.14 |
 | Workpapers and related records of the auditor of a public company | 7 years after the audit or review ends. Binds the audit firm. | 17 CFR 210.2-06 |

@@ -38,7 +38,7 @@ NIST publishes a crosswalk between AI RMF 1.0 and ISO/IEC 42001. In broad terms,
 
 ## EU AI Act, Regulation (EU) 2024/1689
 
-Amended by Regulation (EU) 2026/1744, in force from July 27, 2026.
+Amended by Regulation (EU) 2026/1744, in force from July 27, 2026. Dates and articles below were checked in the Official Journal in December 2026.
 
 - High-risk uses listed in Annex III apply from **December 2, 2027**. High-risk AI inside products covered by Annex I applies from **August 2, 2028**. Older sources give August 2026 and August 2027.
 - The delay covers the high-risk rules. Other duties have their own dates, and the list of banned practices already applies.
@@ -50,7 +50,7 @@ Amended by Regulation (EU) 2026/1744, in force from July 27, 2026.
 
 SB 26-189 was signed on May 14, 2026, and replaced the 2024 Colorado AI Act (SB 24-205). Its main duties start on **January 1, 2027**. It covers technology that processes personal data and materially influences a decision about access, eligibility, or pay in education, employment, housing, financial or lending services, insurance, health care, or essential government services and benefits.
 
-- Users of the technology give notice at the point of interaction, explain an adverse decision within 30 days, allow correction and meaningful human review, and keep records for three years.
+- Users of the technology give notice at the point of interaction, explain an adverse decision within 30 days, allow correction and, where commercially reasonable, meaningful human review, and keep records for three years.
 - Do not cite the duties of the 2024 act. The attorney general's rules were still in progress in late 2026.
 
 ## California

@@ -79,4 +79,4 @@ Checked in December 2026. Ask counsel which rules apply.
 | ISO/IEC 27001:2022 Annex A | A.7.1 perimeters, A.7.2 entry, A.7.4 monitoring, A.7.5 physical and environmental threats, A.7.7 clear desk and screen, A.7.9 assets off premises, A.7.10 storage media, A.7.11 utilities, A.7.14 disposal |
 | SOC 2 | CC6.4 physical access, CC6.5 disposal of assets, A1.2 environmental protection when Availability is in scope |
 
-PCI DSS, ISO, and SOC 2 references come from published guides, not the official text.
+ISO and SOC 2 references come from published guides, not the licensed text. The others were checked against the official text in December 2026.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v1.11.1 - Reference Accuracy Check
+
 ### Fixed
 
 - Compared the legal and framework references with the official texts where they could be opened, and tightened the wording in 10 guides.

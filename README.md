@@ -178,9 +178,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.11.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.11.1)
 
-Current release: **v1.11.0 - Records, Physical, and Software Security Skills**
+Current release: **v1.11.1 - Reference Accuracy Check**
 
 ## Getting Started
 

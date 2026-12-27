@@ -31,7 +31,7 @@ When adding new skills:
 
 1. Add the skill folder under `skills/`.
 2. Add a tested output example.
-3. Update the skill list in `index.html` and `site/index.html`.
+3. Update the skill list in `index.html` and `site/index.html`. If the tested output is not at `skills/<name>/examples/tested-output.md`, set `output` to its path so the card link works.
 4. Update `skill-catalog.json` if applicable.
 5. Rerun validation and packaging workflows.
 

@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Claude-compatible GRC skills library for Governance Systems Engineering, audit readiness, change governance, RCA, vendor risk, AI governance, and executive reporting."
+    content="Claude-compatible GRC skills library for Governance Systems Engineering, audit readiness, change governance, RCA, vendor risk, AI governance, cloud security, privacy, fraud risk, insider risk, certification readiness, and executive reporting."
   />
 
   <style>
@@ -528,7 +528,8 @@
           <h1>Governance Systems Skills Library</h1>
           <p>
             Practical Claude-compatible GRC skills that turn governance expectations into repeatable,
-            testable, audit-ready workflows.
+            testable, audit-ready workflows. They cover change, audit, vendor, and AI governance, plus
+            cloud security, privacy, fraud, insider risk, and certification readiness.
           </p>
 
           <div class="hero-actions">
@@ -596,6 +597,8 @@
           <h2>Searchable GRC skill cards</h2>
           <p>
             Explore the skills by category, view the source folders, or open tested output examples.
+            Newer areas include cloud security, security monitoring, incident response, privacy, fraud risk,
+            insider risk, legal holds, and certification readiness.
           </p>
         </div>
 
@@ -624,7 +627,8 @@
             <h3>Skills</h3>
             <p>
               Forty-five Claude-compatible GRC skills for change governance, CAB readiness, RCA analysis,
-              audit evidence, third-party risk, AI governance, and executive reporting.
+              audit evidence, third-party risk, AI governance, cloud and software security, privacy,
+              business continuity, fraud and insider risk, certification readiness, and executive reporting.
             </p>
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/tree/main/skills" target="_blank" rel="noopener">View Skills</a>
           </div>
@@ -633,7 +637,8 @@
             <h3>Commands</h3>
             <p>
               Claude Code-ready command workflows for reviewing changes, preparing CAB summaries,
-              assessing vendors, reviewing AI intake, and summarizing governance metrics.
+              assessing vendors, reviewing AI intake, and summarizing governance metrics, plus one that
+              picks the right review when you are not sure where to start.
             </p>
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/tree/main/commands" target="_blank" rel="noopener">View Commands</a>
           </div>
@@ -666,7 +671,8 @@
           <h2>Mapped to recognizable GRC control themes</h2>
           <p>
             Framework mappings show how the skills support practical control activities across
-            audit readiness, change governance, incident response, vendor risk, and AI governance.
+            audit readiness, change governance, incident response, vendor risk, AI governance,
+            cloud security, privacy, fraud, and insider risk.
           </p>
         </div>
 
@@ -700,6 +706,14 @@
           <p>
             Demo resources show how the library can support practical GRC workflows from intake
             through review, risk documentation, evidence, and executive reporting.
+          </p>
+          <p>
+            For newer areas, read a tested output:
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/cloud-security-configuration-review.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">cloud security</a>,
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-24/privacy-impact-assessment.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">privacy</a>,
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/fraud-risk-assessment.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">fraud risk</a>,
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/insider-risk-program-review.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">insider risk</a>, or
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/certification-readiness-assessment.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">certification readiness</a>.
           </p>
         </div>
 
@@ -777,7 +791,8 @@
       {
         name: "grc-review-guide",
         category: "Review Routing",
-        description: "Picks the right review for a situation, sets the order when several apply, and carries open findings from one review to the next."
+        description: "Picks the right review for a situation, sets the order when several apply, and carries open findings from one review to the next.",
+        output: "tests/results/2026-12-24/grc-review-guide.md"
       },
       {
         name: "change-governance-review",
@@ -837,167 +852,200 @@
       {
         name: "control-framework-mapping",
         category: "Control Mapping",
-        description: "Maps internal controls to SOC 2, ISO 27001:2022, NIST CSF 2.0, NIST SP 800-53, and COBIT 2019, rates each mapping, and lists coverage gaps."
+        description: "Maps internal controls to SOC 2, ISO 27001:2022, NIST CSF 2.0, NIST SP 800-53, and COBIT 2019, rates each mapping, and lists coverage gaps.",
+        output: "tests/results/2026-12-23/control-framework-mapping.md"
       },
       {
         name: "control-testing-workpaper",
         category: "Control Assurance",
-        description: "Plans control tests and drafts workpapers covering design, population, samples, exceptions, and conclusions."
+        description: "Plans control tests and drafts workpapers covering design, population, samples, exceptions, and conclusions.",
+        output: "tests/results/2026-12-23/control-testing-workpaper.md"
       },
       {
         name: "audit-finding-remediation",
         category: "Issue Management",
-        description: "Writes audit findings, reviews action plans, tracks overdue items, and decides whether evidence supports closure."
+        description: "Writes audit findings, reviews action plans, tracks overdue items, and decides whether evidence supports closure.",
+        output: "tests/results/2026-12-23/audit-finding-remediation.md"
       },
       {
         name: "user-access-review",
         category: "Access Governance",
-        description: "Reviews access listings and completed access reviews for leavers, excess access, ownerless accounts, and segregation of duties conflicts."
+        description: "Reviews access listings and completed access reviews for leavers, excess access, ownerless accounts, and segregation of duties conflicts.",
+        output: "tests/results/2026-12-23/user-access-review.md"
       },
       {
         name: "policy-writing-review",
         category: "Policy Governance",
-        description: "Drafts and reviews policies, standards, and procedures for testable requirements, consistency, ownership, and fit with practice."
+        description: "Drafts and reviews policies, standards, and procedures for testable requirements, consistency, ownership, and fit with practice.",
+        output: "tests/results/2026-12-23/policy-writing-review.md"
       },
       {
         name: "business-continuity-review",
         category: "Resilience",
-        description: "Reviews continuity and disaster recovery plans and tests, compares recovery targets with what backups, dependencies, and vendors can deliver, and rates what is proven."
+        description: "Reviews continuity and disaster recovery plans and tests, compares recovery targets with what backups, dependencies, and vendors can deliver, and rates what is proven.",
+        output: "tests/results/2026-12-24/business-continuity-review.md"
       },
       {
         name: "privacy-impact-assessment",
         category: "Privacy",
-        description: "Screens, drafts, and reviews privacy impact assessments, compares each data use with its purpose and notice, and rates the risk to people."
+        description: "Screens, drafts, and reviews privacy impact assessments, compares each data use with its purpose and notice, and rates the risk to people.",
+        output: "tests/results/2026-12-24/privacy-impact-assessment.md"
       },
       {
         name: "security-questionnaire-response",
         category: "Customer Assurance",
-        description: "Drafts and checks answers to customer, partner, and insurer questionnaires, ties each answer to evidence, and stops untrue answers before they are sent."
+        description: "Drafts and checks answers to customer, partner, and insurer questionnaires, ties each answer to evidence, and stops untrue answers before they are sent.",
+        output: "tests/results/2026-12-24/security-questionnaire-response.md"
       },
       {
         name: "breach-notification-assessment",
         category: "Incident Governance",
-        description: "Assesses whether an incident triggers notices to regulators, people, customers, or insurers, when each clock started, and when each notice is due."
+        description: "Assesses whether an incident triggers notices to regulators, people, customers, or insurers, when each clock started, and when each notice is due.",
+        output: "tests/results/2026-12-24/breach-notification-assessment.md"
       },
       {
         name: "vulnerability-management-review",
         category: "Vulnerability Management",
-        description: "Ranks vulnerabilities by exposure and known exploitation, and checks whether patch compliance figures are supported by the records."
+        description: "Ranks vulnerabilities by exposure and known exploitation, and checks whether patch compliance figures are supported by the records.",
+        output: "tests/results/2026-12-24/vulnerability-management-review.md"
       },
       {
         name: "internal-audit-planning",
         category: "Internal Audit",
-        description: "Builds and reviews risk-based audit plans and scopes single audits, checking coverage, independence, hours, reliance, and board approval."
+        description: "Builds and reviews risk-based audit plans and scopes single audits, checking coverage, independence, hours, reliance, and board approval.",
+        output: "tests/results/2026-12-24/internal-audit-planning.md"
       },
       {
         name: "control-deficiency-evaluation",
         category: "Control Assurance",
-        description: "Evaluates how serious a control failure is, including SOX severity levels, IT general controls, combined deficiencies, and SOC 2 criteria."
+        description: "Evaluates how serious a control failure is, including SOX severity levels, IT general controls, combined deficiencies, and SOC 2 criteria.",
+        output: "tests/results/2026-12-24/control-deficiency-evaluation.md"
       },
       {
         name: "regulatory-change-assessment",
         category: "Regulatory Compliance",
-        description: "Confirms the status, applicability, dates, and duties of a new or changed rule, compares them with current controls, and builds a dated plan."
+        description: "Confirms the status, applicability, dates, and duties of a new or changed rule, compares them with current controls, and builds a dated plan.",
+        output: "tests/results/2026-12-24/regulatory-change-assessment.md"
       },
       {
         name: "risk-assessment",
         category: "Risk Governance",
-        description: "Rates the risks of a whole system, process, or project from evidence, compares them with risk appetite, and says what must be treated before go-live."
+        description: "Rates the risks of a whole system, process, or project from evidence, compares them with risk appetite, and says what must be treated before go-live.",
+        output: "tests/results/2026-12-24/risk-assessment.md"
       },
       {
         name: "ai-risk-assessment",
         category: "AI Governance",
-        description: "Assesses one AI system or agent in depth with NIST AI RMF and ISO/IEC 42001, testing accuracy claims, results by group, human oversight, and permissions."
+        description: "Assesses one AI system or agent in depth with NIST AI RMF and ISO/IEC 42001, testing accuracy claims, results by group, human oversight, and permissions.",
+        output: "tests/results/2026-12-24/ai-risk-assessment.md"
       },
       {
         name: "data-classification-retention-review",
         category: "Data Governance",
-        description: "Sets the sensitivity level of data, ties each retention period to a source and start event, and decides whether data can be destroyed now."
+        description: "Sets the sensitivity level of data, ties each retention period to a source and start event, and decides whether data can be destroyed now.",
+        output: "tests/results/2026-12-24/data-classification-retention-review.md"
       },
       {
         name: "vendor-contract-security-review",
         category: "Third-Party Risk",
-        description: "Checks security, privacy, breach notice, audit, liability, and exit terms in a vendor contract, finds conflicts, and proposes wording."
+        description: "Checks security, privacy, breach notice, audit, liability, and exit terms in a vendor contract, finds conflicts, and proposes wording.",
+        output: "tests/results/2026-12-24/vendor-contract-security-review.md"
       },
       {
         name: "vendor-monitoring-review",
         category: "Third-Party Risk",
-        description: "Reviews approved vendors by comparing approved use with current use, testing assurance evidence, incidents, and service levels, and protecting renewal dates."
+        description: "Reviews approved vendors by comparing approved use with current use, testing assurance evidence, incidents, and service levels, and protecting renewal dates.",
+        output: "tests/results/2026-12-24/vendor-monitoring-review.md"
       },
       {
         name: "security-awareness-training-review",
         category: "Security Awareness",
-        description: "Checks who should be trained against who was, tests completion and phishing claims, matches content to incidents and roles, and separates attendance from changed behavior."
+        description: "Checks who should be trained against who was, tests completion and phishing claims, matches content to incidents and roles, and separates attendance from changed behavior.",
+        output: "tests/results/2026-12-24/security-awareness-training-review.md"
       },
       {
         name: "asset-inventory-review",
         category: "Asset Management",
-        description: "Compares an asset inventory with independent sources in both directions, measures coverage, and decides whether patching, audits, and filings can rely on it."
+        description: "Compares an asset inventory with independent sources in both directions, measures coverage, and decides whether patching, audits, and filings can rely on it.",
+        output: "tests/results/2026-12-24/asset-inventory-review.md"
       },
       {
         name: "board-risk-reporting",
         category: "Executive Reporting",
-        description: "Drafts and checks board risk papers by tracing each figure to a record, showing risks above appetite, and stating the decision that directors must make."
+        description: "Drafts and checks board risk papers by tracing each figure to a record, showing risks above appetite, and stating the decision that directors must make.",
+        output: "tests/results/2026-12-24/board-risk-reporting.md"
       },
       {
         name: "soc-report-review",
         category: "Third-Party Risk",
-        description: "Reads a vendor's SOC 1 or SOC 2 report and decides what it supports, for which need and dates, by checking scope, period, exceptions, expected customer controls, and carve-outs."
+        description: "Reads a vendor's SOC 1 or SOC 2 report and decides what it supports, for which need and dates, by checking scope, period, exceptions, expected customer controls, and carve-outs.",
+        output: "tests/results/2026-12-24/soc-report-review.md"
       },
       {
         name: "incident-response-readiness-review",
         category: "Incident Response",
-        description: "Checks whether an incident response plan would work under pressure, what an exercise proved, whether notice deadlines are right, and whether earlier findings came back."
+        description: "Checks whether an incident response plan would work under pressure, what an exercise proved, whether notice deadlines are right, and whether earlier findings came back.",
+        output: "tests/results/2026-12-24/incident-response-readiness-review.md"
       },
       {
         name: "encryption-key-management-review",
         category: "Data Protection",
-        description: "Checks which threats encryption stops, who can use or delete the keys, whether rotation, algorithms, and certificates hold up, and whether an encryption claim is true."
+        description: "Checks which threats encryption stops, who can use or delete the keys, whether rotation, algorithms, and certificates hold up, and whether an encryption claim is true.",
+        output: "tests/results/2026-12-24/encryption-key-management-review.md"
       },
       {
         name: "records-legal-hold-review",
         category: "Legal and Records",
-        description: "Decides whether records must be preserved for a dispute, checks whether a legal hold really stops deletion, finds what may be lost, and decides when a hold can end."
+        description: "Decides whether records must be preserved for a dispute, checks whether a legal hold really stops deletion, finds what may be lost, and decides when a hold can end.",
+        output: "tests/results/2026-12-24/records-legal-hold-review.md"
       },
       {
         name: "physical-security-review",
         category: "Physical Security",
-        description: "Compares who can enter a place with who needs to, checks doors, cameras, visitors, keys, and backup power, and tests claims about restricted access."
+        description: "Compares who can enter a place with who needs to, checks doors, cameras, visitors, keys, and backup power, and tests claims about restricted access.",
+        output: "tests/results/2026-12-24/physical-security-review.md"
       },
       {
         name: "secure-software-development-review",
         category: "Software Security",
-        description: "Decides whether software that you build can be released, and checks claims about code review, scanning, open source parts, secrets, and signing against records."
+        description: "Decides whether software that you build can be released, and checks claims about code review, scanning, open source parts, secrets, and signing against records.",
+        output: "tests/results/2026-12-24/secure-software-development-review.md"
       },
       {
         name: "cloud-security-configuration-review",
         category: "Cloud Security",
-        description: "Decides whether cloud accounts are set up safely, checks what a posture score really covers, finds what is open to the public, and separates your tasks from the provider's."
+        description: "Decides whether cloud accounts are set up safely, checks what a posture score really covers, finds what is open to the public, and separates your tasks from the provider's.",
+        output: "tests/results/2026-12-27/cloud-security-configuration-review.md"
       },
       {
         name: "security-logging-monitoring-review",
         category: "Security Monitoring",
-        description: "Decides whether an attack would be noticed in time, checks which systems send logs and who acts on alerts, and tests claims about monitoring and log retention."
+        description: "Decides whether an attack would be noticed in time, checks which systems send logs and who acts on alerts, and tests claims about monitoring and log retention.",
+        output: "tests/results/2026-12-27/security-logging-monitoring-review.md"
       },
       {
         name: "fraud-risk-assessment",
         category: "Fraud Risk",
-        description: "Finds where one person could steal or falsify and hide it, rates fraud schemes before and after controls, and keeps a possible fraud apart from a weak control."
+        description: "Finds where one person could steal or falsify and hide it, rates fraud schemes before and after controls, and keeps a possible fraud apart from a weak control.",
+        output: "tests/results/2026-12-27/fraud-risk-assessment.md"
       },
       {
         name: "certification-readiness-assessment",
         category: "Certification Readiness",
-        description: "Decides whether you are ready for a SOC 2, ISO 27001, or similar audit, compares the plan with what the customer asked for, and tests the promised date and the claims."
+        description: "Decides whether you are ready for a SOC 2, ISO 27001, or similar audit, compares the plan with what the customer asked for, and tests the promised date and the claims.",
+        output: "tests/results/2026-12-27/certification-readiness-assessment.md"
       },
       {
         name: "compliance-obligations-register",
         category: "Compliance Obligations",
-        description: "Builds or checks the list of duties under laws, contracts, insurance, and standards, counts each due date again, and finds duties that are missing, late, or marked done without proof."
+        description: "Builds or checks the list of duties under laws, contracts, insurance, and standards, counts each due date again, and finds duties that are missing, late, or marked done without proof.",
+        output: "tests/results/2026-12-27/compliance-obligations-register.md"
       },
       {
         name: "insider-risk-program-review",
         category: "Insider Risk",
-        description: "Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted."
+        description: "Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted.",
+        output: "tests/results/2026-12-27/insider-risk-program-review.md"
       }
     ];
 
@@ -1042,7 +1090,7 @@
 
           <div class="links">
             <a class="mini-link" href="${repo}/tree/main/skills/${skill.name}" target="_blank" rel="noopener">Skill Folder</a>
-            <a class="mini-link" href="${repo}/blob/main/skills/${skill.name}/examples/tested-output.md" target="_blank" rel="noopener">Tested Output</a>
+            <a class="mini-link" href="${repo}/blob/main/${skill.output || `skills/${skill.name}/examples/tested-output.md`}" target="_blank" rel="noopener">Tested Output</a>
           </div>
         </article>
       `).join("");

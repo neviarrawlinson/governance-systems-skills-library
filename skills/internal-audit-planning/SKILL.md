@@ -9,7 +9,7 @@ description: Builds and reviews risk-based annual internal audit plans and scope
 
 Use this skill to decide what internal audit should examine, and to state clearly what it will not, so that the board can approve the plan with the real coverage in view.
 
-This skill stops when fieldwork starts. Use `control-testing-workpaper` for test steps and results. Use `audit-finding-remediation` for the issues that result. Use `audit-evidence-request` when an outside auditor asks you for evidence.
+This skill stops when fieldwork starts. Use `control-testing-workpaper` for test steps and results. Use `audit-finding-remediation` for the issues that result. Use `audit-evidence-request` when an outside auditor asks you for evidence. Use `fraud-risk-assessment` for the fraud risks that the plan should consider.
 
 ## Modes
 

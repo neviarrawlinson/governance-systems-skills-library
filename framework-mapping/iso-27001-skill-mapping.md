@@ -45,6 +45,9 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `records-legal-hold-review` | Collection of evidence, protection of records | Make sure that the records are kept, and not only that people were told to keep them. |
 | `physical-security-review` | Physical perimeters, entry, monitoring, media, and utilities | Find out who can get in, and whether anyone would notice. |
 | `secure-software-development-review` | Secure development, security testing, source code access, and test information | Let the records show whether secure development happens, and not the policy. |
+| `cloud-security-configuration-review` | Cloud services, configuration, privileged access, networks, and data leakage | Judge the settings on your side of the line, and not the score or the provider's report. |
+| `security-logging-monitoring-review` | Logging, monitoring, clock synchronization, and assessing events | Follow each event to a person who acts, and do not stop at the log. |
+| `fraud-risk-assessment` | Segregation of duties, contact with authorities, and collection of evidence | Ask what each role could do and hide, and not who is trusted. |
 
 ## Workflow-Based Mapping
 

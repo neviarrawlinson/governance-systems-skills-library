@@ -18,6 +18,9 @@
 - [ ] A live incident was not sent to the readiness review.
 - [ ] A legal claim has a hold review now, and stopping deletion does not wait.
 - [ ] A software release has a security review before the change decision, and a live weakness has its own action.
+- [ ] Public access to sensitive cloud data is closed today, and the notification assessment does not wait for the cloud review.
+- [ ] A serious alert that nobody opened is treated as a possible incident.
+- [ ] A possible fraud goes to an independent person today, and no step in the path would warn anyone involved.
 - [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 

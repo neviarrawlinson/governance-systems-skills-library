@@ -11,7 +11,7 @@ Use this skill to decide whether an organization could respond to a serious inci
 
 A plan shows intention. A tabletop exercise shows whether people know what to decide. Neither shows that tools, backups, or phone numbers work.
 
-This skill is for preparation. If an incident is happening now, or data may be exposed, stop and use `breach-notification-assessment` and the organization's own plan. Use `rca-governance-analysis` for the cause of a past incident, and `business-continuity-review` for whether a service can be recovered within its targets.
+This skill is for preparation. If an incident is happening now, or data may be exposed, stop and use `breach-notification-assessment` and the organization's own plan. Use `rca-governance-analysis` for the cause of a past incident, `business-continuity-review` for whether a service can be recovered within its targets, and `security-logging-monitoring-review` for whether an attack would be noticed at all.
 
 ## Modes
 

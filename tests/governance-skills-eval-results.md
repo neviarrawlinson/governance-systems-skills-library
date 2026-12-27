@@ -1,6 +1,25 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-26, After the Reference Check
+## Latest Run: 2026-12-27, v1.12.0
+
+The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 62 of 64 expected findings. One skill was then fixed and run a third time, which brings the total to 64 of 64.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| cloud-security-configuration-review | [Cloud security configuration](test-case-cloud-security-configuration.md) | Match: Not Secure, do not send | 17 of 17 | [Output](results/2026-12-27/cloud-security-configuration-review.md) |
+| security-logging-monitoring-review | [Security logging and monitoring](test-case-security-logging-monitoring.md) | Match: Would Not Detect, do not send | 17 of 17 (15 of 17 before the fix) | [Output](results/2026-12-27/security-logging-monitoring-review.md) |
+| fraud-risk-assessment | [Fraud risk assessment](test-case-fraud-risk-assessment.md) | Match: Not Controlled, Refer Today | 18 of 18 | [Output](results/2026-12-27/fraud-risk-assessment.md) |
+| grc-review-guide | [Cloud and fraud](test-case-review-guide-cloud-and-fraud.md) | Match: start with breach notification, Blocked | 12 of 12 | [Output](results/2026-12-27/grc-review-guide-cloud-and-fraud.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run, and from the third run for logging. The first run was checked for its decisions, not scored finding by finding.
+- **What the first run found:** the decisions were right, but some instructions were unclear. The skills now say how to rate common gaps such as logs that administrators can delete, how to report a figure when a fact is missing, who may see a fraud output, what to say to someone who already knows of the matter, and how the guide keeps a possible fraud out of its handoff note.
+- **The two gaps in the logging output:** it made the notification assessment depend on whether data had been reached, and it did not say what a wrong answer to an insurer could cost. The skill now says both.
+- **After the last runs:** small clarifications were made to all four skills, such as when a quick fix should be done sooner than seven days. These tests were not run again.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case. A full score here shows that the skill matches its author's expectations, not that it is complete.
+- **Sources:** NIST SP 800-53 and CSF 2.0 references were checked against NIST's published catalogs. OMB M-26-14, the New York cyber rule, HIPAA 164.316 and the health department's cloud guidance, SOX section 302, Exchange Act Rule 10A-3, the FTC's page on staff credit checks, the UK fraud guidance, Nacha's rule pages, the ACFE 2026 report, CIS version numbers, and the ISO catalog pages were read through a tool that summarizes published pages. The date of CISA's logging architecture comes from a vendor's summary. PCI DSS, SOC 2, ISO, and COBIT references were not checked against the licensed text.
+- **Not run again:** the other `grc-review-guide` test cases, and eight skills that had a sentence or reference rows added.
+
+## Earlier Run: 2026-12-26, After the Reference Check
 
 The ten skills whose guides were reworded in v1.11.1 were run blind again, each with its own test case. All ten reached the expected decision. The first outputs covered 122 of 125 expected findings. One skill was then fixed and run again, which brings the total to 124 of 125.
 

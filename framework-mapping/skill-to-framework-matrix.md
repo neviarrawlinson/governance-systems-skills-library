@@ -47,6 +47,9 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `records-legal-hold-review` | Collection of evidence, protection of records | Protection of confidential information, retention | Govern, Identify | APO14, MEA03 | Make sure that the records are kept, and not only that people were told to keep them. |
 | `physical-security-review` | Physical perimeters, entry, monitoring, media, and utilities | Physical access, disposal, environmental protection | Protect, Detect | DSS01, DSS05 | Find out who can get in, and whether anyone would notice. |
 | `secure-software-development-review` | Secure development, security testing, source code access, and test information | Change management, detection of new weaknesses | Identify, Protect | BAI03, BAI07 | Let the records show whether secure development happens, and not the policy. |
+| `cloud-security-configuration-review` | Cloud services, configuration, privileged access, networks, and data leakage | Access, outside threats, and configuration changes | Govern, Identify, Protect | BAI10, DSS05 | Judge the settings on your side of the line, and not the score or the provider's report. |
+| `security-logging-monitoring-review` | Logging, monitoring, clock synchronization, and assessing events | Monitoring for anomalies and evaluating events | Protect, Detect | DSS01, DSS05 | Follow each event to a person who acts, and do not stop at the log. |
+| `fraud-risk-assessment` | Segregation of duties, contact with authorities, and collection of evidence | Potential for fraud, and segregation of duties | Identify, Protect, Detect | APO12, DSS06 | Ask what each role could do and hide, and not who is trusted. |
 
 ## Practical Interpretation
 
@@ -88,6 +91,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Records and disputes | `records-legal-hold-review`, `data-classification-retention-review` |
 | Physical security | `physical-security-review`, `user-access-review`, `asset-inventory-review` |
 | Software development | `secure-software-development-review`, `vulnerability-management-review`, `change-governance-review` |
+| Cloud | `cloud-security-configuration-review`, `soc-report-review`, `encryption-key-management-review` |
+| Detection | `security-logging-monitoring-review`, `incident-response-readiness-review`, `rca-governance-analysis` |
+| Fraud | `fraud-risk-assessment`, `user-access-review`, `records-legal-hold-review` |
 
 ## How to Use This Matrix
 

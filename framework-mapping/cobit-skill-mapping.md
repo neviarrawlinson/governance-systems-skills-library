@@ -45,6 +45,9 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `records-legal-hold-review` | APO14 Managed Data, MEA03 Managed Compliance with External Requirements | Make sure that the records are kept, and not only that people were told to keep them. |
 | `physical-security-review` | DSS01 Managed Operations, DSS05 Managed Security Services | Find out who can get in, and whether anyone would notice. |
 | `secure-software-development-review` | BAI03 Managed Solutions Identification and Build, BAI07 Managed IT Change Acceptance and Transitioning | Let the records show whether secure development happens, and not the policy. |
+| `cloud-security-configuration-review` | BAI10 Managed Configuration, DSS05 Managed Security Services | Judge the settings on your side of the line, and not the score or the provider's report. |
+| `security-logging-monitoring-review` | DSS01 Managed Operations, DSS05 Managed Security Services | Follow each event to a person who acts, and do not stop at the log. |
+| `fraud-risk-assessment` | APO12 Managed Risk, DSS06 Managed Business Process Controls | Ask what each role could do and hide, and not who is trusted. |
 
 ## COBIT Workflow Themes
 

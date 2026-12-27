@@ -48,6 +48,9 @@ This test plan covers the following skills:
 - `records-legal-hold-review`
 - `physical-security-review`
 - `secure-software-development-review`
+- `cloud-security-configuration-review`
+- `security-logging-monitoring-review`
+- `fraud-risk-assessment`
 - `grc-review-guide`
 
 ## Evaluation Approach

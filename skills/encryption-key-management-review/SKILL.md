@@ -11,7 +11,7 @@ Use this skill to decide whether encryption protects the data that it is meant t
 
 Encryption moves the problem from the data to the key. Whoever can use the key can read the data, so the review follows the keys.
 
-This skill reviews records and designs. It does not test systems or write cryptographic code. If a key and the data that it protects may both be exposed, say so first and recommend that `breach-notification-assessment` starts today, beside this review. Use `data-classification-retention-review` to set data levels, `user-access-review` for a full access review, `policy-exception-review` for a system that cannot be encrypted yet, and `security-questionnaire-response` to answer a full questionnaire.
+This skill reviews records and designs. It does not test systems or write cryptographic code. If a key and the data that it protects may both be exposed, say so first and recommend that `breach-notification-assessment` starts today, beside this review. Use `data-classification-retention-review` to set data levels, `cloud-security-configuration-review` for other cloud settings, `user-access-review` for a full access review, `policy-exception-review` for a system that cannot be encrypted yet, and `security-questionnaire-response` to answer a full questionnaire.
 
 ## Modes
 

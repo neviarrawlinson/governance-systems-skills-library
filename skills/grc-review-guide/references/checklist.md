@@ -25,6 +25,10 @@
 - [ ] A duty that is overdue or due within 30 days is an action today, with its date.
 - [ ] A concern about a person inside goes to counsel and HR today, is masked, and is not based on a complaint that the person made.
 - [ ] A tool that watches staff waits for a privacy assessment and an insider risk review.
+- [ ] A claim about AI in use waits for the AI inventory review.
+- [ ] An AI feature that a vendor adds has its own review, and is off until that ends.
+- [ ] An AI agent or connector has an access review before it is connected.
+- [ ] An AI system that did harm is off, its evidence is saved, and a changed prompt was not accepted as the fix.
 - [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 

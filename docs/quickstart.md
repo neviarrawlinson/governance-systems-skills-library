@@ -61,6 +61,11 @@ fraud-risk-assessment/
 certification-readiness-assessment/
 compliance-obligations-register/
 insider-risk-program-review/
+ai-system-inventory-review/
+ai-vendor-review/
+ai-agent-access-review/
+ai-testing-monitoring-review/
+ai-incident-review/
 grc-review-guide/
 ```
 

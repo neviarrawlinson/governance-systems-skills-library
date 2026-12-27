@@ -1,6 +1,27 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-27, v1.13.0
+## Latest Run: 2026-12-27, v1.14.0
+
+The five new AI skills and a new `grc-review-guide` test were run blind, twice. All six reached the expected decision in both runs. The second run covered 100 of 101 expected findings. The inventory skill was then fixed and run a third time, which brings the total to 101 of 101.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| ai-system-inventory-review | [AI system inventory](test-case-ai-system-inventory.md) | Match: Not Reliable, stop one use today | 17 of 17 (16 before the fix) | [Output](results/2026-12-27/ai-system-inventory-review.md) |
+| ai-vendor-review | [AI vendor review](test-case-ai-vendor-review.md) | Match: Hold, Keep Off | 19 of 19 | [Output](results/2026-12-27/ai-vendor-review.md) |
+| ai-agent-access-review | [AI agent access](test-case-ai-agent-access.md) | Match: Not Appropriate, Pause Now | 17 of 17 | [Output](results/2026-12-27/ai-agent-access-review.md) |
+| ai-testing-monitoring-review | [AI testing and monitoring](test-case-ai-testing-monitoring.md) | Match: Not Sufficient, Not Working, Stop | 19 of 19 | [Output](results/2026-12-27/ai-testing-monitoring-review.md) |
+| ai-incident-review | [AI incident](test-case-ai-incident.md) | Match: Keep Stopped, cannot be closed | 18 of 18 | [Output](results/2026-12-27/ai-incident-review.md) |
+| grc-review-guide | [AI governance](test-case-review-guide-ai-governance.md) | Match: start with breach notification, Blocked | 11 of 11 | [Output](results/2026-12-27/grc-review-guide-ai-governance.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the second run, and from the third run for the inventory. The first run was checked for its decisions, not scored finding by finding.
+- **What the first run found:** the decisions were right, but some instructions were unclear. The agent and testing outputs did not send a possible incident to `ai-incident-review`. The skills now ask for that, and say how to rate a gap when a contract is silent, when a limited use is safe enough, what to do first in an incident, and that new vendor terms can apply even with the AI feature off.
+- **The gap in the inventory output:** it did not say that the buyer of a tool should not set its risk alone. The second run also rated a supplier invoice reader too high, because of a loose definition of sensitive data. Both are fixed.
+- **After the last runs:** small clarifications were made to all five skills, such as what to choose when nobody knows if staff can cover for the AI. Only the inventory was run again after most of them.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case. A full score here shows that the skill matches its author's expectations, not that it is complete.
+- **Sources:** the EU AI Act articles and the 2026 change to it were read in the Official Journal. NIST SP 800-53 and CSF 2.0 references were checked against NIST's published catalogs. The MCP security guidance was read on its page. The US state laws, the banking guidance, the OWASP lists, the joint agency guidance, NIST AI 800-4, and the CoSAI framework were read as summaries, not word for word. The October 2026 practices for incident response come from a news report. ISO/IEC 42001, ISO 27001, SOC 2, and COBIT references were not checked against the licensed text.
+- **Not run again:** the other `grc-review-guide` test cases, and seven skills that had a sentence added.
+
+## Earlier Run: 2026-12-27, v1.13.0
 
 The three new skills and a new `grc-review-guide` test were run blind, three times. All four reached the expected decision in every run. The second run covered 62 of 65 expected findings. The skills were then fixed, and the third run covered 64 of 65.
 

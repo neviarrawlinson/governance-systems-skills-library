@@ -65,6 +65,11 @@ The evaluation framework checks whether skill outputs:
 - [Certification readiness Test Case](test-case-certification-readiness.md)
 - [Compliance obligations Test Case](test-case-compliance-obligations.md)
 - [Insider risk program Test Case](test-case-insider-risk-program.md)
+- [AI system inventory Test Case](test-case-ai-system-inventory.md)
+- [AI vendor review Test Case](test-case-ai-vendor-review.md)
+- [AI agent access Test Case](test-case-ai-agent-access.md)
+- [AI testing and monitoring Test Case](test-case-ai-testing-monitoring.md)
+- [AI incident Test Case](test-case-ai-incident.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
@@ -75,6 +80,7 @@ The evaluation framework checks whether skill outputs:
 - [GRC Review Guide Dispute and Release Test Case](test-case-review-guide-dispute-and-release.md)
 - [GRC Review Guide Cloud and Fraud Test Case](test-case-review-guide-cloud-and-fraud.md)
 - [GRC Review Guide Assurance and Insider Risk Test Case](test-case-review-guide-assurance-and-insider.md)
+- [GRC Review Guide AI Governance Test Case](test-case-review-guide-ai-governance.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

@@ -51,6 +51,11 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `certification-readiness-assessment` | Certification Readiness | Decides whether you are ready for a SOC 2, ISO 27001, or similar audit, compares the plan with what the customer asked for, and tests the promised date and the claims. |
 | `compliance-obligations-register` | Compliance Obligations | Builds or checks the list of duties under laws, contracts, insurance, and standards, counts each due date again, and finds duties that are missing, late, or marked done without proof. |
 | `insider-risk-program-review` | Insider Risk | Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted. |
+| `ai-system-inventory-review` | AI Inventory | Checks whether your list of AI systems is complete, puts each use in a tier, and flags uses that laws such as the EU AI Act may ban or restrict. |
+| `ai-vendor-review` | AI Vendors | Checks the AI side of a vendor: whether your data trains models, who supplies the model, what claims and certificates prove, and who pays when the output is wrong. |
+| `ai-agent-access-review` | AI Agents | Checks what AI agents and their connectors can read, send, spend, or delete, whose account they use, which steps a person really approves, and how they are stopped. |
+| `ai-testing-monitoring-review` | AI Testing | Shows what an AI test really proves, counts the serious cases it missed, checks that the tested version is the one in use, and sets stop points for live use. |
+| `ai-incident-review` | AI Incidents | Decides whether an AI system stays off after it caused harm, saves evidence that disappears, counts who was affected, finds the cause, and sets conditions for a restart. |
 
 ## Skill folder standard
 

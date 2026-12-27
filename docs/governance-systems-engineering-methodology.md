@@ -138,6 +138,11 @@ Each skill in this repository maps to a real governance workflow:
 | Certification and attestation readiness assessment | `certification-readiness-assessment` |
 | Compliance obligations register and calendar | `compliance-obligations-register` |
 | Insider risk program review | `insider-risk-program-review` |
+| AI system inventory | `ai-system-inventory-review` |
+| AI vendor review | `ai-vendor-review` |
+| AI agent access | `ai-agent-access-review` |
+| AI testing and monitoring | `ai-testing-monitoring-review` |
+| AI incident | `ai-incident-review` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

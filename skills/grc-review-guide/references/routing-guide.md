@@ -48,6 +48,11 @@
 | A plan for your own SOC 2 report or ISO 27001 certificate, or a promised report date | `certification-readiness-assessment` |
 | A list or calendar of duties, or a claim that every duty is met | `compliance-obligations-register` |
 | An insider risk program, a leaver who may have copied data, or a tool that watches staff | `insider-risk-program-review` |
+| A list of AI systems, or a claim that no AI is high-risk | `ai-system-inventory-review` |
+| An AI product, or an AI feature that a vendor in use switches on | `ai-vendor-review` |
+| An AI agent, a connector, or an MCP server, or what an agent can do | `ai-agent-access-review` |
+| AI test results, an accuracy claim, or an AI monitoring plan | `ai-testing-monitoring-review` |
+| An AI system that gave wrong or harmful output, or a plan to restart one | `ai-incident-review` |
 | Counts and trends for a period | `governance-metrics-summary` |
 | A leadership update on specific issues | `executive-grc-summary` |
 
@@ -62,7 +67,7 @@
 | Why did the incident happen? | `rca-governance-analysis` | `audit-finding-remediation`, which tracks the resulting finding |
 | May we break the rule for now? | `policy-exception-review` | `policy-writing-review`, which changes the rule |
 | May this person keep conflicting access? | `policy-exception-review` | `user-access-review`, which finds the conflict |
-| Is a third-party AI tool acceptable? | `third-party-risk-review`, then `ai-governance-intake-review` | Either one alone |
+| Is a third-party AI tool acceptable? | `third-party-risk-review` and `ai-vendor-review`, then `ai-governance-intake-review` | Any one alone |
 | Is personal data used fairly, and what could harm people? | `privacy-impact-assessment` | `third-party-risk-review`, which judges the vendor, or `ai-governance-intake-review`, which judges the AI use |
 | What do we answer to a customer's questionnaire? | `security-questionnaire-response` | `third-party-risk-review`, which judges answers from your vendors |
 | Can the service be recovered? | `business-continuity-review` | `rca-governance-analysis`, which explains an outage that happened |
@@ -92,6 +97,11 @@
 | Are we ready for our own audit? | `certification-readiness-assessment` | `soc-report-review`, which reads a vendor's report, or `audit-evidence-request`, which answers a request list |
 | What must we do, and by when? | `compliance-obligations-register` | `regulatory-change-assessment`, which studies one new rule |
 | Could someone inside take our data? | `insider-risk-program-review` | `fraud-risk-assessment`, which covers money and false records, or `user-access-review`, which lists access |
+| Which AI do we use, and which uses matter most? | `ai-system-inventory-review` | `asset-inventory-review`, which covers hardware, software, and other assets |
+| Is the vendor's AI safe for our data? | `ai-vendor-review` | `third-party-risk-review`, which judges the vendor as a whole |
+| What can this agent reach and do? | `ai-agent-access-review` | `user-access-review`, which covers people, or `ai-risk-assessment`, which judges the whole use |
+| Does the AI work, and would we notice a drop? | `ai-testing-monitoring-review` | `ai-risk-assessment`, which decides whether the use is acceptable |
+| The AI got it wrong. What now? | `ai-incident-review` | `rca-governance-analysis`, which covers incidents without AI |
 | How is the program doing? | `governance-metrics-summary` | `executive-grc-summary`, which explains named issues |
 
 ## Default Sequence
@@ -142,8 +152,13 @@ Use this order when several reviews apply and the material does not suggest anot
 | 40 | `security-questionnaire-response` | A questionnaire from outside | Answers that are safe to send, and internal gaps |
 | 41 | `governance-metrics-summary` | The end of a reporting period | Trends and overdue items |
 | 42 | `board-risk-reporting` | A paper for a board or committee | Decisions made, risks accepted, and new commitments |
-| 43 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
-| 44 | `ai-risk-assessment` | An AI use with a high impact, or an agent that acts alone | Evidence gaps, impacts on people, and stop conditions |
+| 43 | `ai-system-inventory-review` | A list of AI systems, or a claim about it | Tiers, missing AI, and uses to pause |
+| 44 | `ai-vendor-review` | An AI product, or an AI feature that a vendor adds | Data path, unproven claims, and terms to change |
+| 45 | `ai-governance-intake-review` | A proposed AI use | AI-specific gaps and guardrails |
+| 46 | `ai-agent-access-review` | An agent or a connector that reaches your systems | Access to remove, approvals, and limits |
+| 47 | `ai-testing-monitoring-review` | Test results, an accuracy claim, or a monitoring plan | What is proven, and stop points |
+| 48 | `ai-risk-assessment` | An AI use with a high impact, or an agent that acts alone | Evidence gaps, impacts on people, and stop conditions |
+| 49 | `ai-incident-review` | An AI system that did harm. It starts at once, whatever its place here. | People affected, cause, and restart conditions |
 
 ## Loops Back
 
@@ -192,6 +207,11 @@ The sequence is not a straight line. Return to an earlier review when:
 - A register has no source for a new duty: go to `regulatory-change-assessment`.
 - An insider risk review finds leavers who still have access: remove it today, then go to `user-access-review`.
 - A leaver's files may hold personal or customer data: go to `breach-notification-assessment`.
+- An AI inventory finds a use in the High tier: go to `ai-risk-assessment`.
+- An AI vendor changes its model: repeat `ai-testing-monitoring-review`.
+- An agent gets a new tool or a new system: repeat `ai-agent-access-review`.
+- An AI incident ends: go to `ai-testing-monitoring-review` before the restart, and to `ai-risk-assessment` if the use changes.
+- An AI test finds that serious cases were missed in live use: go to `ai-incident-review`.
 - A material fact changes after a leadership summary or a board paper: update `executive-grc-summary` or `board-risk-reporting`.
 
 ## Common Paths
@@ -207,7 +227,7 @@ The sequence is not a straight line. Return to an earlier review when:
 | New framework | framework mapping, then policy changes for gaps, then control test |
 | New law or rule | regulatory change assessment, then policy changes and control mapping for the gaps |
 | Annual audit plan | current findings and risk ratings, then audit planning |
-| Third-party AI tool | new connection block, then vendor review, then AI intake. Add a privacy assessment in parallel if it uses personal data. Add an AI risk assessment after intake if the impact is high or it acts alone. |
+| Third-party AI tool | new connection block, then vendor review and AI vendor review in parallel, then AI intake. Add a privacy assessment in parallel if it uses personal data. Add an AI risk assessment after intake if the impact is high or it acts alone. |
 | New vendor with a contract to sign | new connection block, then vendor review and contract review in parallel, then signature |
 | Vendor renewal | vendor monitoring before the notice date, then contract review if terms must change |
 | Vendor renewal that rests on a SOC report | SOC report review, then vendor monitoring before the notice date |
@@ -225,6 +245,10 @@ The sequence is not a straight line. Return to an earlier review when:
 | Tip or red flag about a person or a vendor | tell counsel or an independent person now, with fraud assessment and legal hold review. Interviews and visible control changes wait. |
 | Person inside who may have copied data | tell counsel and HR now, before the last day, with insider risk review and legal hold review. Breach notification comes first if personal or customer data may be in the files. |
 | Tool that watches staff | privacy assessment, insider risk review, and vendor review in parallel. It is not switched on before all of them end. |
+| AI system that did harm | save the evidence, switch it off, and start the AI incident review now. Breach notification comes first if data was shown to the wrong person. Testing review before a restart. |
+| AI feature that a vendor switches on | switch it off before the date, then AI vendor review, then intake if someone wants to use it |
+| New AI agent | new connection block, then intake and agent access review in parallel, then AI risk assessment if it acts alone or affects people |
+| Claim about the AI in use | AI inventory review, then the statement. AI risk assessment for each use in the High tier. |
 | Promise of a SOC 2 report or a certificate | certification readiness review, then the answer to the customer. Control mapping and fixes follow. |
 | Claim that every duty is met | duties that are late or nearly due first, then the obligations review, then the statement or the board paper |
 | Break-in, or a stranger near sensitive equipment | physical security review now. Breach notification comes first if a device or papers may be gone. |

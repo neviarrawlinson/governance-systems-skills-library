@@ -9,7 +9,7 @@ description: Maps internal controls to SOC 2 Trust Services Criteria, ISO 27001:
 
 Use this skill to show which framework requirements each internal control supports, how strongly, and what is left uncovered.
 
-A mapping describes what a control is designed to address. It does not show that the control works. Use `control-testing-workpaper` to test a control, and `control-evidence-quality-check` to review evidence before submission. Use `regulatory-change-assessment` to find out whether a new rule applies, and when.
+A mapping describes what a control is designed to address. It does not show that the control works. Use `control-testing-workpaper` to test a control, and `control-evidence-quality-check` to review evidence before submission. Use `regulatory-change-assessment` to find out whether a new rule applies, and when. Use `certification-readiness-assessment` to decide whether you are ready for an outside audit.
 
 ## Review Criteria
 

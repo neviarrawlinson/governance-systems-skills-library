@@ -48,6 +48,9 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `cloud-security-configuration-review` | BAI10 Managed Configuration, DSS05 Managed Security Services | Judge the settings on your side of the line, and not the score or the provider's report. |
 | `security-logging-monitoring-review` | DSS01 Managed Operations, DSS05 Managed Security Services | Follow each event to a person who acts, and do not stop at the log. |
 | `fraud-risk-assessment` | APO12 Managed Risk, DSS06 Managed Business Process Controls | Ask what each role could do and hide, and not who is trusted. |
+| `certification-readiness-assessment` | MEA02 Managed System of Internal Control, MEA04 Managed Assurance | Count from the day a control started, and not from the day it was planned. |
+| `compliance-obligations-register` | MEA03 Managed Compliance with External Requirements | Look for the missing duty first, then the date, and the color last. |
+| `insider-risk-program-review` | APO07 Managed Human Resources, DSS05 Managed Security Services | Apply the same rule to everyone in the role, and judge actions and not traits. |
 
 ## COBIT Workflow Themes
 

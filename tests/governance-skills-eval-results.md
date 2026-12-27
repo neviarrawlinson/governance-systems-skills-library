@@ -1,6 +1,26 @@
 # Governance Skills Evaluation Results
 
-## Latest Run: 2026-12-27, v1.12.0
+## Latest Run: 2026-12-27, v1.13.0
+
+The three new skills and a new `grc-review-guide` test were run blind, three times. All four reached the expected decision in every run. The second run covered 62 of 65 expected findings. The skills were then fixed, and the third run covered 64 of 65.
+
+| Skill | Test Case | Decision | Findings Covered | Output |
+|---|---|---|---:|---|
+| certification-readiness-assessment | [Certification readiness](test-case-certification-readiness.md) | Match: Not Ready, date Cannot Be Met | 18 of 18 (17 before the fix) | [Output](results/2026-12-27/certification-readiness-assessment.md) |
+| compliance-obligations-register | [Compliance obligations](test-case-compliance-obligations.md) | Match: Not Reliable | 16 of 16 | [Output](results/2026-12-27/compliance-obligations-register.md) |
+| insider-risk-program-review | [Insider risk program](test-case-insider-risk-program.md) | Match: Not Adequate, Refer Today, Redesign | 18 of 19 (18 before the fix) | [Output](results/2026-12-27/insider-risk-program-review.md) |
+| grc-review-guide | [Assurance and insider risk](test-case-review-guide-assurance-and-insider.md) | Match: start with breach notification, Blocked | 12 of 12 (11 before the fix) | [Output](results/2026-12-27/grc-review-guide-assurance-and-insider.md) |
+
+- **Method:** each test had its own new session, which was told to read only the skill and the prompt. The outputs shown are from the third run. The first run was checked for its decisions, not scored finding by finding.
+- **What the second run missed:** the readiness output did not say that releases without approval stay in the group that is sampled. The insider risk output did not say how far the copying was from normal. The guide did not send an open access gap to the insider risk review. The third run covers all three.
+- **The finding not fully covered:** the insider risk output names the New York and Connecticut notice laws as questions for counsel, but does not say what they ask for. The second run did. The skill now asks for this.
+- **A change to an expected finding:** the readiness test first expected "SOC 2 compliant" to be Not Proven. The skill now rates it False when known gaps contradict it, so the test accepts either. This was changed after the second run.
+- **After the last run:** two sentences were added to the insider risk skill, on the notice laws and on ratings in the Risk Record Note. This test was not run again.
+- **Limits:** the same Claude session wrote the skills and the test cases, and scored the outputs. A person has not reviewed the scores. Each new skill has one test case. A full score here shows that the skill matches its author's expectations, not that it is complete.
+- **Sources:** NIST SP 800-53 and CSF 2.0 references were checked against NIST's published catalogs. The laws, the AICPA proposal, the CMMC status, ISO/IEC 17021-1, and the insider risk guides were read through a tool that summarizes published pages. The CMMC status, the CISA guide's update, and the German works council rule come from published summaries, not official pages. ISO 27001, ISO 37301, SOC 2, PCI DSS, HITRUST, and COBIT references were not checked against the licensed text.
+- **Not run again:** the other `grc-review-guide` test cases, and nine skills that had a sentence added.
+
+## Earlier Run: 2026-12-27, v1.12.0
 
 The three new skills and a new `grc-review-guide` test were run blind, twice. All four reached the expected decision in both runs. In the second run, the outputs covered 62 of 64 expected findings. One skill was then fixed and run a third time, which brings the total to 64 of 64.
 

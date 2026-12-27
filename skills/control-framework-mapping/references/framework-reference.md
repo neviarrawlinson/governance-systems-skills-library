@@ -48,6 +48,7 @@ Requirements in the same row share a theme. They are not equivalent, so rate eac
 | Cloud services and settings | CC6.1, CC6.6 | A.5.23, A.8.9 | PR.PS-01, PR.IR-01, GV.SC-02 | CM-6, SC-7, SA-9 | BAI10, DSS05 |
 | Protecting and keeping logs | CC7.2 | A.8.15, A.8.17 | PR.PS-04 | AU-8, AU-9, AU-11 | DSS05 |
 | Fraud risk | CC3.3 | A.5.3, A.5.28 | ID.RA-03, ID.RA-05 | AC-5, PM-12, RA-3 | APO12, DSS06 |
+| Insider risk | CC1.4, CC6.2, CC7.2 | A.6.1, A.6.5, A.8.12, A.8.16 | GV.RR-04, DE.CM-03, PR.AA-05 | PM-12, PS-3, PS-4, PS-5, IR-4(6) | APO07, DSS05 |
 | Board oversight and reporting | CC1.2, CC2.2 | Clauses 5.1, 9.3 | GV.OV-01, GV.RM-05, GV.RR-01 | PM-6, PM-9 | EDM03, EDM05 |
 | Privacy impact assessment | Privacy criteria (P series) | A.5.34 | GV.OC-03 | RA-8 | APO12, MEA03 |
 | Legal and regulatory requirements | CC3.4 | A.5.31 | GV.OC-03 | "-1" control in each family | MEA03 |

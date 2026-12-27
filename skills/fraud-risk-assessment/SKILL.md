@@ -11,7 +11,7 @@ Use this skill to decide where fraud could happen, whether anyone would stop or 
 
 Ask what a person in each role could do, and not whom you trust. Most fraud is done by people who were trusted.
 
-This skill assesses risk. It does not investigate, accuse, or decide whether fraud took place. If the facts point to a possible fraud, record them in neutral words, and send them to counsel or an independent investigator today. Use `records-legal-hold-review` to preserve records, `user-access-review` for a full list of duty conflicts, `control-testing-workpaper` to test a control, `control-deficiency-evaluation` for the SOX or SOC 2 severity of a failed one, `risk-assessment` for risks that are not about deceit, `security-awareness-training-review` for training on fake messages, and `rca-governance-analysis` for why a proven fraud was possible.
+This skill assesses risk. It does not investigate, accuse, or decide whether fraud took place. If the facts point to a possible fraud, record them in neutral words, and send them to counsel or an independent investigator today. Use `records-legal-hold-review` to preserve records, `user-access-review` for a full list of duty conflicts, `control-testing-workpaper` to test a control, `control-deficiency-evaluation` for the SOX or SOC 2 severity of a failed one, `risk-assessment` for risks that are not about deceit, `security-awareness-training-review` for training on fake messages, and `rca-governance-analysis` for why a proven fraud was possible. Use `insider-risk-program-review` when the concern is copied data or misused access, and not money or false records.
 
 ## Modes
 

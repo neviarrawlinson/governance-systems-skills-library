@@ -48,6 +48,9 @@ This folder contains Claude-compatible skill packs for Governance Systems Engine
 | `cloud-security-configuration-review` | Cloud Security | Decides whether cloud accounts are set up safely, checks what a posture score really covers, finds what is open to the public, and separates your tasks from the provider's. |
 | `security-logging-monitoring-review` | Security Monitoring | Decides whether an attack would be noticed in time, checks which systems send logs and who acts on alerts, and tests claims about monitoring and log retention. |
 | `fraud-risk-assessment` | Fraud Risk | Finds where one person could steal or falsify and hide it, rates fraud schemes before and after controls, and keeps a possible fraud apart from a weak control. |
+| `certification-readiness-assessment` | Certification Readiness | Decides whether you are ready for a SOC 2, ISO 27001, or similar audit, compares the plan with what the customer asked for, and tests the promised date and the claims. |
+| `compliance-obligations-register` | Compliance Obligations | Builds or checks the list of duties under laws, contracts, insurance, and standards, counts each due date again, and finds duties that are missing, late, or marked done without proof. |
+| `insider-risk-program-review` | Insider Risk | Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted. |
 
 ## Skill folder standard
 

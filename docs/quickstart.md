@@ -58,6 +58,9 @@ secure-software-development-review/
 cloud-security-configuration-review/
 security-logging-monitoring-review/
 fraud-risk-assessment/
+certification-readiness-assessment/
+compliance-obligations-register/
+insider-risk-program-review/
 grc-review-guide/
 ```
 

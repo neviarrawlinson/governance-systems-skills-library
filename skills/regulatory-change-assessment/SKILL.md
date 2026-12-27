@@ -11,7 +11,7 @@ Use this skill to decide whether a regulatory change needs action, what must cha
 
 This skill does not give legal advice. It separates what the official text says from what a summary says, and lists the questions for counsel.
 
-Use `control-framework-mapping` to map controls to a framework you already follow. Use `policy-writing-review` to write the policy that the change requires. Use `breach-notification-assessment` when an incident has already happened.
+Use `control-framework-mapping` to map controls to a framework you already follow. Use `policy-writing-review` to write the policy that the change requires. Use `breach-notification-assessment` when an incident has already happened. Use `compliance-obligations-register` for the full list of duties and due dates.
 
 ## Modes
 

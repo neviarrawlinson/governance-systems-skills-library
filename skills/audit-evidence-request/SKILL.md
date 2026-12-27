@@ -11,7 +11,7 @@ Use this skill to help a GRC practitioner interpret an audit evidence request an
 
 The skill should clarify what the auditor is asking for, what evidence would likely satisfy the request, who may own the evidence, and what quality checks should be performed before submission.
 
-Use `security-questionnaire-response` for a questionnaire from a customer, partner, or insurer.
+Use `security-questionnaire-response` for a questionnaire from a customer, partner, or insurer. Use `certification-readiness-assessment` before an auditor has sent a request list.
 
 ## Review Categories
 

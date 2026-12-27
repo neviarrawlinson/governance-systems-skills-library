@@ -50,6 +50,9 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `cloud-security-configuration-review` | Cloud services, configuration, privileged access, networks, and data leakage | Access, outside threats, and configuration changes | Govern, Identify, Protect | BAI10, DSS05 | Judge the settings on your side of the line, and not the score or the provider's report. |
 | `security-logging-monitoring-review` | Logging, monitoring, clock synchronization, and assessing events | Monitoring for anomalies and evaluating events | Protect, Detect | DSS01, DSS05 | Follow each event to a person who acts, and do not stop at the log. |
 | `fraud-risk-assessment` | Segregation of duties, contact with authorities, and collection of evidence | Potential for fraud, and segregation of duties | Identify, Protect, Detect | APO12, DSS06 | Ask what each role could do and hide, and not who is trusted. |
+| `certification-readiness-assessment` | Scope, internal audit, management review, and nonconformity | Risk assessment, monitoring, and fixing gaps before the examination | Govern, Identify | MEA02, MEA04 | Count from the day a control started, and not from the day it was planned. |
+| `compliance-obligations-register` | Legal, statutory, regulatory, and contractual requirements | Communication with outside parties, and compliance objectives | Govern | MEA03 | Look for the missing duty first, then the date, and the color last. |
+| `insider-risk-program-review` | Screening, end of employment, data leakage prevention, and monitoring | People and accountability, access removal, and monitoring | Govern, Protect, Detect | APO07, DSS05 | Apply the same rule to everyone in the role, and judge actions and not traits. |
 
 ## Practical Interpretation
 
@@ -94,6 +97,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Cloud | `cloud-security-configuration-review`, `soc-report-review`, `encryption-key-management-review` |
 | Detection | `security-logging-monitoring-review`, `incident-response-readiness-review`, `rca-governance-analysis` |
 | Fraud | `fraud-risk-assessment`, `user-access-review`, `records-legal-hold-review` |
+| Certification readiness | `certification-readiness-assessment`, `control-framework-mapping`, `soc-report-review` |
+| Compliance obligations | `compliance-obligations-register`, `regulatory-change-assessment`, `breach-notification-assessment` |
+| Insider risk | `insider-risk-program-review`, `user-access-review`, `privacy-impact-assessment`, `fraud-risk-assessment` |
 
 ## How to Use This Matrix
 

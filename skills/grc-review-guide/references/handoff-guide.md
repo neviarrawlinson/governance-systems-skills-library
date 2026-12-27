@@ -31,7 +31,7 @@ Skills use different words for a decision. Use this table to decide what happens
 
 A condition is a finding. Carry it forward with an owner and a due date.
 
-For Limited Reliance, only the needs and dates that are named may proceed. For Do Not Rely, get other evidence. It says nothing about whether the vendor should stay. For Not Ready on an incident response plan, use the stopgaps now. For Restrict, the current service continues. Only growth, or the data or access that is limited, stops. For Dispose in Part, only the sets that are named may go. For Keep or Not Working on a legal hold, nothing in scope may be destroyed, and the sources that still delete are stopped today. Lift does not permit deletion. For Do Not Ship, the block covers the new version only, so a weakness that is already live needs its own fix. For Not Secure, only the named accounts are affected, and what is open is closed today. For Would Not Detect, "no incidents" cannot be reported. Refer Today goes to an independent person and not into a widely shared record.
+For Limited Reliance, only the needs and dates that are named may proceed. For Do Not Rely, get other evidence. It says nothing about whether the vendor should stay. For Not Ready on an incident response plan, use the stopgaps now. For Restrict, the current service continues. Only growth, or the data or access that is limited, stops. For Dispose in Part, only the sets that are named may go. For Keep or Not Working on a legal hold, nothing in scope may be destroyed, and the sources that still delete are stopped today. Lift does not permit deletion. For Do Not Ship, the block covers the new version only, so a weakness that is already live needs its own fix. For Not Secure, only the named accounts are affected, and what is open is closed today. For Would Not Detect, "no incidents" cannot be reported. Refer Today goes to an independent person and not into a widely shared record. For Not Ready on an audit or certificate, the promised date and the claim are both on hold until the plan changes. For Not Reliable on an obligations register, no statement can rest on it, and late duties are done now.
 
 If a skill returns both a status and a decision, follow the decision. For example, Not Ready with Reject means stop and redesign.
 
@@ -59,6 +59,10 @@ If a skill returns both a status and a decision, follow the decision. For exampl
 - A high posture score does not show that sensitive data is private.
 - A log that is collected does not show that anyone read it.
 - A year with no reports does not show that there was no fraud.
+- A readiness review does not show what the auditor will conclude.
+- A promise of a report is not a report.
+- A register that is all green says nothing about duties that are not on it.
+- An insider risk program that found nothing does not show that nothing happened.
 - A retention period that has ended does not permit deletion while a legal hold applies.
 - A complete training record does not show that people behave differently.
 - A reliable asset inventory does not mean that the assets are secure.

@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-42-teal)
+![Skills](https://img.shields.io/badge/skills-45-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -139,6 +139,9 @@ This is not a generic framework reference library. This project is workflow-cent
 - Finding what is open to the public in the cloud
 - Checking whether anyone would notice an attack
 - Finding where one person could commit fraud and hide it
+- Finding out whether a promised SOC 2 or ISO 27001 date is real
+- Finding the duties that nobody wrote down, before they are late
+- Checking whether leavers can take data, and whether staff are watched fairly
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -181,9 +184,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.12.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.13.0)
 
-Current release: **v1.12.0 - Cloud, Monitoring, and Fraud Skills**
+Current release: **v1.13.0 - Readiness, Obligations, and Insider Risk Skills**
 
 ## Getting Started
 
@@ -266,6 +269,9 @@ Current plugin-supported skill areas include:
 - Cloud security configuration review
 - Security logging and monitoring review
 - Fraud risk assessment
+- Certification and attestation readiness assessment
+- Compliance obligations register and calendar
+- Insider risk program review
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -357,6 +363,9 @@ Included test cases:
 - [Cloud security configuration Test Case](tests/test-case-cloud-security-configuration.md)
 - [Security logging and monitoring Test Case](tests/test-case-security-logging-monitoring.md)
 - [Fraud risk assessment Test Case](tests/test-case-fraud-risk-assessment.md)
+- [Certification readiness Test Case](tests/test-case-certification-readiness.md)
+- [Compliance obligations Test Case](tests/test-case-compliance-obligations.md)
+- [Insider risk program Test Case](tests/test-case-insider-risk-program.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
@@ -366,6 +375,7 @@ Included test cases:
 - [GRC Review Guide Key Exposure and Assurance Test Case](tests/test-case-review-guide-key-exposure.md)
 - [GRC Review Guide Dispute and Release Test Case](tests/test-case-review-guide-dispute-and-release.md)
 - [GRC Review Guide Cloud and Fraud Test Case](tests/test-case-review-guide-cloud-and-fraud.md)
+- [GRC Review Guide Assurance and Insider Risk Test Case](tests/test-case-review-guide-assurance-and-insider.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -395,8 +405,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **42 Claude-compatible GRC skills** organized as reusable skill folders
-- **42 tested output examples** using realistic governance scenarios
+- **45 Claude-compatible GRC skills** organized as reusable skill folders
+- **45 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -452,6 +462,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `cloud-security-configuration-review` | Cloud Security | Decides whether cloud accounts are set up safely, checks what a posture score really covers, finds what is open to the public, and separates your tasks from the provider's. |
 | `security-logging-monitoring-review` | Security Monitoring | Decides whether an attack would be noticed in time, checks which systems send logs and who acts on alerts, and tests claims about monitoring and log retention. |
 | `fraud-risk-assessment` | Fraud Risk | Finds where one person could steal or falsify and hide it, rates fraud schemes before and after controls, and keeps a possible fraud apart from a weak control. |
+| `certification-readiness-assessment` | Certification Readiness | Decides whether you are ready for a SOC 2, ISO 27001, or similar audit, compares the plan with what the customer asked for, and tests the promised date and the claims. |
+| `compliance-obligations-register` | Compliance Obligations | Builds or checks the list of duties under laws, contracts, insurance, and standards, counts each due date again, and finds duties that are missing, late, or marked done without proof. |
+| `insider-risk-program-review` | Insider Risk | Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted. |
 
 ## Potential Use Cases
 
@@ -499,6 +512,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Checking cloud settings, a posture score, or a public storage area | `cloud-security-configuration-review` |
 | Checking whether an attack would be noticed, or a claim of 24/7 monitoring | `security-logging-monitoring-review` |
 | Assessing fraud risk, or deciding what to do about a red flag or a tip | `fraud-risk-assessment` |
+| Planning a SOC 2 or ISO 27001 audit, or checking a promised report date | `certification-readiness-assessment` |
+| Building a compliance calendar, or checking a claim that all duties are met | `compliance-obligations-register` |
+| Reviewing an insider risk program, a staff monitoring tool, or a leaver who may have copied files | `insider-risk-program-review` |
 
 ## Tested Skill Output
 
@@ -546,6 +562,9 @@ The library includes tested output examples using realistic governance scenarios
 - [Cloud security configuration Tested Output](tests/results/2026-12-27/cloud-security-configuration-review.md)
 - [Security logging and monitoring Tested Output](tests/results/2026-12-27/security-logging-monitoring-review.md)
 - [Fraud risk assessment Tested Output](tests/results/2026-12-27/fraud-risk-assessment.md)
+- [Certification readiness Tested Output](tests/results/2026-12-27/certification-readiness-assessment.md)
+- [Compliance obligations Tested Output](tests/results/2026-12-27/compliance-obligations-register.md)
+- [Insider risk program Tested Output](tests/results/2026-12-27/insider-risk-program-review.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -719,7 +738,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 42 skills
+- Tested skill output examples for all 45 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

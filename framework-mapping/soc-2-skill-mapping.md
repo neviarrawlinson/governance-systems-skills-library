@@ -48,6 +48,9 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `cloud-security-configuration-review` | Access, outside threats, and configuration changes | Judge the settings on your side of the line, and not the score or the provider's report. |
 | `security-logging-monitoring-review` | Monitoring for anomalies and evaluating events | Follow each event to a person who acts, and do not stop at the log. |
 | `fraud-risk-assessment` | Potential for fraud, and segregation of duties | Ask what each role could do and hide, and not who is trusted. |
+| `certification-readiness-assessment` | Risk assessment, monitoring, and fixing gaps before the examination | Count from the day a control started, and not from the day it was planned. |
+| `compliance-obligations-register` | Communication with outside parties, and compliance objectives | Look for the missing duty first, then the date, and the color last. |
+| `insider-risk-program-review` | People and accountability, access removal, and monitoring | Apply the same rule to everyone in the role, and judge actions and not traits. |
 
 ## SOC 2 Evidence Themes
 

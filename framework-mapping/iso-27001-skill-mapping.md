@@ -48,6 +48,9 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `cloud-security-configuration-review` | Cloud services, configuration, privileged access, networks, and data leakage | Judge the settings on your side of the line, and not the score or the provider's report. |
 | `security-logging-monitoring-review` | Logging, monitoring, clock synchronization, and assessing events | Follow each event to a person who acts, and do not stop at the log. |
 | `fraud-risk-assessment` | Segregation of duties, contact with authorities, and collection of evidence | Ask what each role could do and hide, and not who is trusted. |
+| `certification-readiness-assessment` | Scope, internal audit, management review, and nonconformity | Count from the day a control started, and not from the day it was planned. |
+| `compliance-obligations-register` | Legal, statutory, regulatory, and contractual requirements | Look for the missing duty first, then the date, and the color last. |
+| `insider-risk-program-review` | Screening, end of employment, data leakage prevention, and monitoring | Apply the same rule to everyone in the role, and judge actions and not traits. |
 
 ## Workflow-Based Mapping
 

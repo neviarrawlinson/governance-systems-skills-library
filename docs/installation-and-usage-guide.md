@@ -78,6 +78,9 @@ Use the skill that best matches the workflow you are trying to complete.
 | Check cloud settings, a posture score, or a cloud design | `cloud-security-configuration-review` |
 | Check logs, alerts, retention, or a claim about monitoring | `security-logging-monitoring-review` |
 | Assess fraud risk, or handle a red flag | `fraud-risk-assessment` |
+| Check readiness for SOC 2, ISO 27001, or another outside audit | `certification-readiness-assessment` |
+| Build or check a compliance register or calendar | `compliance-obligations-register` |
+| Review insider risk, staff monitoring, or a leaver concern | `insider-risk-program-review` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

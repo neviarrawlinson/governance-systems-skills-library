@@ -48,6 +48,9 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `cloud-security-configuration-review` | Yes | Yes | Yes |  |  |  |
 | `security-logging-monitoring-review` |  |  | Yes | Yes |  |  |
 | `fraud-risk-assessment` |  | Yes | Yes | Yes |  |  |
+| `certification-readiness-assessment` | Yes | Yes |  |  |  |  |
+| `compliance-obligations-register` | Yes |  |  |  |  |  |
+| `insider-risk-program-review` | Yes |  | Yes | Yes |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -526,6 +529,39 @@ Governance value:
 
 Ask what each role could do and hide, and not who is trusted.
 
+### `certification-readiness-assessment`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Count from the day a control started, and not from the day it was planned.
+
+### `compliance-obligations-register`
+
+Primary CSF themes:
+
+- Govern
+
+Governance value:
+
+Look for the missing duty first, then the date, and the color last.
+
+### `insider-risk-program-review`
+
+Primary CSF themes:
+
+- Govern
+- Protect
+- Detect
+
+Governance value:
+
+Apply the same rule to everyone in the role, and judge actions and not traits.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -562,6 +598,9 @@ Ask what each role could do and hide, and not who is trusted.
 | Check cloud settings, a posture score, or a cloud design | `cloud-security-configuration-review` |
 | Check logs, alerts, retention, or a claim about monitoring | `security-logging-monitoring-review` |
 | Assess fraud risk, or handle a red flag | `fraud-risk-assessment` |
+| Check readiness for SOC 2, ISO 27001, or another outside audit | `certification-readiness-assessment` |
+| Build or check a compliance register or calendar | `compliance-obligations-register` |
+| Review insider risk, staff monitoring, or a leaver concern | `insider-risk-program-review` |
 
 ## Usage Note
 

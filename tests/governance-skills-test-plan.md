@@ -51,6 +51,9 @@ This test plan covers the following skills:
 - `cloud-security-configuration-review`
 - `security-logging-monitoring-review`
 - `fraud-risk-assessment`
+- `certification-readiness-assessment`
+- `compliance-obligations-register`
+- `insider-risk-program-review`
 - `grc-review-guide`
 
 ## Evaluation Approach

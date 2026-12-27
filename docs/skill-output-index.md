@@ -53,6 +53,9 @@ This page provides a quick index of every tested output example in the Governanc
 | Cloud security configuration | [Test case output](../tests/results/2026-12-27/cloud-security-configuration-review.md) |
 | Security logging and monitoring | [Test case output](../tests/results/2026-12-27/security-logging-monitoring-review.md) |
 | Fraud risk assessment | [Test case output](../tests/results/2026-12-27/fraud-risk-assessment.md) |
+| Certification readiness | [Test case output](../tests/results/2026-12-27/certification-readiness-assessment.md) |
+| Compliance obligations | [Test case output](../tests/results/2026-12-27/compliance-obligations-register.md) |
+| Insider risk program | [Test case output](../tests/results/2026-12-27/insider-risk-program-review.md) |
 
 ## Why Tested Outputs Matter
 

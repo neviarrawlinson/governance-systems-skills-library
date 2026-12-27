@@ -9,7 +9,7 @@ description: Reviews user access listings and access certification results for l
 
 Use this skill to find access that should be removed, changed, or questioned, and to decide whether an access review can be relied on as a control.
 
-The skill recommends decisions. A system owner or manager makes them, and an administrator carries them out. Use `policy-exception-review` when someone asks to keep access that breaks a rule. Use `physical-security-review` for badges, keys, and doors. Use `fraud-risk-assessment` to judge what a duty conflict could be used for, or when there are signs that it was. Use `control-testing-workpaper` to test the review control over a full period.
+The skill recommends decisions. A system owner or manager makes them, and an administrator carries them out. Use `policy-exception-review` when someone asks to keep access that breaks a rule. Use `physical-security-review` for badges, keys, and doors. Use `fraud-risk-assessment` to judge what a duty conflict could be used for, or when there are signs that it was. Use `insider-risk-program-review` for how leavers are handled as a whole, or when a leaver may have copied data. Use `control-testing-workpaper` to test the review control over a full period.
 
 ## Review Criteria
 

@@ -21,6 +21,10 @@
 - [ ] Public access to sensitive cloud data is closed today, and the notification assessment does not wait for the cloud review.
 - [ ] A serious alert that nobody opened is treated as a possible incident.
 - [ ] A possible fraud goes to an independent person today, and no step in the path would warn anyone involved.
+- [ ] A claim or a promised date for your own audit has a readiness review, and the claim waits.
+- [ ] A duty that is overdue or due within 30 days is an action today, with its date.
+- [ ] A concern about a person inside goes to counsel and HR today, is masked, and is not based on a complaint that the person made.
+- [ ] A tool that watches staff waits for a privacy assessment and an insider risk review.
 - [ ] Actions that cannot be undone wait for their review.
 - [ ] A failed control with a SOX or SOC 2 effect goes to a deficiency evaluation, and no severity is named here.
 

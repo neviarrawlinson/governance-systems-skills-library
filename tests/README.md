@@ -62,6 +62,9 @@ The evaluation framework checks whether skill outputs:
 - [Cloud security configuration Test Case](test-case-cloud-security-configuration.md)
 - [Security logging and monitoring Test Case](test-case-security-logging-monitoring.md)
 - [Fraud risk assessment Test Case](test-case-fraud-risk-assessment.md)
+- [Certification readiness Test Case](test-case-certification-readiness.md)
+- [Compliance obligations Test Case](test-case-compliance-obligations.md)
+- [Insider risk program Test Case](test-case-insider-risk-program.md)
 - [GRC Review Guide Test Case](test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](test-case-review-guide-customer-assurance.md)
@@ -71,6 +74,7 @@ The evaluation framework checks whether skill outputs:
 - [GRC Review Guide Key Exposure and Assurance Test Case](test-case-review-guide-key-exposure.md)
 - [GRC Review Guide Dispute and Release Test Case](test-case-review-guide-dispute-and-release.md)
 - [GRC Review Guide Cloud and Fraud Test Case](test-case-review-guide-cloud-and-fraud.md)
+- [GRC Review Guide Assurance and Insider Risk Test Case](test-case-review-guide-assurance-and-insider.md)
 - [Initial Evaluation Results](governance-skills-eval-results.md)
 
 ## Evaluation Model

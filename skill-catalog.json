@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -254,6 +254,24 @@
       "category": "Fraud Risk",
       "maturity": "Advanced",
       "description": "Finds how someone could steal, cheat, or falsify records in a process or organization, checks whether one person could do it and hide it, rates what risk is left, and separates a possible fraud that needs an investigator from a weak control that needs a fix. Use when doing a fraud risk assessment, reviewing payments, payroll, purchasing, refunds, expenses, grants, or financial reporting for fraud, checking a hotline or an anti-fraud program, facing red flags or a tip, or when someone says \"we have no fraud here\"."
+    },
+    {
+      "name": "certification-readiness-assessment",
+      "category": "Certification Readiness",
+      "maturity": "Advanced",
+      "description": "Decides whether an organization is ready for an outside audit or certificate, such as SOC 2, ISO 27001, PCI DSS, HITRUST, or CMMC, by checking that the scope matches what customers need, that each control was running for the whole period, that required steps are done, and that the promised date can be met. Use when planning a first SOC 2 or ISO 27001 audit, choosing Type 1 or Type 2, setting an audit window or scope, doing a readiness or gap assessment, checking a compliance tool's readiness score, or when someone says \"we are SOC 2 compliant\" or promises a customer a report date."
+    },
+    {
+      "name": "compliance-obligations-register",
+      "category": "Compliance Obligations",
+      "maturity": "Advanced",
+      "description": "Builds and checks a list of everything an organization must do under laws, contracts, licenses, orders, insurance, and standards, with a calendar of due dates, an owner, and proof for each, and finds duties that are missing, late, wrongly dated, or marked done without proof. Use when building or reviewing a compliance obligations register, compliance calendar, regulatory filing list, or contract commitments list, when an owner leaves, before a yearly certification to a regulator, or when someone says \"we are meeting all our obligations\" or \"everything is green\"."
+    },
+    {
+      "name": "insider-risk-program-review",
+      "category": "Insider Risk",
+      "maturity": "Advanced",
+      "description": "Reviews whether an organization can prevent, notice, and fairly handle harm by its own staff, contractors, and leavers, such as taking files before resigning, misusing access, or careless sharing, by checking who runs the program, what is watched and whether that is lawful, how leavers are handled, and what happens to an alert. Use when building or reviewing an insider threat or insider risk program, choosing a tool that monitors staff, setting leaver and contractor rules, or when a departing or upset person may have copied data, or someone says \"we trust our people\" or \"we have an insider threat program\"."
     }
   ]
 }

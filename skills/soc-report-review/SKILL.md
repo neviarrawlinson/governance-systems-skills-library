@@ -11,7 +11,7 @@ Use this skill to decide how far one SOC report can be relied on, for which need
 
 A SOC report is evidence about a defined system over a defined period. It is not a certificate, and it does not approve the vendor.
 
-This skill judges the report. Use `vendor-monitoring-review` to decide whether to keep or renew an approved vendor, and `third-party-risk-review` to decide on a new one. Both can take this result as input. Use `control-deficiency-evaluation` to set the SOX or SOC 2 severity of a gap in your own controls, and `control-testing-workpaper` to test the controls that the report expects from you.
+This skill judges the report. Use `vendor-monitoring-review` to decide whether to keep or renew an approved vendor, and `third-party-risk-review` to decide on a new one. Both can take this result as input. Use `control-deficiency-evaluation` to set the SOX or SOC 2 severity of a gap in your own controls, and `control-testing-workpaper` to test the controls that the report expects from you. Use `cloud-security-configuration-review` for your own settings on a cloud provider's service.
 
 ## Modes
 

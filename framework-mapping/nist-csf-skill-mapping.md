@@ -45,6 +45,9 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `records-legal-hold-review` | Yes | Yes |  |  |  |  |
 | `physical-security-review` |  |  | Yes | Yes |  |  |
 | `secure-software-development-review` |  | Yes | Yes |  |  |  |
+| `cloud-security-configuration-review` | Yes | Yes | Yes |  |  |  |
+| `security-logging-monitoring-review` |  |  | Yes | Yes |  |  |
+| `fraud-risk-assessment` |  | Yes | Yes | Yes |  |  |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -488,6 +491,41 @@ Governance value:
 
 Let the records show whether secure development happens, and not the policy.
 
+### `cloud-security-configuration-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+- Protect
+
+Governance value:
+
+Judge the settings on your side of the line, and not the score or the provider's report.
+
+### `security-logging-monitoring-review`
+
+Primary CSF themes:
+
+- Protect
+- Detect
+
+Governance value:
+
+Follow each event to a person who acts, and do not stop at the log.
+
+### `fraud-risk-assessment`
+
+Primary CSF themes:
+
+- Identify
+- Protect
+- Detect
+
+Governance value:
+
+Ask what each role could do and hide, and not who is trusted.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -521,6 +559,9 @@ Let the records show whether secure development happens, and not the policy.
 | Preserve records for a dispute, or check a legal hold | `records-legal-hold-review` |
 | Check who can enter a site or server room | `physical-security-review` |
 | Decide on a software release, or check secure development | `secure-software-development-review` |
+| Check cloud settings, a posture score, or a cloud design | `cloud-security-configuration-review` |
+| Check logs, alerts, retention, or a claim about monitoring | `security-logging-monitoring-review` |
+| Assess fraud risk, or handle a red flag | `fraud-risk-assessment` |
 
 ## Usage Note
 

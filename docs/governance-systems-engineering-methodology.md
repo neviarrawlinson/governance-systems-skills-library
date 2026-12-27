@@ -132,6 +132,9 @@ Each skill in this repository maps to a real governance workflow:
 | Records and legal hold review | `records-legal-hold-review` |
 | Physical security review | `physical-security-review` |
 | Secure software development review | `secure-software-development-review` |
+| Cloud security configuration review | `cloud-security-configuration-review` |
+| Security logging and monitoring review | `security-logging-monitoring-review` |
+| Fraud risk assessment | `fraud-risk-assessment` |
 | Review routing and findings handoff | `grc-review-guide` |
 | Vendor intake | `third-party-risk-review` |
 | Control evidence review | `control-evidence-quality-check` |

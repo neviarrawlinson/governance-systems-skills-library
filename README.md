@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-39-teal)
+![Skills](https://img.shields.io/badge/skills-42-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -136,6 +136,9 @@ This is not a generic framework reference library. This project is workflow-cent
 - Preserving records when a dispute starts
 - Finding out who can really enter a server room
 - Deciding whether a software release is safe to ship
+- Finding what is open to the public in the cloud
+- Checking whether anyone would notice an attack
+- Finding where one person could commit fraud and hide it
 - Producing executive-ready GRC summaries
 
 The purpose is to show how governance can be embedded into operational workflows instead of remaining isolated in policy documents.
@@ -178,9 +181,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.11.1)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.12.0)
 
-Current release: **v1.11.1 - Reference Accuracy Check**
+Current release: **v1.12.0 - Cloud, Monitoring, and Fraud Skills**
 
 ## Getting Started
 
@@ -260,6 +263,9 @@ Current plugin-supported skill areas include:
 - Records and legal hold review
 - Physical security review
 - Secure software development review
+- Cloud security configuration review
+- Security logging and monitoring review
+- Fraud risk assessment
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -348,6 +354,9 @@ Included test cases:
 - [Records and legal hold Test Case](tests/test-case-records-legal-hold.md)
 - [Physical security Test Case](tests/test-case-physical-security.md)
 - [Secure software development Test Case](tests/test-case-secure-software-development.md)
+- [Cloud security configuration Test Case](tests/test-case-cloud-security-configuration.md)
+- [Security logging and monitoring Test Case](tests/test-case-security-logging-monitoring.md)
+- [Fraud risk assessment Test Case](tests/test-case-fraud-risk-assessment.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
@@ -356,6 +365,7 @@ Included test cases:
 - [GRC Review Guide Board and Assets Test Case](tests/test-case-review-guide-board-and-assets.md)
 - [GRC Review Guide Key Exposure and Assurance Test Case](tests/test-case-review-guide-key-exposure.md)
 - [GRC Review Guide Dispute and Release Test Case](tests/test-case-review-guide-dispute-and-release.md)
+- [GRC Review Guide Cloud and Fraud Test Case](tests/test-case-review-guide-cloud-and-fraud.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -385,8 +395,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **39 Claude-compatible GRC skills** organized as reusable skill folders
-- **39 tested output examples** using realistic governance scenarios
+- **42 Claude-compatible GRC skills** organized as reusable skill folders
+- **42 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -439,6 +449,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `records-legal-hold-review` | Legal and Records | Decides whether records must be preserved for a dispute, checks whether a legal hold really stops deletion, finds what may be lost, and decides when a hold can end. |
 | `physical-security-review` | Physical Security | Compares who can enter a place with who needs to, checks doors, cameras, visitors, keys, and backup power, and tests claims about restricted access. |
 | `secure-software-development-review` | Software Security | Decides whether software that you build can be released, and checks claims about code review, scanning, open source parts, secrets, and signing against records. |
+| `cloud-security-configuration-review` | Cloud Security | Decides whether cloud accounts are set up safely, checks what a posture score really covers, finds what is open to the public, and separates your tasks from the provider's. |
+| `security-logging-monitoring-review` | Security Monitoring | Decides whether an attack would be noticed in time, checks which systems send logs and who acts on alerts, and tests claims about monitoring and log retention. |
+| `fraud-risk-assessment` | Fraud Risk | Finds where one person could steal or falsify and hide it, rates fraud schemes before and after controls, and keeps a possible fraud apart from a weak control. |
 
 ## Potential Use Cases
 
@@ -483,6 +496,9 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Responding to a legal claim, or checking whether a legal hold works | `records-legal-hold-review` |
 | Checking who can enter a site, or a claim about restricted access | `physical-security-review` |
 | Deciding on a software release, or checking a claim about secure coding | `secure-software-development-review` |
+| Checking cloud settings, a posture score, or a public storage area | `cloud-security-configuration-review` |
+| Checking whether an attack would be noticed, or a claim of 24/7 monitoring | `security-logging-monitoring-review` |
+| Assessing fraud risk, or deciding what to do about a red flag or a tip | `fraud-risk-assessment` |
 
 ## Tested Skill Output
 
@@ -527,6 +543,9 @@ The library includes tested output examples using realistic governance scenarios
 - [Records and legal hold Tested Output](tests/results/2026-12-24/records-legal-hold-review.md)
 - [Physical security Tested Output](tests/results/2026-12-24/physical-security-review.md)
 - [Secure software development Tested Output](tests/results/2026-12-24/secure-software-development-review.md)
+- [Cloud security configuration Tested Output](tests/results/2026-12-27/cloud-security-configuration-review.md)
+- [Security logging and monitoring Tested Output](tests/results/2026-12-27/security-logging-monitoring-review.md)
+- [Fraud risk assessment Tested Output](tests/results/2026-12-27/fraud-risk-assessment.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -700,7 +719,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 39 skills
+- Tested skill output examples for all 42 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

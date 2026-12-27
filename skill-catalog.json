@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.11.1",
+  "version": "1.12.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -236,6 +236,24 @@
       "category": "Software Security",
       "maturity": "Advanced",
       "description": "Reviews whether software that you build is safe to release and whether secure development practices really happen, by checking code review, security testing, open source parts, secrets, the build and signing process, test data, and AI-written code against records. Use when deciding on a release with open security findings, reviewing a software development policy or pipeline, answering a customer about SSDF, SBOM, or secure coding, or when someone says that all code is reviewed, scanned, or free of known vulnerabilities."
+    },
+    {
+      "name": "cloud-security-configuration-review",
+      "category": "Cloud Security",
+      "maturity": "Advanced",
+      "description": "Reviews whether cloud accounts and services are set up safely, by checking which side is responsible for what, public storage and open ports, administrator access, keys, encryption, logs, and accounts that nobody watches, and by testing what a cloud posture score really covers. Use when reviewing AWS, Azure, Google Cloud, or SaaS settings, a CSPM or benchmark report, a cloud design before go-live, a public bucket or database, suppressed findings, or a claim such as \"our cloud is secure\" or \"the provider handles security\"."
+    },
+    {
+      "name": "security-logging-monitoring-review",
+      "category": "Security Monitoring",
+      "maturity": "Advanced",
+      "description": "Reviews whether an attack or misuse would be noticed in time, by checking which important systems send logs, whether sources went silent, who reads alerts and how fast, how long logs are kept, whether administrators can erase them, and whether test attacks raised an alert. Use when reviewing a SIEM, a logging policy, a managed detection provider, alert backlogs, log retention, or an incident that nobody noticed, or when someone says \"we log everything\" or \"we are monitored 24/7\"."
+    },
+    {
+      "name": "fraud-risk-assessment",
+      "category": "Fraud Risk",
+      "maturity": "Advanced",
+      "description": "Finds how someone could steal, cheat, or falsify records in a process or organization, checks whether one person could do it and hide it, rates what risk is left, and separates a possible fraud that needs an investigator from a weak control that needs a fix. Use when doing a fraud risk assessment, reviewing payments, payroll, purchasing, refunds, expenses, grants, or financial reporting for fraud, checking a hotline or an anti-fraud program, facing red flags or a tip, or when someone says \"we have no fraud here\"."
     }
   ]
 }

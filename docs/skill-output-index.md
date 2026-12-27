@@ -50,6 +50,9 @@ This page provides a quick index of every tested output example in the Governanc
 | Records and legal hold | [Test case output](../tests/results/2026-12-24/records-legal-hold-review.md) |
 | Physical security | [Test case output](../tests/results/2026-12-24/physical-security-review.md) |
 | Secure software development | [Test case output](../tests/results/2026-12-24/secure-software-development-review.md) |
+| Cloud security configuration | [Test case output](../tests/results/2026-12-27/cloud-security-configuration-review.md) |
+| Security logging and monitoring | [Test case output](../tests/results/2026-12-27/security-logging-monitoring-review.md) |
+| Fraud risk assessment | [Test case output](../tests/results/2026-12-27/fraud-risk-assessment.md) |
 
 ## Why Tested Outputs Matter
 

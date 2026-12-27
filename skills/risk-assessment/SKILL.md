@@ -9,7 +9,7 @@ description: Performs and reviews a risk assessment for a whole system, process,
 
 Use this skill to find the risks of one defined subject, rate them from evidence, and say whether the subject can go ahead.
 
-Use `risk-register-builder` to turn one known issue into a register entry. Send it the risks that this skill finds. Use `ai-risk-assessment` when the subject is an AI system, `privacy-impact-assessment` for harm to the people whose data is used, and `third-party-risk-review` for a vendor as a whole. Use `business-continuity-review` to judge whether recovery would work.
+Use `risk-register-builder` to turn one known issue into a register entry. Send it the risks that this skill finds. Use `ai-risk-assessment` when the subject is an AI system, `privacy-impact-assessment` for harm to the people whose data is used, `fraud-risk-assessment` for theft, cheating, or false records, and `third-party-risk-review` for a vendor as a whole. Use `business-continuity-review` to judge whether recovery would work.
 
 ## Modes
 

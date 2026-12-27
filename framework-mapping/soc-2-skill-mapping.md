@@ -51,6 +51,11 @@ This page maps the Governance Systems Skills Library to SOC 2-relevant governanc
 | `certification-readiness-assessment` | Risk assessment, monitoring, and fixing gaps before the examination | Count from the day a control started, and not from the day it was planned. |
 | `compliance-obligations-register` | Communication with outside parties, and compliance objectives | Look for the missing duty first, then the date, and the color last. |
 | `insider-risk-program-review` | People and accountability, access removal, and monitoring | Apply the same rule to everyone in the role, and judge actions and not traits. |
+| `ai-system-inventory-review` | Identifying and analyzing risks, and system components | Classify the use and not the product, and look for AI that nobody asked for. |
+| `ai-vendor-review` | Vendor risk management, confidentiality, and privacy | An approval from before the AI feature does not cover the AI feature. |
+| `ai-agent-access-review` | Access control, unauthorized software, and monitoring | An instruction in a prompt is a request. The limit belongs in the account and the system. |
+| `ai-testing-monitoring-review` | Monitoring activities, change management, and processing integrity | Count the serious cases that were missed before you quote the accuracy. |
+| `ai-incident-review` | Incident evaluation, response, and recovery | Fixing the system does not fix the decisions that it already made. |
 
 ## SOC 2 Evidence Themes
 

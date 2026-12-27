@@ -11,7 +11,7 @@ Use this skill to evaluate whether an AI use case is ready for governance review
 
 Use `privacy-impact-assessment` as well when the use case involves personal data, because this skill does not replace a privacy assessment.
 
-This skill decides whether a request is complete and which reviews it needs. Use `ai-risk-assessment` for a deeper assessment when the output affects people, money, safety, or rights, or when the system can act on its own.
+This skill decides whether a request is complete and which reviews it needs. Use `ai-risk-assessment` for a deeper assessment when the output affects people, money, safety, or rights, or when the system can act on its own. Use `ai-system-inventory-review` for the list of all AI uses, `ai-vendor-review` for the AI side of a vendor or a new AI feature, and `ai-agent-access-review` for what an agent may reach.
 
 ## Review Criteria
 

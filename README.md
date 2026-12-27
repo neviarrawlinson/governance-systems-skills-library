@@ -2,7 +2,7 @@
 
 ![Release](https://img.shields.io/github/v/release/neviarrawlinson/governance-systems-skills-library)
 ![License](https://img.shields.io/github/license/neviarrawlinson/governance-systems-skills-library)
-![Skills](https://img.shields.io/badge/skills-45-teal)
+![Skills](https://img.shields.io/badge/skills-50-teal)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin--ready-blue)
 ![Validation](https://img.shields.io/badge/validation-passing-brightgreen)
 ![GRC](https://img.shields.io/badge/GRC-Governance%20Systems%20Engineering-0f766e)
@@ -184,9 +184,9 @@ This project is designed for:
 
 The latest packaged Claude-compatible skill bundle is available from the official GitHub release:
 
-[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.13.0)
+[Download governance-systems-skill-packages.zip](https://github.com/neviarrawlinson/governance-systems-skills-library/releases/tag/v1.14.0)
 
-Current release: **v1.13.0 - Readiness, Obligations, and Insider Risk Skills**
+Current release: **v1.14.0 - AI Governance Skills**
 
 ## Getting Started
 
@@ -272,6 +272,11 @@ Current plugin-supported skill areas include:
 - Certification and attestation readiness assessment
 - Compliance obligations register and calendar
 - Insider risk program review
+- AI system inventory and classification
+- AI vendor review
+- AI agent access review
+- AI testing and monitoring review
+- AI incident review
 - Review routing and findings handoff
 
 ## Claude Code Plugin Components
@@ -366,6 +371,11 @@ Included test cases:
 - [Certification readiness Test Case](tests/test-case-certification-readiness.md)
 - [Compliance obligations Test Case](tests/test-case-compliance-obligations.md)
 - [Insider risk program Test Case](tests/test-case-insider-risk-program.md)
+- [AI system inventory Test Case](tests/test-case-ai-system-inventory.md)
+- [AI vendor review Test Case](tests/test-case-ai-vendor-review.md)
+- [AI agent access Test Case](tests/test-case-ai-agent-access.md)
+- [AI testing and monitoring Test Case](tests/test-case-ai-testing-monitoring.md)
+- [AI incident Test Case](tests/test-case-ai-incident.md)
 - [GRC Review Guide Test Case](tests/test-case-review-guide.md)
 - [GRC Review Guide Carry Forward Test Case](tests/test-case-review-guide-carry-forward.md)
 - [GRC Review Guide Customer Assurance Test Case](tests/test-case-review-guide-customer-assurance.md)
@@ -376,6 +386,7 @@ Included test cases:
 - [GRC Review Guide Dispute and Release Test Case](tests/test-case-review-guide-dispute-and-release.md)
 - [GRC Review Guide Cloud and Fraud Test Case](tests/test-case-review-guide-cloud-and-fraud.md)
 - [GRC Review Guide Assurance and Insider Risk Test Case](tests/test-case-review-guide-assurance-and-insider.md)
+- [GRC Review Guide AI Governance Test Case](tests/test-case-review-guide-ai-governance.md)
 
 The evaluation framework is designed to test whether skill outputs:
 
@@ -405,8 +416,8 @@ These mappings are intended to show practical alignment, not to replace formal a
 
 ## Project Highlights
 
-- **45 Claude-compatible GRC skills** organized as reusable skill folders
-- **45 tested output examples** using realistic governance scenarios
+- **50 Claude-compatible GRC skills** organized as reusable skill folders
+- **50 tested output examples** using realistic governance scenarios
 - **Claude Code plugin-ready structure** with manifest, commands, and agents
 - **Automated validation** through GitHub Actions
 - **Automated packaging** for downloadable skill bundles
@@ -465,6 +476,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | `certification-readiness-assessment` | Certification Readiness | Decides whether you are ready for a SOC 2, ISO 27001, or similar audit, compares the plan with what the customer asked for, and tests the promised date and the claims. |
 | `compliance-obligations-register` | Compliance Obligations | Builds or checks the list of duties under laws, contracts, insurance, and standards, counts each due date again, and finds duties that are missing, late, or marked done without proof. |
 | `insider-risk-program-review` | Insider Risk | Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted. |
+| `ai-system-inventory-review` | AI Inventory | Checks whether your list of AI systems is complete, puts each use in a tier, and flags uses that laws such as the EU AI Act may ban or restrict. |
+| `ai-vendor-review` | AI Vendors | Checks the AI side of a vendor: whether your data trains models, who supplies the model, what claims and certificates prove, and who pays when the output is wrong. |
+| `ai-agent-access-review` | AI Agents | Checks what AI agents and their connectors can read, send, spend, or delete, whose account they use, which steps a person really approves, and how they are stopped. |
+| `ai-testing-monitoring-review` | AI Testing | Shows what an AI test really proves, counts the serious cases it missed, checks that the tested version is the one in use, and sets stop points for live use. |
+| `ai-incident-review` | AI Incidents | Decides whether an AI system stays off after it caused harm, saves evidence that disappears, counts who was affected, finds the cause, and sets conditions for a restart. |
 
 ## Potential Use Cases
 
@@ -515,6 +531,11 @@ These mappings are intended to show practical alignment, not to replace formal a
 | Planning a SOC 2 or ISO 27001 audit, or checking a promised report date | `certification-readiness-assessment` |
 | Building a compliance calendar, or checking a claim that all duties are met | `compliance-obligations-register` |
 | Reviewing an insider risk program, a staff monitoring tool, or a leaver who may have copied files | `insider-risk-program-review` |
+| Building an AI inventory, or checking a claim that no AI is high-risk | `ai-system-inventory-review` |
+| Buying an AI product, or deciding on an AI feature that a vendor switches on | `ai-vendor-review` |
+| Connecting an AI agent or a connector, or reviewing what agents can do | `ai-agent-access-review` |
+| Judging an AI accuracy claim, or writing an AI test or monitoring plan | `ai-testing-monitoring-review` |
+| Handling an AI system that gave wrong or harmful output, or deciding on a restart | `ai-incident-review` |
 
 ## Tested Skill Output
 
@@ -565,6 +586,11 @@ The library includes tested output examples using realistic governance scenarios
 - [Certification readiness Tested Output](tests/results/2026-12-27/certification-readiness-assessment.md)
 - [Compliance obligations Tested Output](tests/results/2026-12-27/compliance-obligations-register.md)
 - [Insider risk program Tested Output](tests/results/2026-12-27/insider-risk-program-review.md)
+- [AI system inventory Tested Output](tests/results/2026-12-27/ai-system-inventory-review.md)
+- [AI vendor review Tested Output](tests/results/2026-12-27/ai-vendor-review.md)
+- [AI agent access Tested Output](tests/results/2026-12-27/ai-agent-access-review.md)
+- [AI testing and monitoring Tested Output](tests/results/2026-12-27/ai-testing-monitoring-review.md)
+- [AI incident Tested Output](tests/results/2026-12-27/ai-incident-review.md)
 
 These examples demonstrate how the skills identify governance gaps in implementation planning, validation, rollback, monitoring, approvals, risk documentation, CAB readiness, root cause quality, corrective action ownership, change governance linkage, evidence quality, traceability, audit submission readiness, risk register documentation, executive reporting, policy exception review, compensating controls, risk acceptance, vendor due diligence, data protection, third-party risk review, control evidence quality, governance metrics, trend analysis, leadership reporting, AI governance, prompt retention, model training risk, transparency, and approval readiness.
 
@@ -738,7 +764,7 @@ Completed:
 - Automated plugin readiness validation workflow
 - Automated packaging workflow
 - Official GitHub releases
-- Tested skill output examples for all 45 skills
+- Tested skill output examples for all 50 skills
 - Public launch and portfolio documentation
 - Demo and use case resources
 

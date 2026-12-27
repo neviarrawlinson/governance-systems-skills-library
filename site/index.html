@@ -546,11 +546,11 @@
           <h3>Project Snapshot</h3>
           <div class="stat-grid">
             <div class="stat">
-              <strong>45</strong>
+              <strong>50</strong>
               <span>Claude-compatible GRC skills</span>
             </div>
             <div class="stat">
-              <strong>45</strong>
+              <strong>50</strong>
               <span>Tested output examples</span>
             </div>
             <div class="stat">
@@ -598,7 +598,7 @@
           <p>
             Explore the skills by category, view the source folders, or open tested output examples.
             Newer areas include cloud security, security monitoring, incident response, privacy, fraud risk,
-            insider risk, legal holds, and certification readiness.
+            insider risk, legal holds, certification readiness, and AI inventories, vendors, agents, testing, and incidents.
           </p>
         </div>
 
@@ -626,8 +626,8 @@
           <div class="card">
             <h3>Skills</h3>
             <p>
-              Forty-five Claude-compatible GRC skills for change governance, CAB readiness, RCA analysis,
-              audit evidence, third-party risk, AI governance, cloud and software security, privacy,
+              Fifty Claude-compatible GRC skills for change governance, CAB readiness, RCA analysis,
+              audit evidence, third-party risk, AI governance and agents, cloud and software security, privacy,
               business continuity, fraud and insider risk, certification readiness, and executive reporting.
             </p>
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/tree/main/skills" target="_blank" rel="noopener">View Skills</a>
@@ -691,7 +691,7 @@
 
           <div class="card">
             <h3>AI Governance Mapping</h3>
-            <p>AI intake and governance alignment for data usage, model risk, transparency, and approval readiness.</p>
+            <p>AI inventory, intake, vendors, agent access, testing, and incidents, with data usage, model risk, and transparency.</p>
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/framework-mapping/ai-governance-skill-mapping.md" target="_blank" rel="noopener">Open AI Mapping</a>
           </div>
         </div>
@@ -712,7 +712,8 @@
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/cloud-security-configuration-review.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">cloud security</a>,
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-24/privacy-impact-assessment.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">privacy</a>,
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/fraud-risk-assessment.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">fraud risk</a>,
-            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/insider-risk-program-review.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">insider risk</a>, or
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/insider-risk-program-review.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">insider risk</a>,
+            <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/ai-agent-access-review.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">AI agents</a>, or
             <a href="https://github.com/neviarrawlinson/governance-systems-skills-library/blob/main/tests/results/2026-12-27/certification-readiness-assessment.md" target="_blank" rel="noopener" style="font-weight:800;color:var(--accent-dark);">certification readiness</a>.
           </p>
         </div>
@@ -1046,6 +1047,36 @@
         category: "Insider Risk",
         description: "Decides whether harm by staff, contractors, or leavers would be prevented and noticed, checks that watching staff is fair and lawful, and keeps a concern about one person restricted.",
         output: "tests/results/2026-12-27/insider-risk-program-review.md"
+      },
+      {
+        name: "ai-system-inventory-review",
+        category: "AI Inventory",
+        description: "Checks whether your list of AI systems is complete, puts each use in a tier, and flags uses that laws such as the EU AI Act may ban or restrict.",
+        output: "tests/results/2026-12-27/ai-system-inventory-review.md"
+      },
+      {
+        name: "ai-vendor-review",
+        category: "AI Vendors",
+        description: "Checks the AI side of a vendor: whether your data trains models, who supplies the model, what claims and certificates prove, and who pays when the output is wrong.",
+        output: "tests/results/2026-12-27/ai-vendor-review.md"
+      },
+      {
+        name: "ai-agent-access-review",
+        category: "AI Agents",
+        description: "Checks what AI agents and their connectors can read, send, spend, or delete, whose account they use, which steps a person really approves, and how they are stopped.",
+        output: "tests/results/2026-12-27/ai-agent-access-review.md"
+      },
+      {
+        name: "ai-testing-monitoring-review",
+        category: "AI Testing",
+        description: "Shows what an AI test really proves, counts the serious cases it missed, checks that the tested version is the one in use, and sets stop points for live use.",
+        output: "tests/results/2026-12-27/ai-testing-monitoring-review.md"
+      },
+      {
+        name: "ai-incident-review",
+        category: "AI Incidents",
+        description: "Decides whether an AI system stays off after it caused harm, saves evidence that disappears, counts who was affected, finds the cause, and sets conditions for a restart.",
+        output: "tests/results/2026-12-27/ai-incident-review.md"
       }
     ];
 

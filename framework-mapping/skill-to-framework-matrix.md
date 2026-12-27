@@ -53,6 +53,11 @@ This mapping is intended for portfolio demonstration, training, internal governa
 | `certification-readiness-assessment` | Scope, internal audit, management review, and nonconformity | Risk assessment, monitoring, and fixing gaps before the examination | Govern, Identify | MEA02, MEA04 | Count from the day a control started, and not from the day it was planned. |
 | `compliance-obligations-register` | Legal, statutory, regulatory, and contractual requirements | Communication with outside parties, and compliance objectives | Govern | MEA03 | Look for the missing duty first, then the date, and the color last. |
 | `insider-risk-program-review` | Screening, end of employment, data leakage prevention, and monitoring | People and accountability, access removal, and monitoring | Govern, Protect, Detect | APO07, DSS05 | Apply the same rule to everyone in the role, and judge actions and not traits. |
+| `ai-system-inventory-review` | Inventory of assets, legal requirements, and acceptable use | Identifying and analyzing risks, and system components | Govern, Identify | APO12, BAI09, MEA03 | Classify the use and not the product, and look for AI that nobody asked for. |
+| `ai-vendor-review` | Supplier relationships and cloud services | Vendor risk management, confidentiality, and privacy | Govern, Identify | APO10, APO12, APO14 | An approval from before the AI feature does not cover the AI feature. |
+| `ai-agent-access-review` | Access control, privileged access, and logging | Access control, unauthorized software, and monitoring | Protect, Detect | DSS05, DSS06, APO12 | An instruction in a prompt is a request. The limit belongs in the account and the system. |
+| `ai-testing-monitoring-review` | Security testing, change management, and monitoring | Monitoring activities, change management, and processing integrity | Identify, Detect | BAI03, BAI07, MEA01 | Count the serious cases that were missed before you quote the accuracy. |
+| `ai-incident-review` | Incident management and collection of evidence | Incident evaluation, response, and recovery | Respond, Recover | DSS02, DSS03, APO12 | Fixing the system does not fix the decisions that it already made. |
 
 ## Practical Interpretation
 
@@ -100,6 +105,9 @@ Framework alignment helps demonstrate that the workflows are not isolated templa
 | Certification readiness | `certification-readiness-assessment`, `control-framework-mapping`, `soc-report-review` |
 | Compliance obligations | `compliance-obligations-register`, `regulatory-change-assessment`, `breach-notification-assessment` |
 | Insider risk | `insider-risk-program-review`, `user-access-review`, `privacy-impact-assessment`, `fraud-risk-assessment` |
+| AI program | `ai-system-inventory-review`, `ai-governance-intake-review`, `ai-risk-assessment`, `ai-testing-monitoring-review` |
+| AI agents and vendors | `ai-agent-access-review`, `ai-vendor-review`, `user-access-review`, `third-party-risk-review` |
+| AI incidents | `ai-incident-review`, `breach-notification-assessment`, `rca-governance-analysis` |
 
 ## How to Use This Matrix
 

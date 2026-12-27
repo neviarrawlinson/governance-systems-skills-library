@@ -51,6 +51,11 @@ This page maps the Governance Systems Skills Library to NIST Cybersecurity Frame
 | `certification-readiness-assessment` | Yes | Yes |  |  |  |  |
 | `compliance-obligations-register` | Yes |  |  |  |  |  |
 | `insider-risk-program-review` | Yes |  | Yes | Yes |  |  |
+| `ai-system-inventory-review` | Yes | Yes |  |  |  |  |
+| `ai-vendor-review` | Yes | Yes |  |  |  |  |
+| `ai-agent-access-review` |  |  | Yes | Yes |  |  |
+| `ai-testing-monitoring-review` |  | Yes |  | Yes |  |  |
+| `ai-incident-review` |  |  |  |  | Yes | Yes |
 
 ## Skill-Level NIST CSF Alignment
 
@@ -562,6 +567,61 @@ Governance value:
 
 Apply the same rule to everyone in the role, and judge actions and not traits.
 
+### `ai-system-inventory-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+Classify the use and not the product, and look for AI that nobody asked for.
+
+### `ai-vendor-review`
+
+Primary CSF themes:
+
+- Govern
+- Identify
+
+Governance value:
+
+An approval from before the AI feature does not cover the AI feature.
+
+### `ai-agent-access-review`
+
+Primary CSF themes:
+
+- Protect
+- Detect
+
+Governance value:
+
+An instruction in a prompt is a request. The limit belongs in the account and the system.
+
+### `ai-testing-monitoring-review`
+
+Primary CSF themes:
+
+- Identify
+- Detect
+
+Governance value:
+
+Count the serious cases that were missed before you quote the accuracy.
+
+### `ai-incident-review`
+
+Primary CSF themes:
+
+- Respond
+- Recover
+
+Governance value:
+
+Fixing the system does not fix the decisions that it already made.
+
 ## NIST CSF Use Cases
 
 | Use Case | Recommended Skills |
@@ -601,6 +661,11 @@ Apply the same rule to everyone in the role, and judge actions and not traits.
 | Check readiness for SOC 2, ISO 27001, or another outside audit | `certification-readiness-assessment` |
 | Build or check a compliance register or calendar | `compliance-obligations-register` |
 | Review insider risk, staff monitoring, or a leaver concern | `insider-risk-program-review` |
+| Build or check an AI inventory, or sort AI uses by tier | `ai-system-inventory-review` |
+| Review an AI vendor, or an AI feature that a vendor adds | `ai-vendor-review` |
+| Review what an AI agent or connector can reach and do | `ai-agent-access-review` |
+| Judge AI test results, or plan AI testing and monitoring | `ai-testing-monitoring-review` |
+| Handle or review an AI incident, or decide on a restart | `ai-incident-review` |
 
 ## Usage Note
 

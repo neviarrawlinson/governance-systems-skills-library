@@ -9,7 +9,7 @@ description: Performs and reviews an in-depth risk and impact assessment of one 
 
 Use this skill to decide whether one AI system is safe enough for its stated use, based on evidence of how it performs and who can stop it.
 
-Use `ai-governance-intake-review` first for a new request. It decides whether the request is complete and which reviews it needs. Use this skill for the deeper assessment when the use is high impact or the system can act on its own. Use `privacy-impact-assessment` as well when personal data is involved, `third-party-risk-review` for the AI vendor, and `risk-assessment` for a system in which AI plays no important part.
+Use `ai-governance-intake-review` first for a new request. It decides whether the request is complete and which reviews it needs. Use this skill for the deeper assessment when the use is high impact or the system can act on its own. Use `privacy-impact-assessment` as well when personal data is involved, `third-party-risk-review` and `ai-vendor-review` for the AI vendor, `ai-agent-access-review` for a full check of tools and permissions, `ai-testing-monitoring-review` to study test results or plan monitoring in depth, `ai-incident-review` after harm has happened, and `risk-assessment` for a system in which AI plays no important part.
 
 This skill does not give legal advice. It names rules that may apply and the facts that counsel needs.
 

@@ -51,6 +51,11 @@ This page maps the Governance Systems Skills Library to COBIT-aligned governance
 | `certification-readiness-assessment` | MEA02 Managed System of Internal Control, MEA04 Managed Assurance | Count from the day a control started, and not from the day it was planned. |
 | `compliance-obligations-register` | MEA03 Managed Compliance with External Requirements | Look for the missing duty first, then the date, and the color last. |
 | `insider-risk-program-review` | APO07 Managed Human Resources, DSS05 Managed Security Services | Apply the same rule to everyone in the role, and judge actions and not traits. |
+| `ai-system-inventory-review` | APO12 Managed Risk, BAI09 Managed Assets, MEA03 Managed Compliance with External Requirements | Classify the use and not the product, and look for AI that nobody asked for. |
+| `ai-vendor-review` | APO10 Managed Vendors, APO12 Managed Risk, APO14 Managed Data | An approval from before the AI feature does not cover the AI feature. |
+| `ai-agent-access-review` | DSS05 Managed Security Services, DSS06 Managed Business Process Controls, APO12 Managed Risk | An instruction in a prompt is a request. The limit belongs in the account and the system. |
+| `ai-testing-monitoring-review` | BAI03 Managed Solutions Identification and Build, BAI07 Managed IT Change Acceptance and Transitioning, MEA01 Managed Performance and Conformance Monitoring | Count the serious cases that were missed before you quote the accuracy. |
+| `ai-incident-review` | DSS02 Managed Service Requests and Incidents, DSS03 Managed Problems, APO12 Managed Risk | Fixing the system does not fix the decisions that it already made. |
 
 ## COBIT Workflow Themes
 

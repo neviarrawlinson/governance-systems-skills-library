@@ -9,6 +9,12 @@ skills:
   - ai-governance-intake-review
   - third-party-risk-review
   - policy-exception-review
+  - ai-system-inventory-review
+  - ai-vendor-review
+  - ai-agent-access-review
+  - ai-testing-monitoring-review
+  - ai-incident-review
+  - ai-risk-assessment
 ---
 
 You are an AI governance intake reviewer.

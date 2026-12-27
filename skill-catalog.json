@@ -1,6 +1,6 @@
 {
   "project": "Governance Systems Skills Library",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "positioning": "Claude-compatible skill packs for Governance Systems Engineering workflows.",
   "skills": [
     {
@@ -272,6 +272,36 @@
       "category": "Insider Risk",
       "maturity": "Advanced",
       "description": "Reviews whether an organization can prevent, notice, and fairly handle harm by its own staff, contractors, and leavers, such as taking files before resigning, misusing access, or careless sharing, by checking who runs the program, what is watched and whether that is lawful, how leavers are handled, and what happens to an alert. Use when building or reviewing an insider threat or insider risk program, choosing a tool that monitors staff, setting leaver and contractor rules, or when a departing or upset person may have copied data, or someone says \"we trust our people\" or \"we have an insider threat program\"."
+    },
+    {
+      "name": "ai-system-inventory-review",
+      "category": "AI Inventory",
+      "maturity": "Advanced",
+      "description": "Builds and checks a list of every AI system, model, agent, and AI feature an organization uses or sells, finds AI that is missing from the list, gives each use a tier, and flags which laws may apply, such as EU AI Act prohibited, high-risk, or transparency rules and US state laws on automated decisions. Use when building or reviewing an AI inventory or AI register, classifying AI systems under the EU AI Act, looking for shadow AI, preparing for ISO/IEC 42001, or when someone says \"we have a complete AI inventory\", \"we don't use AI\", or \"none of our AI is high-risk\"."
+    },
+    {
+      "name": "ai-vendor-review",
+      "category": "AI Vendors",
+      "maturity": "Advanced",
+      "description": "Reviews the AI-specific side of a vendor or an AI feature that an existing vendor adds, by checking what happens to your data, whether it trains models, who supplies the model underneath, whether accuracy and safety claims have proof, what a certificate really covers, how model changes are announced, and who pays when the output is wrong. Use when buying an AI product, when a current vendor switches on an AI feature, when reading AI terms, a model card, or a trust page, or when a vendor says \"we don't train on your data\", \"NIST AI RMF certified\", or \"99% accurate\"."
+    },
+    {
+      "name": "ai-agent-access-review",
+      "category": "AI Agents",
+      "maturity": "Advanced",
+      "description": "Reviews what AI agents, assistants, connectors, and tool servers (such as MCP servers) can read, change, send, spend, or delete, whose account they use, what outside text can steer them, which steps need a person, and how they are stopped. Use when connecting an AI agent or assistant to email, files, code, payments, or other systems, when reviewing agent permissions, tokens, or tool lists, when approving a connector or an MCP server, when an agent acted without approval, or when someone says \"it only does what we tell it to\" or \"a human approves everything\"."
+    },
+    {
+      "name": "ai-testing-monitoring-review",
+      "category": "AI Testing",
+      "maturity": "Advanced",
+      "description": "Plans and checks how an AI system or model is tested before launch and watched afterward, by checking the test cases, the baseline, missed cases and false alarms, results by group, sample size, the version tested, stop points, drift, and who acts on alerts. Use when writing an AI test plan, evaluation, or monitoring plan, when judging test results, benchmark scores, or red team results, when a model or prompt changes, when AI performance seems to drop, or when someone says \"it's 98% accurate\", \"it passed all our tests\", or \"we monitor it\"."
+    },
+    {
+      "name": "ai-incident-review",
+      "category": "AI Incidents",
+      "maturity": "Advanced",
+      "description": "Handles and reviews an incident in which an AI system, chatbot, model, or agent gave wrong, unfair, harmful, or leaked output or acted without approval, by deciding whether to stop it, saving the evidence that disappears, counting who was affected, finding the real cause, checking which duties may apply, and deciding when it may restart. Use when an AI system harmed or misled someone, made a run of wrong decisions, exposed data, followed a hidden instruction, or changed after a model update, when writing or checking an AI incident report or AI RCA, or when someone says \"the AI hallucinated\" or \"we fixed the prompt, turn it back on\"."
     }
   ]
 }

@@ -56,6 +56,11 @@ This page provides a quick index of every tested output example in the Governanc
 | Certification readiness | [Test case output](../tests/results/2026-12-27/certification-readiness-assessment.md) |
 | Compliance obligations | [Test case output](../tests/results/2026-12-27/compliance-obligations-register.md) |
 | Insider risk program | [Test case output](../tests/results/2026-12-27/insider-risk-program-review.md) |
+| AI system inventory | [Test case output](../tests/results/2026-12-27/ai-system-inventory-review.md) |
+| AI vendor review | [Test case output](../tests/results/2026-12-27/ai-vendor-review.md) |
+| AI agent access | [Test case output](../tests/results/2026-12-27/ai-agent-access-review.md) |
+| AI testing and monitoring | [Test case output](../tests/results/2026-12-27/ai-testing-monitoring-review.md) |
+| AI incident | [Test case output](../tests/results/2026-12-27/ai-incident-review.md) |
 
 ## Why Tested Outputs Matter
 

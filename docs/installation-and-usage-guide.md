@@ -81,6 +81,11 @@ Use the skill that best matches the workflow you are trying to complete.
 | Check readiness for SOC 2, ISO 27001, or another outside audit | `certification-readiness-assessment` |
 | Build or check a compliance register or calendar | `compliance-obligations-register` |
 | Review insider risk, staff monitoring, or a leaver concern | `insider-risk-program-review` |
+| Build or check an AI inventory, or sort AI uses by tier | `ai-system-inventory-review` |
+| Review an AI vendor, or an AI feature that a vendor adds | `ai-vendor-review` |
+| Review what an AI agent or connector can reach and do | `ai-agent-access-review` |
+| Judge AI test results, or plan AI testing and monitoring | `ai-testing-monitoring-review` |
+| Handle or review an AI incident, or decide on a restart | `ai-incident-review` |
 | Choose a review, or carry findings between reviews | `grc-review-guide` |
 | Review a SaaS vendor intake | `third-party-risk-review` |
 | Check evidence before audit submission | `control-evidence-quality-check` |

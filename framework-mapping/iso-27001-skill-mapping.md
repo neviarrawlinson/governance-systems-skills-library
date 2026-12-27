@@ -51,6 +51,11 @@ This page maps the Governance Systems Skills Library to ISO 27001-aligned govern
 | `certification-readiness-assessment` | Scope, internal audit, management review, and nonconformity | Count from the day a control started, and not from the day it was planned. |
 | `compliance-obligations-register` | Legal, statutory, regulatory, and contractual requirements | Look for the missing duty first, then the date, and the color last. |
 | `insider-risk-program-review` | Screening, end of employment, data leakage prevention, and monitoring | Apply the same rule to everyone in the role, and judge actions and not traits. |
+| `ai-system-inventory-review` | Inventory of assets, legal requirements, and acceptable use | Classify the use and not the product, and look for AI that nobody asked for. |
+| `ai-vendor-review` | Supplier relationships and cloud services | An approval from before the AI feature does not cover the AI feature. |
+| `ai-agent-access-review` | Access control, privileged access, and logging | An instruction in a prompt is a request. The limit belongs in the account and the system. |
+| `ai-testing-monitoring-review` | Security testing, change management, and monitoring | Count the serious cases that were missed before you quote the accuracy. |
+| `ai-incident-review` | Incident management and collection of evidence | Fixing the system does not fix the decisions that it already made. |
 
 ## Workflow-Based Mapping
 
